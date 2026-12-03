@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Detachment_Definitions.csv","id_column":"Rule_ID","row_id":"orks_green_tide_detachment_rule_mob_handed_brutality_infantry_charge_lethal","column":"Tags","value":"MELEE, WEAPONS, ACTIVE, [LETHAL HITS\u003a non-MONSTER / VEHICLE]"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/universal/Tag_Definitions.csv","id_column":"Tag_ID","row_id":"MECHANIC_LETHAL_HITS_NON_MONSTER_VEHICLE","mode":"insert","sets":{"Display_Tag":"LETHAL HITS\u003a non-MONSTER / VEHICLE","Category":"Weapon Rules","Description":"Displays conditional Lethal Hits against non-MONSTER / VEHICLE targets when routed by the owning Ability controls. Target eligibility is checked manually.","Editable":"TRUE","Effect_Type":"WEAPON_RULE","Target":"","Stat":"LETHAL_HITS","Operation":"SET","Value":"1","Sort_Order":"301"},"after_row_id":"MECHANIC_LETHAL_HITS"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
