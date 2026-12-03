@@ -238,7 +238,10 @@ jobs:
                   if op.get('column') != 'Detachment_Name' or row_id != '*':
                       sys.exit(f'op {i}: expected Detachment_Name and wildcard row selector')
                   if 'Detachment_Name' not in header:
-                      sys.exit(f'op {i}: Detachment_Name missing in {path}')
+                      if path.name == 'Detachment_Definitions.csv':
+                          sys.exit(f'op {i}: Detachment_Name missing in {path}')
+                      print(f'{path}: no Detachment_Name column; unchanged')
+                      continue
                   col = header.index('Detachment_Name')
                   count = 0
                   for row in rows[1:]:
