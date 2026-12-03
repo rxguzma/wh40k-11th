@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Unit_Profiles.csv","id_column":"Unit_ID","row_id":"WARBOSS","column":"Loadout_1","value":"UNIT [id=RANGED_WARBOSS;seq=1;allow=MELEE_WARBOSS=WARBOSS_KUSTOM_CHOPPA/WARBOSS_POWER_KLAW] | WARBOSS_KUSTOM_SHOOTA [w=KUSTOM_SHOOTA;name=Kustom Shoota], *WARBOSS_KOMBI_ROKKIT [w=KOMBI_ROKKIT_BUSTA+KOMBI_ROKKIT_SHOOTA;name=Kombi-rokkit], WARBOSS_KOMBI_SKORCHA [w=KOMBI_SKORCHA_SHOOTA+KOMBI_SKORCHA_SKORCHA;name=Kombi-skorcha]"},{"file":"data/orks/Unit_Profiles.csv","id_column":"Unit_ID","row_id":"WARBOSS","column":"Loadout_2","value":"UNIT [id=MELEE_WARBOSS;seq=1] | WARBOSS_KUSTOM_CHOPPA [w=KUSTOM_CHOPPA_WARBOSS;name=Kustom Choppa], *WARBOSS_POWER_KLAW [w=POWER_KLAW_WARBOSS;name=Power Klaw]"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/marines/Detachment_Definitions.csv","id_column":"Detachment_ID","row_id":"space_marines_wrath_of_the_rock","column":"Army_Name","value":"Dark Angels"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
