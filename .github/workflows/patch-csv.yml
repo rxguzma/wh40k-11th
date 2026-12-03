@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Army_Rules.csv","id_column":"Army_Rule_ID","row_id":"orks_army_rule_da_boss","column":"Tags","value":"COMMAND, [GAIN 1 CP]"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Army_Rules.csv","id_column":"Army_Rule_ID","row_id":"orks_army_rule_waaagh","column":"Tags","value":"COMMAND, MOVE, SHOOT, MELEE, [RE-ROLL ADVANCE] [INVULNERABLE SAVE 5+] [ASSAULT] [ADVANCE AND CHARGE]"},{"file":"data/orks/Detachment_Definitions.csv","id_column":"Rule_ID","row_id":"orks_brute_bosses_detachment_rule_ard_as_nails","column":"Tags","value":"MELEE"},{"file":"data/orks/Detachment_Definitions.csv","id_column":"Rule_ID","row_id":"orks_bully_boyz_detachment_rule_displays_of_savagery","column":"Tags","value":"MELEE, [SUSTAINED HITS 1]"},{"file":"data/orks/Stratagems.csv","id_column":"Stratagem_ID","row_id":"orks_green_tide_stratagem_mob_mentality_1cp","column":"Tags","value":"COMMAND"},{"file":"data/orks/Stratagems.csv","id_column":"Stratagem_ID","row_id":"orks_green_tide_stratagem_ere_we_go_1cp","column":"Tags","value":"MOVE"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
