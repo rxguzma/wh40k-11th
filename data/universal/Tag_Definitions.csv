@@ -110,6 +110,7 @@ MECHANIC_REROLL_ALL_WOUNDS,RE-ROLL ALL WOUNDS,Combat Modifiers,Re-rolls all Woun
 MECHANIC_MINUS_1_TO_HIT,-1 TO HIT,Combat Modifiers,Worsens Hit rolls by 1 when routed by the owning Ability controls.,TRUE,ROLL_MODIFIER,,HIT,WORSEN,1,207
 MECHANIC_MINUS_1_TO_WOUND,-1 TO WOUND,Combat Modifiers,Worsens Wound rolls by 1 when routed by the owning Ability controls.,TRUE,ROLL_MODIFIER,,WOUND,WORSEN,1,208
 MECHANIC_LETHAL_HITS,LETHAL HITS,Weapon Rules,Adds Lethal Hits when routed by the owning Ability controls.,TRUE,WEAPON_RULE,,LETHAL_HITS,SET,1,301
+MECHANIC_LETHAL_HITS_NON_MONSTER_VEHICLE,LETHAL HITS: non-MONSTER / VEHICLE,Weapon Rules,Displays conditional Lethal Hits against non-MONSTER / VEHICLE targets when routed by the owning Ability controls. Target eligibility is checked manually.,TRUE,WEAPON_RULE,,LETHAL_HITS,SET,1,301
 MECHANIC_DEVASTATING_WOUNDS,DEVASTATING WOUNDS,Weapon Rules,Adds Devastating Wounds when routed by the owning Ability controls.,TRUE,WEAPON_RULE,,DEVASTATING_WOUNDS,SET,1,302
 MECHANIC_TWIN_LINKED,TWIN-LINKED,Weapon Rules,Adds Twin-linked when routed by the owning Ability controls.,TRUE,WEAPON_RULE,,TWIN_LINKED,SET,1,303
 MECHANIC_SUSTAINED_HITS_1,SUSTAINED HITS 1,Weapon Rules,Adds Sustained Hits 1 when routed by the owning Ability controls.,TRUE,WEAPON_RULE,,SUSTAINED_HITS,SET,1,304
