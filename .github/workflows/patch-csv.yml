@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Detachment_Definitions.csv","row_id":"*","mode":"uppercase_detachment_names","column":"Detachment_Name"},{"file":"data/orks/Enhancements.csv","row_id":"*","mode":"uppercase_detachment_names","column":"Detachment_Name"},{"file":"data/orks/Stratagems.csv","row_id":"*","mode":"uppercase_detachment_names","column":"Detachment_Name"},{"file":"data/marines/Detachment_Definitions.csv","row_id":"*","mode":"uppercase_detachment_names","column":"Detachment_Name"},{"file":"data/marines/Enhancements.csv","row_id":"*","mode":"uppercase_detachment_names","column":"Detachment_Name"},{"file":"data/marines/Stratagems.csv","row_id":"*","mode":"uppercase_detachment_names","column":"Detachment_Name"},{"file":"data/nids/Detachment_Definitions.csv","row_id":"*","mode":"uppercase_detachment_names","column":"Detachment_Name"},{"file":"data/nids/Enhancements.csv","row_id":"*","mode":"uppercase_detachment_names","column":"Detachment_Name"},{"file":"data/nids/Stratagems.csv","row_id":"*","mode":"uppercase_detachment_names","column":"Detachment_Name"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Unit_Profiles.csv","id_column":"Unit_ID","row_id":"NOBZ","column":"Loadout_2","value":"PER_MODEL:5/10 [id=NOBZ_SECOND;seq=1] | KOMBI_ROKKIT [name=Kombi-rokkit], KUSTOM_SHOOTA [name=Kustom Shoota], BIG_SKORCHA [name=Big Skorcha;max=1/2], KUSTOM_BIG_SHOOTA [name=Kustom Big Shoota;max=1/2], *PAIRED_KRUMPAS [w=PAIRED_KRUMPA;name=Paired Krumpas;max=1/2;+5], NONE [name=None]"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
