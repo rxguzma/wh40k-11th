@@ -137,3 +137,10 @@ INFO_IGNORE_HIT_MODIFIERS,IGNORE HIT MODIFIERS,Info Only,Ignore modifiers to Hit
 INFO_IGNORE_WOUND_MODIFIERS,IGNORE WOUND MODIFIERS,Info Only,Ignore modifiers to Wound rolls as described by the source rule. Informational only; no runtime effect.,TRUE,,,,,,966
 INFO_LETHAL_HITS_MONSTER_VEHICLE,LETHAL HITS: MONSTER/VEHICLE,Info Only,Ranged attacks have Lethal Hits only against MONSTER or VEHICLE targets as described by the source rule. Informational only; no runtime effect.,TRUE,,,,,,967
 FLAMESTORM_CANNONS_X2,Flamestorm Cannons x2,Unit Rules,This unit has two Flamestorm Cannons represented by one combined weapon profile.,TRUE,,,,,,923
+TARGET_BLITZKANNON_PLUS_6_A,+6 A (Blitzkannon),Weapon Stats,Applies to the explicitly identified canonical weapon only.,TRUE,WEAPON_STAT,WEAPON:BLITZKANNON,A,ADD,6,800
+TARGET_SHIVS_PLUS_1_A,+1 A (Scavenged Shivs),Weapon Stats,Applies to the explicitly identified canonical weapon only.,TRUE,WEAPON_STAT,WEAPON:SCAVENGED_SHIVS,A,ADD,1,800
+TARGET_SHIVS_PLUS_1_WS,+1 WS (Scavenged Shivs),Weapon Stats,Applies to the explicitly identified canonical weapon only.,TRUE,WEAPON_STAT,WEAPON:SCAVENGED_SHIVS,WS,IMPROVE,1,800
+TARGET_SHIVS_PLUS_1_S,+1 S (Scavenged Shivs),Weapon Stats,Applies to the explicitly identified canonical weapon only.,TRUE,WEAPON_STAT,WEAPON:SCAVENGED_SHIVS,S,ADD,1,800
+TARGET_BURNA_REROLL_1S_WOUND,RE-ROLL 1S TO WOUND (Burna),Combat Modifiers,Applies to the explicitly identified canonical weapon only.,TRUE,REROLL,WEAPON:BURNA,WOUND,ONES,1,800
+TARGET_BURNA_REROLL_ALL_WOUNDS,RE-ROLL ALL WOUNDS (Burna),Combat Modifiers,Applies to the explicitly identified canonical weapon only.,TRUE,REROLL,WEAPON:BURNA,WOUND,ALL,1,800
+TARGET_BUTCHA_BOYZ_PLUS_2_A_PER_COUNT,+2 A PER EMBARKED MODEL (Butcha Boyz),Weapon Stats,Applies to the explicitly identified canonical weapon only.,TRUE,WEAPON_STAT,WEAPON:BUTCHA_BOYZ,A,ADD_PER_COUNT,2/11,800

@@ -8,7 +8,7 @@ COMPOSITION_LOOTAS,Composition (Lootas),,1 Spanners + 4 Lootas,"UNIT COMPOSITION
 
 Every Spanner is equipped with: big shoota; close combat weapon. Every Loota is equipped with: deffgun; close combat weapon.",,2,
 DA_BIGGER_DEY_IZ,Da Bigger Dey Iz...,,vs MONSTER / VEHICLE — MELEE [RE-ROLL ALL WOUNDS],This unit's melee attacks that target a MONSTER / VEHICLE unit can re-roll wound rolls.,[ACTIVE] [MELEE] [WEAPONS] [RE-ROLL ALL WOUNDS],2,0
-DATS_OUR_LOOT,Dat’s Our Loot!,,[RE-ROLL 1S TO HIT]. If on Objective: [RE-ROLL ALL HITS],"Each time a model in this unit makes a ranged attack, re-roll a Hit roll of 1. If that attack targets a unit that is within range of an objective marker, you can re-roll the Hit roll instead.","SHOOT, [RE-ROLL 1S TO HIT] [RE-ROLL ALL HITS]",2,
+DATS_OUR_LOOT,Dat’s Our Loot!,"DATS_OUR_LOOT_REROLL_ONES, DATS_OUR_LOOT_REROLL_ALL",[RE-ROLL 1S TO HIT]. If on Objective: [RE-ROLL ALL HITS],"Each time a model in this unit makes a ranged attack, re-roll a Hit roll of 1. If that attack targets a unit that is within range of an objective marker, you can re-roll the Hit roll instead.",,2,
 DEFF_FROM_ABOVE,Deff from Above,,After INGRESS: [+1 TO HIT],"In your Shooting phase, if this unit made an ingress move this turn, this unit’s ranged attacks have +1 to hit rolls.",[ACTIVE] [SHOOT] [WEAPONS] [+1 TO HIT],2,0
 DEVASTATING WOUNDS,DEVASTATING WOUNDS,,Critical Wounds inflict mortal wounds; no saves [DEVASTATING WOUNDS] [DEVASTATING WOUNDS],"Each time an attack with this weapon scores a Critical Wound, no saving throw can be made and the target suffers mortal wounds equal to the weapon’s Damage characteristic.","SHOOT, MELEE, [DEVASTATING WOUNDS] [DEVASTATING WOUNDS]",2,
 DOKS_TOOLZ,Dok’s Toolz,,[UNIT] ANYTIME [FNP 5+],Models in his unit have the FNP 5+ ability.,[FNP 5+] [UNIT],1,1
@@ -48,14 +48,14 @@ PULSA_ROKKIT,Pulsa Rokkit,,"Once per battle vs MONSTER / VEHICLE 24""
 RANGE [+1 AP] and [LETHAL HITS]","Pulsa Rokkit (Once per battle, per unit): In your Shooting phase, when this unit is selected to shoot, you can select one enemy MONSTER / VEHICLE unit within 24"" of this unit. If you do, this unit’s attacks that target that unit have:
 - +1 AP
 - [LETHAL HITS].",[ACTIVE] [SHOOT] [WEAPONS] [+1 AP] [LETHAL HITS],2,0
-PYROMANIAKS,Pyromaniaks,,"[RE-ROLL 1S TO WOUND] if within 6"". If on Objective: [RE-ROLL ALL WOUNDS]","Each time a model in this unit makes a ranged attack with a burna that targets an enemy unit within 6"", re-roll a Wound roll of 1. If the target of that attack is also within range of an objective marker, you can re-roll the Wound roll instead.","SHOOT, [RE-ROLL 1S TO WOUND] [RE-ROLL ALL WOUNDS]",2,
+PYROMANIAKS,Pyromaniaks,"PYROMANIAKS_REROLL_ONES, PYROMANIAKS_REROLL_ALL","[RE-ROLL 1S TO WOUND] if within 6"". If on Objective: [RE-ROLL ALL WOUNDS]","Each time a model in this unit makes a ranged attack with a burna that targets an enemy unit within 6"", re-roll a Wound roll of 1. If the target of that attack is also within range of an objective marker, you can re-roll the Wound roll instead.",,2,
 SHOKK_BOOSTA,Shokk-boosta,,[UNIT] ADVANCE: [ADVANCE 6]; move through models; Hazard per model,"In your Movement phase, when this unit is selected to make an advance move, you can use this ability. If you do:
 - This unit can change that advance roll to a 6.
 - This unit can move through all types of model.
 - When this unit ends that advance move, make a hazard roll for each model in this unit.",[ADVANCE 6] [UNIT],2,0
 SOMETHIN_TO_PROVE,Somethin' to Prove,,[UNIT] MELEE [+1 TO HIT],This unit's melee attacks have +1 to hit rolls.,[UNIT] [ACTIVE] [MELEE] [WEAPONS] [+1 TO HIT],2,0
 SUPER_RUNTS,Super Runts,,[UNIT] [RILED UP] and [INVULNERABLE SAVE 5+]. Scavenged Shivs [+1 A] [+1 WS] [+1 S],"- This unit is RILED UP.
-- This unit's Scavenged Shivs weapons have +1 A, WS and S.",[UNIT] [MELEE] [WEAPONS] [RILED UP] [INVULNERABLE SAVE 5+] [+1 A] [+1 WS] [+1 S],2,1
+- This unit's Scavenged Shivs weapons have +1 A, WS and S.",[UNIT] [MELEE] [WEAPONS] [RILED UP] [INVULNERABLE SAVE 5+] [+1 A (Scavenged Shivs)] [+1 WS (Scavenged Shivs)] [+1 S (Scavenged Shivs)],2,1
 SUPPORT_BANNERNOB,Support: Bannernob,,"Can Support: BOYZ, NOBZ",Support: This model can be attached to the following units: Boyz; Breaka Boyz; Burna Boyz; Flash Gitz; Lootas; Nobz; Tankbustas.,,3,
 SUPPORT_PAINBOY,Support: Painboy,,"Can attach to Boyz, Breaka Boyz, Flash Gitz, Nobz, or Tankbustas",Support: This model can be attached to the following units: Boyz; Breaka Boyz; Flash Gitz; Nobz; Tankbustas.,,3,
 THIEVIN_SCAVENGERS,Thievin’ Scavengers,,"End of MOVE
@@ -96,6 +96,7 @@ BOMB_SQUIGS_TANKBUSTAS,Bomb Squigs (Tankbustas),,"Once per turn (max twice/battl
 Place two Bomb Squig tokens next to the unit, removing one each time this ability is used.",,2,
 BRUTAL_IMPACT,Brutal Impact,,CHARGE this turn [+1 D],"If this unit made a charge move this turn, this unit’s attacks have +1D","[ACTIVE]
 [MELEE]
+[WEAPONS]
 [+1 D]",2,0
 BUST_EM,Bust ’Em,,After shooting: one hit enemy becomes busted. SPEED FREEKS get [LETHAL HITS] vs busted units.,"In your Shooting phase, when this unit shoots, you can select one enemy unit hit by those attacks. That unit is busted until the end of the turn.
 - Friendly SPEED FREEKS units that target a busted unit have [LETHAL HITS].","SHOOT, MELEE, [LETHAL HITS] [LETHAL HITS]",2,
@@ -214,7 +215,7 @@ DEADLY_DEMISE_1,Deadly Demise 1,,CORE: Deadly Demise 1,CORE: Deadly Demise 1,,2,
 DEADLY_DEMISE_D3,Deadly Demise D3,,CORE: Deadly Demise D3,CORE: Deadly Demise D3,,2,
 DREAD_ARD,Dread ’Ard,,ANYTIME — [INCOMING -1 D],Attacks targeting this model have -1 damage,"SHOOT, MELEE, [INCOMING -1 D]",2,1
 FIRING_DECK_12,Firing Deck 12,,CORE: Firing Deck 12,CORE: Firing Deck 12,,2,
-FULLY_LOADED_BUTCHERY,Fully Loaded Butchery,,Butcha Boyz +2A each embarked,This unit’s Butcha Boyz weapon has +2 A for each model embarked within this unit (to a maximum of +22 A),MELEE,2,
+FULLY_LOADED_BUTCHERY,Fully Loaded Butchery,,Butcha Boyz +2A each embarked,This unit’s Butcha Boyz weapon has +2 A for each model embarked within this unit (to a maximum of +22 A),[MELEE] [WEAPONS] [ACTIVE] [+2 A PER EMBARKED MODEL (Butcha Boyz)],2,
 GUT_HATCH,Gut Hatch,,"When this unit ends a normal move, embarked units can assault disembark.","In your Movement phase, when this unit ends a normal move, units embarked within this unit can make an assault disembark move (pg 12).",,2,
 INTIMIDATING_MOTIVATION,Intimidating Motivation,,"Once per Battle Round
 Start or End of Movement
@@ -279,7 +280,7 @@ This model is equipped with: 1 Kustom Shoota; 1 Power Klaw.
 WARGEAR OPTIONS: This model can be equipped with one of the following: 1 Telleport Blasta; 1 Kustom Force Field. This model's Kustom Shoota can be replaced with one of the following: 1 Killsaw; 1 Kombi-weapon; 1 Kustom Mega-blasta.",,3,
 SUPPORT_SHOKKA,Support Shokka,,"Within 3"" of friendly ORKS INFANTRY (excluding other SAG) [LONE OP 3""]","While this model is within 3"" of a friendly ORKS INFANTRY unit (excluding BIG MEK WITH SHOKK ATTACK GUN units), this model has Lone Operative.","[LONE OP 3""]",3,0
 EVEN_MORE_DAKKA,Even More Dakka,,RILED UP: RANGE [SUSTAINED HITS 1],"If this unit is RILED UP, this unit's ranged attacks have [SUSTAINED HITS 1].",[ACTIVE] [SHOOT] [WEAPONS] [SUSTAINED HITS 1],2,0
-BLITZ_DEM_GITS,Blitz Dem Gits!,,Blitzkannon vs non-MONSTER / VEHICLE [+6 A],"In your Shooting phase, if this unit's Blitzkannon weapon targets a unit (excluding MONSTER / VEHICLE units), that weapon has +6 A.",[SHOOT] [WEAPONS] [ACTIVE] [+6 A],2,0
+BLITZ_DEM_GITS,Blitz Dem Gits!,,Blitzkannon vs non-MONSTER / VEHICLE [+6 A],"In your Shooting phase, if this unit's Blitzkannon weapon targets a unit (excluding MONSTER / VEHICLE units), that weapon has +6 A.",[SHOOT] [WEAPONS] [ACTIVE] [+6 A (Blitzkannon)],2,0
 KUSTOM_DAKKA,Kustom Dakka,,ANYTIME — RANGE [IGNORES COVER],This unit's ranged attacks have [IGNORES COVER].,[SHOOT] [WEAPONS] [IGNORES COVER],2,1
 CLEVER_KNOW_WOTZ,Clever Know-wotz,,Buff a Vehicle within 3”: heal D3 and [+1 TO HIT] until next Movement.,"In your Movement phase, at the start or end of this unit's move, you can select one friendly ORKS VEHICLE model (excluding AIRCRAFT / TITANIC models) within 3"" of this model: - That VEHICLE model heals D3 wounds. - That VEHICLE model's attacks have +1 to hit rolls until the start of your next Movement phase.",[MOVE] [SHOOT] [MELEE] [WEAPONS] [+1 TO HIT],2,
 GET_BACK_IN_DA_RACE,Get Back in da Race,,"Once per BR: Speed Freeks within 6"" un-shock and RILED UP.","Get Back in da Race (Once per battle round, per army): In your Movement phase, at the start or end of this unit's move, you can select one friendly SPEED FREEKS unit within 6"" of this unit. That unit (and any units embarked within that unit):
@@ -306,10 +307,10 @@ BOOM_BOMB,Boom Bomb,,"End of opponent Fight phase: visible enemy within 24"" (no
 - On a 4-5, that enemy unit suffers D3 mortal wounds.
 - On a 6, that enemy unit suffers D6 mortal wounds.",MELEE,2,
 STRAFING_RUN,Strafing Run,,RANGE vs non-FLY [+1 TO HIT],"In your Shooting phase, this unit's ranged attacks that target a unit (excluding FLY units) have +1 to hit rolls.",[ACTIVE] [SHOOT] [WEAPONS] [+1 TO HIT],2,0
-BURNA_BOMB,Burna Bomb,,End of opponent Fight phase: D3 MW on 2+ and [IGNORES COVER] until your next turn.,"At the end of your opponent's Fight phase, select one visible enemy unit (excluding Lone Operative and MONSTER / VEHICLE units) within 18"" of this unit and roll one D6. On a 2+:
+BURNA_BOMB,Burna Bomb,"BURNA_BOMB_FIGHT, BURNA_BOMB_SHOOT",End of opponent Fight phase: D3 MW on 2+ and [IGNORES COVER] until your next turn.,"At the end of your opponent's Fight phase, select one visible enemy unit (excluding Lone Operative and MONSTER / VEHICLE units) within 18"" of this unit and roll one D6. On a 2+:
 - That enemy unit suffers D3 mortal wounds.
 - That enemy unit cannot be hidden until the end of your next turn.
-- Ranged attacks that target that enemy unit have [IGNORES COVER] until the end of your next turn.","SHOOT, MELEE, [IGNORES COVER]",2,
+- Ranged attacks that target that enemy unit have [IGNORES COVER] until the end of your next turn.",,2,
 GO_FER_DA_WEAK_SPOT,Go fer da Weak Spot,,RANGE vs MONSTER / VEHICLE [+1 TO WOUND],"In your Shooting phase, this unit's ranged attacks that target a MONSTER / VEHICLE unit have +1 to wound rolls.",[ACTIVE] [SHOOT] [WEAPONS] [+1 TO WOUND],2,0
 WAZBOM_FORCE_FIELD,Wazbom Force Field,,ANYTIME: does not have SMOKE [INVULNERABLE SAVE 5+],"Models in this unit:
 - Have 5+ InSv.
@@ -373,3 +374,9 @@ LED_BY_SQUIGHOG_BOYZ,LED BY (SQUIGHOG BOYZ),,Can be led by: PAINBOSS,,,3,
 BOYZ_NOB_WOUNDS,Nobz,,Nobz are 3 Wounds.,,,3,
 SQUIGHOG_BOYZ_SMASHA_NOB_PROFILE,Nobz on Smasha Squig,,Nobz on Smasha Squig has 4 Wounds.,,,3,
 BEAST_SNAGGA_BOYZ_NOB_PROFILE,Beast Snagga Nobz,,Beast Snagga Nobz have 3 Wounds.,,,3,
+DATS_OUR_LOOT_REROLL_ONES,Dat’s Our Loot! (1s),,[RE-ROLL 1S TO HIT],"Each time a model in this unit makes a ranged attack, re-roll a Hit roll of 1.",[SHOOT] [WEAPONS] [ACTIVE] [RE-ROLL 1S TO HIT],2,0
+DATS_OUR_LOOT_REROLL_ALL,Dat’s Our Loot! (Objective),,Target within range of objective: [RE-ROLL ALL HITS],"If the ranged attack targets a unit within range of an objective marker, you can re-roll the Hit roll instead.",[SHOOT] [WEAPONS] [ACTIVE] [RE-ROLL ALL HITS],2,0
+PYROMANIAKS_REROLL_ONES,Pyromaniaks (1s),,"Burna vs target within 6"": [RE-ROLL 1S TO WOUND]","Each time a model in this unit makes a ranged attack with a burna that targets an enemy unit within 6"", re-roll a Wound roll of 1.",[SHOOT] [WEAPONS] [ACTIVE] [RE-ROLL 1S TO WOUND (Burna)],2,0
+PYROMANIAKS_REROLL_ALL,Pyromaniaks (Objective),,"Burna vs target within 6"" and on objective: [RE-ROLL ALL WOUNDS]","If the burna targets an enemy unit within 6"" and that target is within range of an objective marker, you can re-roll the Wound roll instead.",[SHOOT] [WEAPONS] [ACTIVE] [RE-ROLL ALL WOUNDS (Burna)],2,0
+BURNA_BOMB_FIGHT,Burna Bomb (Drop Bomb),,End of opponent Fight phase: D3 MW on 2+; target cannot be hidden until end of your next turn.,"At the end of your opponent's Fight phase, select one visible enemy unit (excluding Lone Operative and MONSTER / VEHICLE units) within 18"" of this unit and roll one D6. On a 2+, that enemy unit suffers D3 mortal wounds and cannot be hidden until the end of your next turn.",[MELEE],2,0
+BURNA_BOMB_SHOOT,Burna Bomb (Target),,RANGE vs bombed target: [IGNORES COVER],Ranged attacks that target the affected enemy unit have [IGNORES COVER] until the end of your next turn.,[SHOOT] [WEAPONS] [ACTIVE] [IGNORES COVER],2,0
