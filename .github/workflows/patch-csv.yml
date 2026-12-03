@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Unit_Profiles.csv","id_column":"Unit_ID","row_id":"BOYZ","column":"Weapons","value":"LABEL | Boyz | order=1010\nWEAPON | SLUGGA | order=1011\nWEAPON | SHOOTA | order=1012\nWEAPON | BIG_SHOOTA | order=1031\nWEAPON | BURNA | order=1032\nWEAPON | ROKKIT_LAUNCHA_BLASTA | order=1033\nWEAPON | ROKKIT_LAUNCHA_BUSTA | order=1034\nWEAPON | CHOPPA | order=1035\nBLANK | order=1040\nLABEL | Nob | order=1050\nWEAPON | KOMBI_SKORCHA_SHOOTA | order=1051 | qty=1\nWEAPON | KOMBI_SKORCHA_SKORCHA | order=1052 | qty=1"},{"file":"data/orks/Detachment_Definitions.csv","id_column":"Rule_ID","row_id":"orks_green_tide_detachment_rule_mob_handed_brutality_boyz_sustain","column":"Rule_Name","value":"MOB-HANDED BRUTALITY\n(Boyz Only)"},{"file":"data/orks/Detachment_Definitions.csv","id_column":"Rule_ID","row_id":"orks_green_tide_detachment_rule_mob_handed_brutality_infantry_charge_lethal","column":"Rule_Name","value":"MOB-HANDED BRUTALITY\n(All Infantry)"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Detachment_Definitions.csv","row_id":"*","mode":"uppercase_detachment_names","column":"Detachment_Name"},{"file":"data/orks/Enhancements.csv","row_id":"*","mode":"uppercase_detachment_names","column":"Detachment_Name"},{"file":"data/orks/Stratagems.csv","row_id":"*","mode":"uppercase_detachment_names","column":"Detachment_Name"},{"file":"data/marines/Detachment_Definitions.csv","row_id":"*","mode":"uppercase_detachment_names","column":"Detachment_Name"},{"file":"data/marines/Enhancements.csv","row_id":"*","mode":"uppercase_detachment_names","column":"Detachment_Name"},{"file":"data/marines/Stratagems.csv","row_id":"*","mode":"uppercase_detachment_names","column":"Detachment_Name"},{"file":"data/nids/Detachment_Definitions.csv","row_id":"*","mode":"uppercase_detachment_names","column":"Detachment_Name"},{"file":"data/nids/Enhancements.csv","row_id":"*","mode":"uppercase_detachment_names","column":"Detachment_Name"},{"file":"data/nids/Stratagems.csv","row_id":"*","mode":"uppercase_detachment_names","column":"Detachment_Name"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
@@ -229,6 +229,30 @@ jobs:
                   changed.add(path)
                   print(f'nids consolidated {moved} of {len(data_rows)} weapon abilities')
                   print(f'fields cleared: Target {target_count}, Value {value_count}, Condition {condition_count}')
+                  continue
+
+              # Bulk case-only migration of canonical detachment names.
+              if mode == 'uppercase_detachment_names':
+                  if path.parent.as_posix() not in ('data/orks', 'data/marines', 'data/nids') or path.name not in ('Detachment_Definitions.csv', 'Enhancements.csv', 'Stratagems.csv'):
+                      sys.exit(f'op {i}: unsupported detachment name source {path}')
+                  if op.get('column') != 'Detachment_Name' or row_id != '*':
+                      sys.exit(f'op {i}: expected Detachment_Name and wildcard row selector')
+                  if 'Detachment_Name' not in header:
+                      sys.exit(f'op {i}: Detachment_Name missing in {path}')
+                  col = header.index('Detachment_Name')
+                  count = 0
+                  for row in rows[1:]:
+                      if not row:
+                          continue
+                      if len(row) != len(header):
+                          sys.exit(f'op {i}: inconsistent row width in {path}')
+                      upper = row[col].upper()
+                      if upper != row[col]:
+                          row[col] = upper
+                          count += 1
+                  if count:
+                      changed.add(path)
+                  print(f'{path}: uppercased {count} detachment names')
                   continue
 
               if mode == 'add_column':
