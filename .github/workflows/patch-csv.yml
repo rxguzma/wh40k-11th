@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"AMMO_RUNTS","column":"Tags","value":"[UNIT] [ACTIVE] [SHOOT] [WEAPONS] [+1 TO HIT]"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Enhancements.csv","id_column":"Enhancement_ID","row_id":"orks_brute_bosses_enhancement_brutal_but_kunnin","column":"Tags","value":"[MELEE] [WEAPONS] [+1 D]"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
