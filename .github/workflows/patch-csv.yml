@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Unit_Profiles.csv","id_column":"Unit_ID","row_id":"NOBZ","column":"Loadout_2","value":"PER_MODEL:5/10 [id=NOBZ_SECOND;seq=1] | KOMBI_ROKKIT [name=Kombi-rokkit], KUSTOM_SHOOTA [name=Kustom Shoota], BIG_SKORCHA [name=Big Skorcha;max=1/2], KUSTOM_BIG_SHOOTA [name=Kustom Big Shoota;max=1/2], *PAIRED_KRUMPAS [w=PAIRED_KRUMPA;name=Paired Krumpas;max=1/2;+5], NONE [name=None]"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Unit_Profiles.csv","id_column":"Unit_ID","row_id":"WARBOSS","column":"Loadout_1","value":"UNIT [id=RANGED_WARBOSS;seq=1;allow=MELEE_WARBOSS=WARBOSS_KUSTOM_CHOPPA/WARBOSS_POWER_KLAW] | WARBOSS_KUSTOM_SHOOTA [w=KUSTOM_SHOOTA;name=Kustom Shoota], *WARBOSS_KOMBI_ROKKIT [w=KOMBI_ROKKIT_BUSTA+KOMBI_ROKKIT_SHOOTA;name=Kombi-rokkit], WARBOSS_KOMBI_SKORCHA [w=KOMBI_SKORCHA_SHOOTA+KOMBI_SKORCHA_SKORCHA;name=Kombi-skorcha]"},{"file":"data/orks/Unit_Profiles.csv","id_column":"Unit_ID","row_id":"WARBOSS","column":"Loadout_2","value":"UNIT [id=MELEE_WARBOSS;seq=1] | WARBOSS_KUSTOM_CHOPPA [w=KUSTOM_CHOPPA_WARBOSS;name=Kustom Choppa], *WARBOSS_POWER_KLAW [w=POWER_KLAW_WARBOSS;name=Power Klaw]"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
