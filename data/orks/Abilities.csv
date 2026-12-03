@@ -90,7 +90,7 @@ BEASTSCENT,Beastscent (Wurrboy Psychic Lvl 1),,"[Disembark] the [ALL ATTACKS]
  vs MONSTER / VEHICLE [+1 TO WOUND]
 Test on D6, battle-shock on a 1","In your Movement phase, when a unit embarked within this unit is selected to make a disembark move, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:
 - On a 1, this unit is battle-shocked
-- That disembarking unit’s attacks that target a MONSTER / VEHICLE unit have +1 to wound rolls until the end of the turn",+1 TO WOUND,2,
+- That disembarking unit’s attacks that target a MONSTER / VEHICLE unit have +1 to wound rolls until the end of the turn","MOVE, SHOOT, MELEE, +1 TO WOUND",2,
 BOMB_SQUIGS_TANKBUSTAS,Bomb Squigs (Tankbustas),,"Once per turn (max twice/battle): after Normal move, D3 mortals on 3+ to visible enemy within 12""","Bomb Squigs (Once per turn, twice per battle, per unit): In your Movement phase, when this unit ends a normal move, you can select one visible enemy unit within 12"" of this unit and roll one D6:
 - On a 3+, that enemy unit suffers D3 mortal wounds.
 Place two Bomb Squig tokens next to the unit, removing one each time this ability is used.",,2,
@@ -151,7 +151,7 @@ COMPOSITION_WARBIKERS,Unit Composition (Warbikers),,1 Biker Nob + 2-5 Warbikers.
 
 The Biker Nob is equipped with: 1 Kustom Choppa; 1 Dual Kombi-rokkit. Every Warbiker is equipped with: 1 Choppa; 1 Dual Dakkagun.",,3,
 DAMAGED_1_6,Damaged 1-6,,While 1–6 wounds remaining: [-1 TO HIT],CORE: Damaged 1-6,[ACTIVE] [SHOOT] [MELEE] [WEAPONS] [-1 TO HIT],2,0
-DA_GRAND_WARLORDS_LADZ,Da Grand Warlord’s Ladz,,"Lone Op while 3"" of Infantry [LONE OP 3""]","While this unit is within 3"" of another friendly ORKS INFANTRY unit, this unit has Lone Operative.","[LONE OP 3""]",2,
+DA_GRAND_WARLORDS_LADZ,Da Grand Warlord’s Ladz,,"Lone Op while 3"" of Infantry [LONE OP 3""]","While this unit is within 3"" of another friendly ORKS INFANTRY unit, this unit has Lone Operative.","[SHOOT] [LONE OP 3""]",2,
 DEADLY_DEMISE_2D6,Deadly Demise 2D6,,"When destroyed, on 6s inflict 2D6 mortal wounds within 6""",CORE: Deadly Demise 2D6,,2,
 DEADLY_DEMISE_D6,Deadly Demise D6,,"When destroyed, roll D6: on 6 inflict D6 mortal wounds on units within 6""",CORE: Deadly Demise D6,,2,
 DEEP_STRIKE,Deep Strike,,ANYTIME [DEEP STRIKE],CORE: Deep Strike,[DEEP STRIKE],1,1
@@ -179,11 +179,11 @@ ROKKIT_CHARGE,Rokkit Charge,,"CHARGE and [Optional]:
 MELEE [+1 A] [+1 S] [HAZARDOUS]","When this unit is selected to fight, if this unit made a charge move this turn, you can use this ability. If you do, this unit’s melee attacks have:
 - +1 A and S
 - [HAZARDOUS]",[ACTIVE] [MELEE] [WEAPONS] [+1 A] [+1 S] [HAZARDOUS],2,0
-SPEEDNOB_SUPPORT,Speednob Support,,"Within 3"" of friendly SPEED FREEKS (excluding WARTRAKK) [LONE OP 3""]","While each model in this unit is within 3"" of a friendly SPEED FREEKS unit (excluding WARTRAKK models), this unit has Lone Operative.","[LONE OP 3""]",2,
+SPEEDNOB_SUPPORT,Speednob Support,,"Within 3"" of friendly SPEED FREEKS (excluding WARTRAKK) [LONE OP 3""]","While each model in this unit is within 3"" of a friendly SPEED FREEKS unit (excluding WARTRAKK models), this unit has Lone Operative.","[SHOOT] [LONE OP 3""]",2,
 STEALTH,Stealth,,ANYTIME [STEALTH],CORE: Stealth,[STEALTH],1,1
 SUPER_HEAVY_WALKER,Super-heavy Walker,,CORE: Super-heavy Walker,CORE: Super-heavy Walker,,2,
 TACTICAL_KNOW_WOTZ,Tactical Know-wotz,,Can split into two units of 5 at start; assign Bomb Squig and Found ’Em! separately,"In the Declare Battle Formations step, you can split this unit into two units, each with a starting strength of 5. If you do, select which one of those units will have the Bomb Squig ability and which one of those units will have the Found ’Em! ability.",,2,
-WAAAGH_EFFIGY,Waaagh! Effigy,,ANYTIME [RILED UP] [INVULNERABLE SAVE 5+],This unit is RILED UP.,[RILED UP] [INVULNERABLE SAVE 5+],2,1
+WAAAGH_EFFIGY,Waaagh! Effigy,,ANYTIME [RILED UP] [INVULNERABLE SAVE 5+],This unit is RILED UP.,[SHOOT] [RILED UP] [INVULNERABLE SAVE 5+],2,1
 WARPATH,Warpath (Psychic Lvl 1),,"Melee attacks gain [LETHAL HITS] and PSYCHIC
 Test on D6, battle-shock on a 1","In the Fight phase, when this unit is selected to fight, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:
 - On a 1, this unit is battle-shocked
@@ -281,7 +281,7 @@ SUPPORT_SHOKKA,Support Shokka,,"Within 3"" of friendly ORKS INFANTRY (excluding 
 EVEN_MORE_DAKKA,Even More Dakka,,RILED UP: RANGE [SUSTAINED HITS 1],"If this unit is RILED UP, this unit's ranged attacks have [SUSTAINED HITS 1].",[ACTIVE] [SHOOT] [WEAPONS] [SUSTAINED HITS 1],2,0
 BLITZ_DEM_GITS,Blitz Dem Gits!,,Blitzkannon vs non-MONSTER / VEHICLE [+6 A],"In your Shooting phase, if this unit's Blitzkannon weapon targets a unit (excluding MONSTER / VEHICLE units), that weapon has +6 A.",[SHOOT] [WEAPONS] [ACTIVE] [+6 A],2,0
 KUSTOM_DAKKA,Kustom Dakka,,ANYTIME — RANGE [IGNORES COVER],This unit's ranged attacks have [IGNORES COVER].,[SHOOT] [WEAPONS] [IGNORES COVER],2,1
-CLEVER_KNOW_WOTZ,Clever Know-wotz,,Buff a Vehicle within 3”: heal D3 and [+1 TO HIT] until next Movement.,"In your Movement phase, at the start or end of this unit's move, you can select one friendly ORKS VEHICLE model (excluding AIRCRAFT / TITANIC models) within 3"" of this model: - That VEHICLE model heals D3 wounds. - That VEHICLE model's attacks have +1 to hit rolls until the start of your next Movement phase.",[SHOOT] [MELEE] [WEAPONS] [+1 TO HIT],2,
+CLEVER_KNOW_WOTZ,Clever Know-wotz,,Buff a Vehicle within 3”: heal D3 and [+1 TO HIT] until next Movement.,"In your Movement phase, at the start or end of this unit's move, you can select one friendly ORKS VEHICLE model (excluding AIRCRAFT / TITANIC models) within 3"" of this model: - That VEHICLE model heals D3 wounds. - That VEHICLE model's attacks have +1 to hit rolls until the start of your next Movement phase.",[MOVE] [SHOOT] [MELEE] [WEAPONS] [+1 TO HIT],2,
 GET_BACK_IN_DA_RACE,Get Back in da Race,,"Once per BR: Speed Freeks within 6"" un-shock and RILED UP.","Get Back in da Race (Once per battle round, per army): In your Movement phase, at the start or end of this unit's move, you can select one friendly SPEED FREEKS unit within 6"" of this unit. That unit (and any units embarked within that unit):
 - Is no longer battle-shocked.
 - Is RILED UP until the start of your next turn.",,2,
@@ -290,7 +290,7 @@ CRUDE_SURGERY,Crude Surgery,,In Command phase: Heals 3 wounds,"In your Command p
 CANT_CUT_DAT_BIT,Can't Cut Dat Bit,,"Once per battle.
 Crude Surgery is D3+3","Can't Cut Dat Bit (Once per battle, per unit): When this model uses its Crude Surgery ability you can add D3 to the number of wounds healed.  Place a Grot Orderly token next to the unit, removing it when this ability is used.",,2,
 PUSH_DAT_BIT_BACK,Push Dat Bit Back,,"Once per battle: Beast Snagga within 6"" heals 3.","Push Dat Bit Back (Once per battle, per unit): In your Command phase, select one friendly BEAST SNAGGA unit within 6"" of this unit. That unit heals 3 wounds. Place a Grot Orderly token next to the unit, removing it when this ability is used.",,2,
-HARDY_BILIOUS,Hardy Bioniks,,Attack Strength higher Toughness: [INCOMING -1 TO WOUND],"Each time an attack targets this unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of this unit, subtract 1 from the Wound roll.",INCOMING -1 TO WOUND,2,
+HARDY_BILIOUS,Hardy Bioniks,,Attack Strength higher Toughness: [INCOMING -1 TO WOUND],"Each time an attack targets this unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of this unit, subtract 1 from the Wound roll.","SHOOT, MELEE, INCOMING -1 TO WOUND",2,
 RIDIN_WIV_DA_HERD,Ridin' wiv da Herd,,"If attached to a Mounted unit, loses Infantry, gains Mounted and [+4 M”]","While this model is attached to a MOUNTED unit, this model:
 - Does not have INFANTRY
 - Has MOUNTED and not INFANTRY
@@ -309,13 +309,13 @@ STRAFING_RUN,Strafing Run,,RANGE vs non-FLY [+1 TO HIT],"In your Shooting phase,
 BURNA_BOMB,Burna Bomb,,End of opponent Fight phase: D3 MW on 2+ and [IGNORES COVER] until your next turn.,"At the end of your opponent's Fight phase, select one visible enemy unit (excluding Lone Operative and MONSTER / VEHICLE units) within 18"" of this unit and roll one D6. On a 2+:
 - That enemy unit suffers D3 mortal wounds.
 - That enemy unit cannot be hidden until the end of your next turn.
-- Ranged attacks that target that enemy unit have [IGNORES COVER] until the end of your next turn.","SHOOT, [IGNORES COVER]",2,
+- Ranged attacks that target that enemy unit have [IGNORES COVER] until the end of your next turn.","SHOOT, MELEE, [IGNORES COVER]",2,
 GO_FER_DA_WEAK_SPOT,Go fer da Weak Spot,,RANGE vs MONSTER / VEHICLE [+1 TO WOUND],"In your Shooting phase, this unit's ranged attacks that target a MONSTER / VEHICLE unit have +1 to wound rolls.",[ACTIVE] [SHOOT] [WEAPONS] [+1 TO WOUND],2,0
 WAZBOM_FORCE_FIELD,Wazbom Force Field,,ANYTIME: does not have SMOKE [INVULNERABLE SAVE 5+],"Models in this unit:
 - Have 5+ InSv.
 - Do not have SMOKE.","SHOOT, MELEE, [INVULNERABLE SAVE 5+]",2,1
 DRIVE_BY_SKORCHIN,Drive-by Skorchin',,"Visible non-MONSTER / VEHICLE within 6"" cannot be Overwatched this turn.","In your Movement phase, you can select one visible enemy unit (excluding MONSTER / VEHICLE units) within 6"" of this unit:
-- That enemy unit cannot be targeted with the Fire Overwatch stratagem until the end of the turn.",SHOOT,2,
+- That enemy unit cannot be targeted with the Fire Overwatch stratagem until the end of the turn.",MOVE,2,
 COMPOSITION_WARBUGGIES,Unit Composition (Warbuggies),,"1-2 Warbuggy. Extra Dakka, Mek Speshul, Spiked Ram.","UNIT COMPOSITION: 1-2 Warbuggy models.
 
 Every model is equipped with: 1 Extra Dakka; 1 Mek Speshul; 1 Spiked Ram.
