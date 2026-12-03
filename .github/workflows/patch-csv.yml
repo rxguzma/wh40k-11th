@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/marines/Detachment_Definitions.csv","id_column":"Detachment_ID","row_id":"space_marines_wrath_of_the_rock","column":"Army_Name","value":"Dark Angels"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"DRIVE_BY_SKORCHIN","column":"Tags","value":"MOVE"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"BEASTSCENT","column":"Tags","value":"MOVE, SHOOT, MELEE, +1 TO WOUND"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"HARDY_BILIOUS","column":"Tags","value":"SHOOT, MELEE, INCOMING -1 TO WOUND"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"CLEVER_KNOW_WOTZ","column":"Tags","value":"[MOVE] [SHOOT] [MELEE] [WEAPONS] [+1 TO HIT]"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"BURNA_BOMB","column":"Tags","value":"SHOOT, MELEE, [IGNORES COVER]"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"DA_GRAND_WARLORDS_LADZ","column":"Tags","value":"[SHOOT] [LONE OP 3\"]"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"SPEEDNOB_SUPPORT","column":"Tags","value":"[SHOOT] [LONE OP 3\"]"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"WAAAGH_EFFIGY","column":"Tags","value":"[SHOOT] [RILED UP] [INVULNERABLE SAVE 5+]"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
