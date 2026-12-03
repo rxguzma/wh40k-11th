@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Unit_Profiles.csv","id_column":"Unit_ID","row_id":"BOYZ","mode":"replace_regex_in_row","column":"Loadout_1","pattern":"(?<!\\*)POWER_KLAW(?= \\[name=Power Klaw\\])","to":"*POWER_KLAW"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Army_Rules.csv","id_column":"Army_Rule_ID","row_id":"orks_army_rule_da_boss","column":"Tags","value":"COMMAND, [GAIN 1 CP]"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
