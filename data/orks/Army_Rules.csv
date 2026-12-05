@@ -1,10 +1,24 @@
 Army_Rule_ID,Army_Name,Rule_Name,Short_Description,Long_Description,Tags
 orks_army_rule_waaagh,Orks,WAAAGH!,Always [Re-roll Advances],"Army Rule
-Friendly ORKS units with this ability can re-roll advance rolls and become RILED UP, as stated in other rules.","COMMAND, MOVE, SHOOT, MELEE, [RE-ROLL ADVANCE]"
-orks_army_rule_waaagh_riled_up,Orks,RILED UP,"[5++], Ranged [ASSAULT], [Advance & Charge].","While a unit is RILED UP:
+Friendly ORKS units with this ability can:
+- Re-roll advance rolls.
+- Become RILED UP, as stated in other rules.
+
+While a unit is RILED UP:
 - That unit has 5+ InSv.
-- That unit's ranged attacks have [ASSAULT].
-- When that unit is selected to make an advance move, that move does not prevent that unit from being eligible to declare a charge.
+- That unit’s ranged attacks have [ASSAULT].
+- When that unit is selected to make an advance move, that advance move does not prevent that unit from being eligible to declare a charge.
+
+War Cry (Once per battle, per army): At the start of the Command phase, you can use this ability. If you do, friendly ORKS units with the Waaagh! ability are RILED UP until the end of the next turn.","COMMAND, MOVE, SHOOT, MELEE, [RE-ROLL ADVANCE]"
+orks_army_rule_waaagh_riled_up,Orks,RILED UP,"[5++], Ranged [ASSAULT], [Advance & Charge].","Army Rule
+Friendly ORKS units with this ability can:
+- Re-roll advance rolls.
+- Become RILED UP, as stated in other rules.
+
+While a unit is RILED UP:
+- That unit has 5+ InSv.
+- That unit’s ranged attacks have [ASSAULT].
+- When that unit is selected to make an advance move, that advance move does not prevent that unit from being eligible to declare a charge.
 
 War Cry (Once per battle, per army): At the start of the Command phase, you can use this ability. If you do, friendly ORKS units with the Waaagh! ability are RILED UP until the end of the next turn.","COMMAND, MOVE, SHOOT, MELEE, [RILED UP] [INVULNERABLE SAVE 5+] [ASSAULT] [ADVANCE AND CHARGE]"
 orks_army_rule_da_boss,Orks,DA BOSS,WARLORD [GAIN 1 CP],"At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.","COMMAND, [GAIN 1 CP]"
