@@ -1,9 +1,12 @@
 Detachment_ID,Army_Name,Detachment_Name,Rule_ID,Rule_Name,Effect_IDs,DP_Cost,Detachment_Disposition,Detachment_Disposition_2,Short_Description,Long_Description,Tags,Default_Active
 orks_war_horde,Orks,WAR HORDE,orks_war_horde_detachment_rule_get_stuck_in,GET STUCK IN,,3,Take and Hold,Purge the Foe,ORKS melee [SUSTAINED HITS 1].,Friendly ORKS units' melee attacks have [SUSTAINED HITS 1].,[SUSTAINED HITS 1],1
-orks_more_dakka,Orks,MORE DAKKA!,orks_more_dakka_detachment_rule_dakka_dakka_dakka,DAKKA! DAKKA! DAKKA!,,1,Purge the Foe,,"INFANTRY ranged have [ASSAULT].
+orks_more_dakka,Orks,MORE DAKKA!,orks_more_dakka_detachment_rule_dakka_dakka_dakka,DAKKA! DAKKA! DAKKA!,"orks_more_dakka_detachment_rule_dakka_dakka_dakka_normal, orks_more_dakka_detachment_rule_dakka_dakka_dakka_riled_up",1,Purge the Foe,,"INFANTRY ranged have [ASSAULT].
 In addition whe RILED UP ranged get  [SUSTAINED HITS 1]","Friendly ORKS INFANTRY units’ ranged attacks have [ASSAULT].
 
-In your Shooting phase, if the Waaagh! is active for your army, friendly ORKS INFANTRY units’ ranged attacks have [SUSTAINED HITS 1].",[ASSAULT] [SUSTAINED HITS 1],0
+In your Shooting phase, if the Waaagh! is active for your army, friendly ORKS INFANTRY units’ ranged attacks have [SUSTAINED HITS 1].",,0
+orks_more_dakka,Orks,MORE DAKKA!,orks_more_dakka_detachment_rule_dakka_dakka_dakka_normal,DAKKA! DAKKA! DAKKA!,,,,,INFANTRY ranged have [ASSAULT].,Friendly ORKS INFANTRY units' ranged attacks have [ASSAULT].,[SHOOT] [WEAPONS] [ASSAULT],0
+orks_more_dakka,Orks,MORE DAKKA!,orks_more_dakka_detachment_rule_dakka_dakka_dakka_riled_up,"DAKKA! DAKKA! DAKKA!
+(Riled Up)",,,,,INFANTRY ranged get [SUSTAINED HITS 1].,"In your Shooting phase, if the Waaagh! is active for your army, friendly ORKS INFANTRY units' ranged attacks have [SUSTAINED HITS 1].",[SHOOT] [WEAPONS] [SUSTAINED HITS 1] [RILED UP],0
 orks_freebooter_krew,Orks,FREEBOOTER KREW,orks_freebooter_krew_detachment_rule_here_be_loot,HERE BE LOOT,,2,Take and Hold,,"Start of Command: Select Loot objective. ORKS INFANTRY, MOUNTED, WALKER attacks gain [SUSTAINED HITS 1] if they STAND in it or TARGET units within it.","At the start of your Command phase, select one objective marker; until the start of your next Command phase, that marker is your loot objective. Each time a model in an ORKS INFANTRY, ORKS MOUNTED or ORKS WALKER unit from your army makes an attack, that attack has [SUSTAINED HITS 1] if the unit is within range of your loot objective or if the attack targets a unit within range of your loot objective.",[SUSTAINED HITS 1] [SUSTAINED HITS 1],0
 orks_rollin_deff,Orks,ROLLIN’ DEFF,orks_rollin_deff_detachment_rule_thundering_wagons,THUNDERING WAGONS,,1,Priority Assets,,"WAGON [RE-ROLL CHARGE] & [ADVANCE 6]
 
@@ -64,12 +67,20 @@ orks_kult_of_speed,Orks,KULT OF SPEED,orks_kult_of_speed_detachment_rule_adrenal
 When a friendly SPEED FREEKS unit is selected to make an advance/fall-back move:
 That unit's ranged attacks have [ASSAULT] until the end of the turn.
 That move does not prevent that unit from being eligible to declare a charge.",[ASSAULT] [ADVANCE AND CHARGE] [FALL BACK AND CHARGE],0
-orks_flyboyz,Orks,FLYBOYZ,orks_flyboyz_detachment_rule_skyborne_loons,SKYBORNE LOONS,,1,Recon,,ORKS AIRCRAFT ignore Strategic Reserves points cap. RILED UP ORKS AIRCRAFT / DEFFKOPTAS ranged [+1 TO HIT],"Friendly ORKS AIRCRAFT units do not count towards the combined points value of your strategic reserves units.
+orks_flyboyz,Orks,FLYBOYZ,orks_flyboyz_detachment_rule_skyborne_loons,SKYBORNE LOONS,"orks_flyboyz_detachment_rule_skyborne_loons_normal, orks_flyboyz_detachment_rule_skyborne_loons_riled_up",1,Recon,,ORKS AIRCRAFT ignore Strategic Reserves points cap. RILED UP ORKS AIRCRAFT / DEFFKOPTAS ranged [+1 TO HIT],"Friendly ORKS AIRCRAFT units do not count towards the combined points value of your strategic reserves units.
 
-While a friendly ORKS AIRCRAFT / DEFFKOPTAS unit is RILED UP, this unit's ranged attacks have +1 to hit rolls.",[+1 TO HIT],0
-orks_brute_bosses,Orks,BRUTE BOSSES,orks_brute_bosses_detachment_rule_ard_as_nails,'ARD AS NAILS,,1,Purge the Foe,,"WARBOSS
+While a friendly ORKS AIRCRAFT / DEFFKOPTAS unit is RILED UP, this unit's ranged attacks have +1 to hit rolls.",,0
+orks_flyboyz,Orks,FLYBOYZ,orks_flyboyz_detachment_rule_skyborne_loons_normal,SKYBORNE LOONS,,,,,ORKS AIRCRAFT ignore Strategic Reserves points cap.,Friendly ORKS AIRCRAFT units do not count towards the combined points value of your strategic reserves units.,[COMMAND] [MOVE],0
+orks_flyboyz,Orks,FLYBOYZ,orks_flyboyz_detachment_rule_skyborne_loons_riled_up,"SKYBORNE LOONS
+(Riled Up)",,,,,ORKS AIRCRAFT / DEFFKOPTAS ranged [+1 TO HIT],"While a friendly ORKS AIRCRAFT / DEFFKOPTAS unit is RILED UP, this unit's ranged attacks have +1 to hit rolls.",[SHOOT] [WEAPONS] [+1 TO HIT] [RILED UP],0
+orks_brute_bosses,Orks,BRUTE BOSSES,orks_brute_bosses_detachment_rule_ard_as_nails,'ARD AS NAILS,"orks_brute_bosses_detachment_rule_ard_as_nails_normal, orks_brute_bosses_detachment_rule_ard_as_nails_riled_up",1,Purge the Foe,,"WARBOSS
 Fight on death 3+ or 2+ if RILED UP","When a friendly WARBOSS model is destroyed, if this unit has not been selected to fight this phase, roll one D6, with +1 to the roll if your unit is RILED UP.
 - On a 3+, do not remove this WARBOSS model from the battlefield. When this unit has fought, or at the end of the phase (whichever comes first), this WARBOSS model is removed from the battlefield.",MELEE,
+orks_brute_bosses,Orks,BRUTE BOSSES,orks_brute_bosses_detachment_rule_ard_as_nails_normal,'ARD AS NAILS,,,,,"WARBOSS
+Fight on death 3+","When a friendly WARBOSS model is destroyed, if this unit has not been selected to fight this phase, roll one D6. On a 3+, do not remove this WARBOSS model from the battlefield. When this unit has fought, or at the end of the phase (whichever comes first), this WARBOSS model is removed from the battlefield.",[MELEE],0
+orks_brute_bosses,Orks,BRUTE BOSSES,orks_brute_bosses_detachment_rule_ard_as_nails_riled_up,"'ARD AS NAILS
+(Riled Up)",,,,,"WARBOSS
+Fight on death 2+ while RILED UP","When a friendly WARBOSS model is destroyed, if this unit has not been selected to fight this phase, roll one D6. On a 2+, do not remove this WARBOSS model from the battlefield. When this unit has fought, or at the end of the phase (whichever comes first), this WARBOSS model is removed from the battlefield.",[MELEE] [RILED UP],0
 orks_wurrband,Orks,WURRBAND,orks_wurrband_detachment_rule_powers_of_da_waaagh,POWERS OF DA WAAAGH!,,1,Disruption,,"ORKS PSYKER [PSYCHIC] attacks gain +1 S, plus +1 S per 5 models in/embarked with the unit. ORKS PSYKERS gain Roar of Mork and Visions of Violence. [FIGHTS FIRST]","Friendly ORKS PSYKER models' [PSYCHIC] attacks have:
 - +1 S.
 - +1 S for every 5 models in this unit (or embarked within this model).
@@ -85,6 +96,9 @@ Visions of Violence (psychic level 1): At the start of the Fight phase, if this 
 - This unit has Fights First.",[FIGHTS FIRST],0
 orks_runt_swarm,Orks,RUNT SWARM,orks_runt_swarm_detachment_rule_sneaky_little_gitz,SNEAKY LITTLE GITZ,,1,Priority Assets,,GRETCHIN have BATTLELINE. GRETCHIN can start an action after Advancing / Falling Back.,"Friendly GRETCHIN units have BATTLELINE.
 When a friendly GRETCHIN unit is selected to make an advance/fall-back move, that move does not prevent this unit from being eligible to start an action.",,
-orks_shoota_boyz,Orks,SHOOTA BOYZ,orks_shoota_boyz_detachment_rule_dakka_dakka_dakka,DAKKA! DAKKA! DAKKA!,,1,Purge the Foe,,"INFANTRY ranged attacks have [ASSAULT]. If RILED UP, ranged attacks +3"" R. [+3 R”]","Friendly ORKS INFANTRY units' ranged attacks have:
+orks_shoota_boyz,Orks,SHOOTA BOYZ,orks_shoota_boyz_detachment_rule_dakka_dakka_dakka,DAKKA! DAKKA! DAKKA!,"orks_shoota_boyz_detachment_rule_dakka_dakka_dakka_normal, orks_shoota_boyz_detachment_rule_dakka_dakka_dakka_riled_up",1,Purge the Foe,,"INFANTRY ranged attacks have [ASSAULT]. If RILED UP, ranged attacks +3"" R. [+3 R”]","Friendly ORKS INFANTRY units' ranged attacks have:
 - [ASSAULT].
-- While this unit is RILED UP, +3"" R.",[ASSAULT] [+3 R”],1
+- While this unit is RILED UP, +3"" R.",,1
+orks_shoota_boyz,Orks,SHOOTA BOYZ,orks_shoota_boyz_detachment_rule_dakka_dakka_dakka_normal,DAKKA! DAKKA! DAKKA!,,,,,INFANTRY ranged attacks have [ASSAULT].,Friendly ORKS INFANTRY units' ranged attacks have [ASSAULT].,[SHOOT] [WEAPONS] [ASSAULT],0
+orks_shoota_boyz,Orks,SHOOTA BOYZ,orks_shoota_boyz_detachment_rule_dakka_dakka_dakka_riled_up,"DAKKA! DAKKA! DAKKA!
+(Riled Up)",,,,,"INFANTRY ranged attacks +3"" R. [+3 R”]","While this unit is RILED UP, friendly ORKS INFANTRY units' ranged attacks have +3"" R.",[SHOOT] [WEAPONS] [+3 R”] [RILED UP],0
