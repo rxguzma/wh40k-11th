@@ -33,9 +33,13 @@ MORE_DAKKA,More Dakka,"MORE_DAKKA_normal, MORE_DAKKA_riled_up","[UNIT] RANGE [IG
 If RILED UP: [SUSTAINED HITS 1]","This unit's ranged attacks have:
 - [IGNORES COVER]
 - If this unit is RILED UP, [SUSTAINED HITS 1]",[UNIT],2,0
-MORE_DAKKA_normal,More Dakka,,[UNIT] RANGE [IGNORES COVER],This unit's ranged attacks have [IGNORES COVER].,[UNIT] [ACTIVE] [SHOOT] [WEAPONS] [IGNORES COVER],2,0
+MORE_DAKKA_normal,More Dakka,,[UNIT] RANGE [IGNORES COVER],"This unit's ranged attacks have:
+- [IGNORES COVER]
+- If this unit is RILED UP, [SUSTAINED HITS 1]",[UNIT] [ACTIVE] [SHOOT] [WEAPONS] [IGNORES COVER],2,0
 MORE_DAKKA_riled_up,"More Dakka
-(Riled Up)",,[UNIT] RANGE [SUSTAINED HITS 1],"While this unit is RILED UP, its ranged attacks also have [SUSTAINED HITS 1].",[UNIT] [ACTIVE] [SHOOT] [WEAPONS] [SUSTAINED HITS 1] [RILED UP],2,0
+(Riled Up)",,[UNIT] RANGE [SUSTAINED HITS 1],"This unit's ranged attacks have:
+- [IGNORES COVER]
+- If this unit is RILED UP, [SUSTAINED HITS 1]",[UNIT] [ACTIVE] [SHOOT] [WEAPONS] [SUSTAINED HITS 1] [RILED UP],2,0
 ONE_LAST_KILL,One Last Kill,,[FIGHT ON DEATH 2+].,"In the Fight phase, when this model is destroyed, if this unit has not been selected to fight this phase, roll one D6:
 - On a 2+, do not remove this model from the battlefield. When this unit has fought, or at the end of the phase (whichever comes first), this model is removed from the battlefield.","MELEE, [FIGHT ON DEATH 2+]",1,
 PROPHET_OF_DA_GREAT_WAAAGH,Prophet of da Great Waaagh! (Aura),,"AURA: ORKS within 6"" — MELEE [+1 TO HIT] [+1 TO WOUND]","While a friendly ORKS unit is within 6"" of this unit, that unit’s melee attacks have:
@@ -241,10 +245,14 @@ Enemy ends move within 8"" and this unit is unengaged:
 - Make a normal move of up to D6"".
 - Or: If this unit is RILED UP, make a normal move of up to 5"".",,2,
 SUPREME_KUNNIN_normal,Supreme Kunnin’,,"REACTIVE MOVE
-Once per phase: Enemy ends move within 8"" and this unit is unengaged: Move D6""","Once per phase, per army: In your opponent's Movement phase, when an enemy unit ends a move within 8"" of this unit, if this unit is unengaged, this unit can make a normal move of up to D6"".",[MOVE] [NO RILED UP],2,0
+Once per phase: Enemy ends move within 8"" and this unit is unengaged: Move D6""","Supreme Kunnin’ (Once per phase, per army): In your opponent’s Movement phase, when an enemy unit ends a move within 8"" of this unit, if this unit is unengaged, this unit can:
+- Make a normal move of up to D6"".
+- Or: If this unit is RILED UP, make a normal move of up to 5"".",[MOVE] [NO RILED UP],2,0
 SUPREME_KUNNIN_riled_up,"Supreme Kunnin’
 (Riled Up)",,"REACTIVE MOVE
-Once per phase: Enemy ends move within 8"" and this unit is unengaged: Move 5"" instead.","Once per phase, per army: In your opponent's Movement phase, when an enemy unit ends a move within 8"" of this unit, if this unit is unengaged and RILED UP, this unit can make a normal move of up to 5"" instead.",[MOVE] [RILED UP],2,0
+Once per phase: Enemy ends move within 8"" and this unit is unengaged: Move 5"" instead.","Supreme Kunnin’ (Once per phase, per army): In your opponent’s Movement phase, when an enemy unit ends a move within 8"" of this unit, if this unit is unengaged, this unit can:
+- Make a normal move of up to D6"".
+- Or: If this unit is RILED UP, make a normal move of up to 5"".",[MOVE] [RILED UP],2,0
 TRAMPLASAQUIG_CHARGE,Tramplasaquig Charge,,Crushing Impact stratagem costs -1 CP when targeting this unit,"When you target this unit with the Crushing Impact stratagem, that use is -1 CP.",MELEE,2,
 TRANSPORT_GORK_MORK,Transport 12,,Transport capacity 12 Orks Infantry (Mega Armour/Jump Pack = 2; no Ghaz),Transport: This model has a transport capacity of 12 ORKS INFANTRY models. It cannot transport GHAZGHKULL THRAKA models. Each MEGA ARMOUR / JUMP PACK model takes up the space of 2 models.,,3,
 TRANSPORT_HUNTA_RIG,Transport 22,,Transport capacity 22 BEAST SNAGGA INFANTRY,Transport: This model has a transport capacity of 22 BEAST SNAGGAS INFANTRY models.,,3,

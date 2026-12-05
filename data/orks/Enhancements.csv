@@ -28,9 +28,13 @@ orks_green_tide_enhancement_ardboyz,orks_green_tide,'ARDBOYZ (UP),,25,TRUE,"BOYZ
 orks_bully_boyz_enhancement_wimp_kickaz,orks_bully_boyz,WIMP-KICKAZ (UP),"orks_bully_boyz_enhancement_wimp_kickaz_normal, orks_bully_boyz_enhancement_wimp_kickaz_riled_up",15,TRUE,NOBZ unit only. Engaged enemy that Falls Back must use desperate escape; -1 hazard rolls if this unit is RILED UP. [FORCE DESPERATE ESCAPE] [ENEMY -1 HAZARD],"NOBZ unit only. When an enemy unit engaged with this unit is selected to make a fall-back move:
 - That enemy unit must select the desperate escape mode.
 - If this unit is RILED UP, that enemy unit has -1 to the hazard rolls made for that desperate escape.",[UNIT],0
-orks_bully_boyz_enhancement_wimp_kickaz_normal,orks_bully_boyz,WIMP-KICKAZ (UP),,,0,NOBZ unit only. Engaged enemy that Falls Back must use desperate escape. [FORCE DESPERATE ESCAPE],"NOBZ unit only. When an enemy unit engaged with this unit is selected to make a fall-back move, that enemy unit must select the desperate escape mode.",[UNIT] [MOVE] [FORCE DESPERATE ESCAPE],0
+orks_bully_boyz_enhancement_wimp_kickaz_normal,orks_bully_boyz,WIMP-KICKAZ (UP),,,0,NOBZ unit only. Engaged enemy that Falls Back must use desperate escape. [FORCE DESPERATE ESCAPE],"NOBZ unit only. When an enemy unit engaged with this unit is selected to make a fall-back move:
+- That enemy unit must select the desperate escape mode.
+- If this unit is RILED UP, that enemy unit has -1 to the hazard rolls made for that desperate escape.",[UNIT] [MOVE] [FORCE DESPERATE ESCAPE],0
 orks_bully_boyz_enhancement_wimp_kickaz_riled_up,orks_bully_boyz,"WIMP-KICKAZ (UP)
-(Riled Up)",,,0,NOBZ unit only. Enemy desperate escape hazard rolls have -1. [ENEMY -1 HAZARD],"While this unit is RILED UP, an enemy unit engaged with this unit has -1 to the hazard rolls made for that desperate escape.",[UNIT] [MOVE] [ENEMY -1 HAZARD] [RILED UP],0
+(Riled Up)",,,0,NOBZ unit only. Enemy desperate escape hazard rolls have -1. [ENEMY -1 HAZARD],"NOBZ unit only. When an enemy unit engaged with this unit is selected to make a fall-back move:
+- That enemy unit must select the desperate escape mode.
+- If this unit is RILED UP, that enemy unit has -1 to the hazard rolls made for that desperate escape.",[UNIT] [MOVE] [ENEMY -1 HAZARD] [RILED UP],0
 orks_bully_boyz_enhancement_tellyporta_boss,orks_bully_boyz,TELLYPORTA BOSS,,20,FALSE,MEGA ARMOUR model only. Unit has [DEEP STRIKE],MEGA ARMOUR model only. This unit (excluding VEHICLE units) has Deep Strike.,[UNIT] [COMMAND] [MOVE] [DEEP STRIKE],1
 orks_taktikal_brigade_enhancement_kill_kommanda,orks_taktikal_brigade,KILL KOMMANDA,,20,FALSE,BIG MEK / WARBOSS INFANTRY model only. While part of an attached unit: [INFILTRATORS] [STEALTH],"BIG MEK / WARBOSS INFANTRY model only. While this model is part of an attached unit, this model has:
 - Infiltrators
@@ -84,10 +88,14 @@ End of opponent's Move, if unengaged, Move D6"". If RILED UP, re-roll that D6.",
 - Up to D6"".
 - If this unit is RILED UP, you can re-roll that D6.",[ONCE PER GAME],
 orks_brute_bosses_enhancement_morgogs_finkin_cap_normal,orks_brute_bosses,MORGOG'S FINKIN' CAP,,,0,"WARBOSS. Once per battle
-End of opponent's Move, if unengaged, Move D6"".","WARBOSS model only. Once per battle, per army: At the end of your opponent's Movement phase, if this unit is unengaged, it can make a normal move of up to D6"".",[MOVE] [ONCE PER GAME] [NO RILED UP],0
+End of opponent's Move, if unengaged, Move D6"".","WARBOSS model only. (Once per battle, per army) At the end of your opponent's Movement phase, if this unit is unengaged, this unit can make a normal move of:
+- Up to D6"".
+- If this unit is RILED UP, you can re-roll that D6.",[MOVE] [ONCE PER GAME] [NO RILED UP],0
 orks_brute_bosses_enhancement_morgogs_finkin_cap_riled_up,orks_brute_bosses,"MORGOG'S FINKIN' CAP
 (Riled Up)",,,0,"WARBOSS. Once per battle
-End of opponent's Move, if unengaged, Move D6""; re-roll that D6.","WARBOSS model only. Once per battle, per army: At the end of your opponent's Movement phase, if this unit is unengaged, it can make a normal move of up to D6"". If this unit is RILED UP, you can re-roll that D6.",[MOVE] [ONCE PER GAME] [RILED UP],0
+End of opponent's Move, if unengaged, Move D6""; re-roll that D6.","WARBOSS model only. (Once per battle, per army) At the end of your opponent's Movement phase, if this unit is unengaged, this unit can make a normal move of:
+- Up to D6"".
+- If this unit is RILED UP, you can re-roll that D6.",[MOVE] [ONCE PER GAME] [RILED UP],0
 orks_brute_bosses_enhancement_da_gobshot_thunderbuss,orks_brute_bosses,DA GOBSHOT THUNDERBUSS,,20,FALSE,"WARBOSS model only.
 Gains Da Gobshot Thunderbuss.","WARBOSS model only. This model has the following weapon:
 Da Gobshot Thunderbuss [LETHAL HITS: non-MONSTER / VEHICLE, RAPID FIRE 6]
@@ -116,10 +124,14 @@ Ranged gain [ANTI-INFANTRY 4+], [DEVASTATING WOUNDS], and [SUPA-HAZARDOUS].","OR
 orks_shoota_boyz_enhancement_targetin_squigs,orks_shoota_boyz,TARGETIN' SQUIGS,,20,FALSE,"BIG MEK / BIGBOSS / WARBOSS model
 Ranged excluding [TORRENT] have +3"" R.","BIG MEK/BIGBOSS/WARBOSS model only. This unit's ranged attacks (excluding [TORRENT] attacks) have +3"" R.",,
 orks_rollin_deff_enhancement_targetin_gizmos_cover,orks_rollin_deff,"Targetin’ Gizmos
-Ignores Cover",,,0,BIG MEK embarked: [IGNORES COVER],"While a BIG MEK model is embarked within this unit, this unit’s ranged attacks have [IGNORES COVER].",[SHOOT] [WEAPONS] [ACTIVE] [IGNORES COVER],0
+Ignores Cover",,,0,BIG MEK embarked: [IGNORES COVER],"WAGON unit only. While a BIG MEK model is embarked within this unit, this unit’s ranged attacks have [IGNORES COVER]. If the Waaagh! is active for this unit, this unit’s ranged attacks also have [SUSTAINED HITS 1].",[SHOOT] [WEAPONS] [ACTIVE] [IGNORES COVER],0
 orks_rollin_deff_enhancement_targetin_gizmos_sustained,orks_rollin_deff,"Targetin’ Gizmos
-Sustained Hits 1",,,0,BIG MEK embarked and RILED UP: [SUSTAINED HITS 1],"While a BIG MEK model is embarked and this unit is RILED UP, this unit’s ranged attacks have [SUSTAINED HITS 1].",[SHOOT] [WEAPONS] [ACTIVE] [SUSTAINED HITS 1] [RILED UP],0
+Sustained Hits 1",,,0,BIG MEK embarked and RILED UP: [SUSTAINED HITS 1],"WAGON unit only. While a BIG MEK model is embarked within this unit, this unit’s ranged attacks have [IGNORES COVER]. If the Waaagh! is active for this unit, this unit’s ranged attacks also have [SUSTAINED HITS 1].",[SHOOT] [WEAPONS] [ACTIVE] [SUSTAINED HITS 1] [RILED UP],0
 orks_blitz_brigade_enhancement_targetin_gizmos_cover,orks_blitz_brigade,"TARGETIN’ GIZMOS (UP)
-Ignores Cover",,,0,BIG MEK embarked: [IGNORES COVER],"While a BIG MEK model is embarked within this unit, this unit’s ranged attacks have [IGNORES COVER].",[SHOOT] [WEAPONS] [ACTIVE] [IGNORES COVER],0
+Ignores Cover",,,0,BIG MEK embarked: [IGNORES COVER],"WAGON unit only. While a BIG MEK model is embarked within this unit:
+- This unit's ranged attacks have [IGNORES COVER].
+- If this unit is RILED UP, this unit's ranged attacks have [SUSTAINED HITS 1].",[SHOOT] [WEAPONS] [ACTIVE] [IGNORES COVER],0
 orks_blitz_brigade_enhancement_targetin_gizmos_sustained,orks_blitz_brigade,"TARGETIN’ GIZMOS (UP)
-Sustained Hits 1",,,0,BIG MEK embarked and RILED UP: [SUSTAINED HITS 1],"While a BIG MEK model is embarked and this unit is RILED UP, this unit’s ranged attacks have [SUSTAINED HITS 1].",[SHOOT] [WEAPONS] [ACTIVE] [SUSTAINED HITS 1] [RILED UP],0
+Sustained Hits 1",,,0,BIG MEK embarked and RILED UP: [SUSTAINED HITS 1],"WAGON unit only. While a BIG MEK model is embarked within this unit:
+- This unit's ranged attacks have [IGNORES COVER].
+- If this unit is RILED UP, this unit's ranged attacks have [SUSTAINED HITS 1].",[SHOOT] [WEAPONS] [ACTIVE] [SUSTAINED HITS 1] [RILED UP],0
