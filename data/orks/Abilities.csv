@@ -1,5 +1,5 @@
 Ability_ID,Ability Name,Effect_IDs,Short_Description,Long_Description,Tags,Visibility_ID,Default_Active
-BOMB_SQUIG,Bomb Squig,,"Once per battle: after Normal move, D3 mortals to visible enemy within 12"" on 3+","Bomb Squig (Once per battle, per unit): In your Movement phase, when this unit ends a normal move, you can select one visible enemy unit within 12"" of this unit and roll one D6. On a 3+, that enemy unit suffers D3 mortal wounds. Place one Bomb Squig token next to the unit, removing it after this ability is used.",,2,
+BOMB_SQUIG,Bomb Squig,,"Once per battle: after Normal move, D3 mortals to visible enemy within 12"" on 3+","Bomb Squig (Once per battle, per unit): In your Movement phase, when this unit ends a normal move, you can select one visible enemy unit within 12"" of this unit and roll one D6. On a 3+, that enemy unit suffers D3 mortal wounds. Place one Bomb Squig token next to the unit, removing it after this ability is used.",[ONCE PER GAME],2,
 CLEAVE 1,CLEAVE 1,,Add +1 melee attack per 5 target models [CLEAVE 1],"When determining this melee weapon’s number of attacks, add 1 for every five models in the target unit, rounding down.","MELEE, [CLEAVE 1]",2,
 CLEAVE 2,CLEAVE 2,,Add +2 attack dice per 5 target models if targeting one unit [CLEAVE 2],"Each time you gather attack dice for this weapon, if you only selected one target for all of this weapon’s attacks, add 2 additional attack dice for every five models that were in the target unit in the Select Targets step, rounding down.","MELEE, [CLEAVE 2]",2,
 KOMBI,KOMBI,,Choose one profile [KOMBI],"Before selecting targets for this weapon, select one of its eligible profiles to make an attack with.","SHOOT, [KOMBI]",2,
@@ -47,7 +47,7 @@ PSYCHIC,PSYCHIC,,Wounds from this weapon count as Psychic Attacks,"If this weapo
 PULSA_ROKKIT,Pulsa Rokkit,,"Once per battle vs MONSTER / VEHICLE 24"" 
 RANGE [+1 AP] and [LETHAL HITS]","Pulsa Rokkit (Once per battle, per unit): In your Shooting phase, when this unit is selected to shoot, you can select one enemy MONSTER / VEHICLE unit within 24"" of this unit. If you do, this unit’s attacks that target that unit have:
 - +1 AP
-- [LETHAL HITS].",[ACTIVE] [SHOOT] [WEAPONS] [+1 AP] [LETHAL HITS],2,0
+- [LETHAL HITS].",[ACTIVE] [SHOOT] [WEAPONS] [+1 AP] [LETHAL HITS] [ONCE PER GAME],2,0
 PYROMANIAKS,Pyromaniaks,"PYROMANIAKS_REROLL_ONES, PYROMANIAKS_REROLL_ALL","[RE-ROLL 1S TO WOUND] if within 6"". If on Objective: [RE-ROLL ALL WOUNDS]","Each time a model in this unit makes a ranged attack with a burna that targets an enemy unit within 6"", re-roll a Wound roll of 1. If the target of that attack is also within range of an objective marker, you can re-roll the Wound roll instead.",,2,
 SHOKK_BOOSTA,Shokk-boosta,,[UNIT] ADVANCE: [ADVANCE 6]; move through models; Hazard per model,"In your Movement phase, when this unit is selected to make an advance move, you can use this ability. If you do:
 - This unit can change that advance roll to a 6.
@@ -85,7 +85,7 @@ Every Spanner is equipped with: close combat weapon; big shoota. Every Burna Boy
 WAAAGH_BANNER,Waaagh! Banner,,[UNIT] ANYTIME: +1 Charge,This unit has +1 to charge rolls.,[MELEE] [UNIT],2,0
 WAAAGH_WAZDAKKA,Waaagh! Wazdakka,,IF WARLORD: WARBIKERS are [BATTLELINE],"If this model is your WARLORD, WARBIKER units from your army have the BATTLELINE keyword.",[BATTLELINE],2,0
 AERIAL_MANOEUVRE,Aerial Manoeuvre,,End opponent’s FIGHT phase: if unengaged [STRATEGIC RESERVES],"At the end of your opponent’s Fight phase, if this unit is unengaged, you can place this unit in strategic reserves.",[MELEE] [STRATEGIC RESERVES],2,0
-AMMO_RUNTS,Ammo Runts,,Once per battle — RANGE [+1 TO HIT],"Ammo Runts (Once per battle, per unit): In your Shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this unit’s ranged attacks have +1 to hit rolls. Place any number of Ammo Runt tokens next to the unit, removing them when this ability is used.",[UNIT] [ACTIVE] [SHOOT] [WEAPONS] [+1 TO HIT],2,0
+AMMO_RUNTS,Ammo Runts,,Once per battle — RANGE [+1 TO HIT],"Ammo Runts (Once per battle, per unit): In your Shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this unit’s ranged attacks have +1 to hit rolls. Place any number of Ammo Runt tokens next to the unit, removing them when this ability is used.",[UNIT] [ACTIVE] [SHOOT] [WEAPONS] [+1 TO HIT] [ONCE PER GAME],2,0
 BEASTSCENT,Beastscent (Wurrboy Psychic Lvl 1),,"[Disembark] the [ALL ATTACKS]
  vs MONSTER / VEHICLE [+1 TO WOUND]
 Test on D6, battle-shock on a 1","In your Movement phase, when a unit embarked within this unit is selected to make a disembark move, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:
@@ -168,7 +168,7 @@ GET_OUT_DA_WAY,Get Out da Way!,,CHARGE: excludes MONSTER / VEHICLE models [MOVE 
 HIGH_SPEED_CARNAGE,High-speed Carnage,,CHARGE this turn — MELEE [+1 S] [+1 D],"If this unit made a charge move this turn, this unit’s melee attacks have +1S and +1D.",[ACTIVE] [MELEE] [WEAPONS] [+1 S] [+1 D],2,0
 IDOL_OF_BELLIGERENCE,Idol of Belligerence,,Disembarking units are RILED UP,"In your Movement phase, when a unit embarked within this unit is selected to make a disembark move, that unit is RILED UP until the start of your next turn.",,2,
 INFILTRATORS,Infiltrators,,ANYTIME [INFILTRATORS],CORE: Infiltrators,[INFILTRATORS],1,1
-MAKARI_HOIST_DAT_BANNER,"Makari, Hoist Dat Banner!",,Once per battle: RILED UP number of units equal to current round,"Makari, Hoist Dat Banner! (Once per battle, per army): In your Movement phase, you can select a number of friendly ORKS units equal to or less than the current battle round number. Those units are RILED UP until the start of your next turn. Place one Makari token next to the unit, removing it after this ability is used.",,2,
+MAKARI_HOIST_DAT_BANNER,"Makari, Hoist Dat Banner!",,Once per battle: RILED UP number of units equal to current round,"Makari, Hoist Dat Banner! (Once per battle, per army): In your Movement phase, you can select a number of friendly ORKS units equal to or less than the current battle round number. Those units are RILED UP until the start of your next turn. Place one Makari token next to the unit, removing it after this ability is used.",[ONCE PER GAME],2,
 MOBBED,Mobbed,,"CHARGE: Engaged MONSTER / VEHICLE take [-1 BATTLESHOCK]
 If 13+ models [-2 BATTLE-SHOCK]","When this unit ends a charge move, each enemy MONSTER / VEHICLE unit engaged with this unit makes a battle-shock roll:
 - With -1 to that battle-shock roll
@@ -246,7 +246,7 @@ DA_JUMP,Da Jump,,[UNIT] Psychic: on 2+ → Strategic Reserves and [DEEP STRIKE],
 - This unit has Deep Strike.",[DEEP STRIKE] [UNIT],2,
 DEFF_FROM_THE_SHADOWS,Deff from the Shadows,,"From battle round 1 onwards, [INGRESS] from SR at end of opponent Movement.","Deff from the Shadows (First battle round onwards): At the end of your opponent's Movement phase, if this unit is in strategic reserves, this unit can make an Ingress move.",[INGRESS],2,
 BOSS_AMMO_RUNT,Boss' Ammo Runt,,"Once per battle. 
-RANGE [+1 TO HIT]","Boss' Ammo Runt (Once per battle, per unit): In your Shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this model's ranged attacks have +1 to hit rolls. Place a Boss' Ammo Runt token next to the unit, removing it when this ability is used.",[SHOOT] [WEAPONS] [ACTIVE] [+1 TO HIT],2,0
+RANGE [+1 TO HIT]","Boss' Ammo Runt (Once per battle, per unit): In your Shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this model's ranged attacks have +1 to hit rolls. Place a Boss' Ammo Runt token next to the unit, removing it when this ability is used.",[SHOOT] [WEAPONS] [ACTIVE] [+1 TO HIT] [ONCE PER GAME],2,0
 COMPOSITION_WARBOSS,Unit Composition (Warboss),,1 Warboss. Default Kustom Choppa + Kustom Shoota.,"UNIT COMPOSITION: 1 Warboss model.
 
 This model is equipped with: 1 Kustom Choppa; 1 Kustom Shoota.
@@ -272,7 +272,7 @@ COMPOSITION_BIG_MEK,Unit Composition (Big Mek),,1 Big Mek. Kustom Mega-blasta + 
 This model is equipped with: 1 Kustom Mega-blasta; 1 Power Klaw.
 
 WARGEAR OPTIONS: This model's Power Klaw can be replaced with 1 Drilla. This model's Kustom Mega-blasta can be replaced with 1 Traktor Blasta.",,3,
-FIX_DAT_ARMOUR,Fix Dat Armour Up,,"Once per battle, heal 3 wounds.","Fix Dat Armour Up (Once per battle, per unit): In your Command phase, this unit heals 3 wounds. Place a Grot Oiler token next to the unit, removing it when this ability is used.",,2,
+FIX_DAT_ARMOUR,Fix Dat Armour Up,,"Once per battle, heal 3 wounds.","Fix Dat Armour Up (Once per battle, per unit): In your Command phase, this unit heals 3 wounds. Place a Grot Oiler token next to the unit, removing it when this ability is used.",[ONCE PER GAME],2,
 COMPOSITION_BIG_MEK_MA,Unit Composition (Big Mek in Mega Armour),,1 Big Mek in Mega Armour. Kustom Shoota + Power Klaw.,"UNIT COMPOSITION: 1 Big Mek in Mega Armour model.
 
 This model is equipped with: 1 Kustom Shoota; 1 Power Klaw.
@@ -289,8 +289,8 @@ GET_BACK_IN_DA_RACE,Get Back in da Race,,"Once per BR: Speed Freeks within 6"" u
 FUEL_MIXA_GROB,Fuel-mixa Grob,,[UNIT] ADVANCE [+1 M”],This unit has +1 to advance rolls.,[UNIT] [ACTIVE] [STATS] [+1 M”],2,0
 CRUDE_SURGERY,Crude Surgery,,In Command phase: Heals 3 wounds,"In your Command phase, this unit heals 3 wounds.",,2,
 CANT_CUT_DAT_BIT,Can't Cut Dat Bit,,"Once per battle.
-Crude Surgery is D3+3","Can't Cut Dat Bit (Once per battle, per unit): When this model uses its Crude Surgery ability you can add D3 to the number of wounds healed.  Place a Grot Orderly token next to the unit, removing it when this ability is used.",,2,
-PUSH_DAT_BIT_BACK,Push Dat Bit Back,,"Once per battle: Beast Snagga within 6"" heals 3.","Push Dat Bit Back (Once per battle, per unit): In your Command phase, select one friendly BEAST SNAGGA unit within 6"" of this unit. That unit heals 3 wounds. Place a Grot Orderly token next to the unit, removing it when this ability is used.",,2,
+Crude Surgery is D3+3","Can't Cut Dat Bit (Once per battle, per unit): When this model uses its Crude Surgery ability you can add D3 to the number of wounds healed.  Place a Grot Orderly token next to the unit, removing it when this ability is used.",[ONCE PER GAME],2,
+PUSH_DAT_BIT_BACK,Push Dat Bit Back,,"Once per battle: Beast Snagga within 6"" heals 3.","Push Dat Bit Back (Once per battle, per unit): In your Command phase, select one friendly BEAST SNAGGA unit within 6"" of this unit. That unit heals 3 wounds. Place a Grot Orderly token next to the unit, removing it when this ability is used.",[ONCE PER GAME],2,
 HARDY_BILIOUS,Hardy Bioniks,,Attack Strength higher Toughness: [INCOMING -1 TO WOUND],"Each time an attack targets this unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of this unit, subtract 1 from the Wound roll.","SHOOT, MELEE, INCOMING -1 TO WOUND",2,
 RIDIN_WIV_DA_HERD,Ridin' wiv da Herd,,"If attached to a Mounted unit, loses Infantry, gains Mounted and [+4 M”]","While this model is attached to a MOUNTED unit, this model:
 - Does not have INFANTRY

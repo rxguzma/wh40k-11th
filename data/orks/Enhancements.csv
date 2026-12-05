@@ -1,6 +1,6 @@
 Enhancement_ID,Detachment_ID,Enhancement_Name,Effect_IDs,Points,Repeatable,Short_Description,Long_Description,Tags,Default_Active
 orks_war_horde_enhancement_headwoppas_killchoppa,orks_war_horde,HEADWOPPA'S KILLCHOPPA,,15,FALSE,"ORKS model only. If this unit charged this turn, this model’s melee attacks have [+1 AP].","ORKS model only. If this unit made a charge move this turn, this model's melee attacks have +1 AP.",[MELEE] [WEAPONS] [ACTIVE] [+1 AP],0
-orks_war_horde_enhancement_da_boss_is_watchin,orks_war_horde,DA BOSS IS WATCHIN',,25,FALSE,"ORKS model only. Once per battle, per army: in your Movement phase, this unit is RILED UP until the start of your next turn. [RILED UP] [INVULNERABLE SAVE 5+]","ORKS model only. (Once per battle, per army) In your Movement phase, you can use this ability. If you do, this unit is RILED UP until the start of your next turn.",[UNIT] [MOVE] [SHOOT] [MELEE] [ACTIVE] [RILED UP] [INVULNERABLE SAVE 5+],0
+orks_war_horde_enhancement_da_boss_is_watchin,orks_war_horde,DA BOSS IS WATCHIN',,25,FALSE,"ORKS model only. Once per battle, per army: in your Movement phase, this unit is RILED UP until the start of your next turn. [RILED UP] [INVULNERABLE SAVE 5+]","ORKS model only. (Once per battle, per army) In your Movement phase, you can use this ability. If you do, this unit is RILED UP until the start of your next turn.",[UNIT] [MOVE] [SHOOT] [MELEE] [ACTIVE] [RILED UP] [INVULNERABLE SAVE 5+] [ONCE PER GAME],0
 orks_war_horde_enhancement_kunnin_but_brutal,orks_war_horde,KUNNIN' BUT BRUTAL,,20,FALSE,ORKS model only. [FALL BACK AND SHOOT] [FALL BACK AND CHARGE],"ORKS model only. When this unit is selected to make a fall-back move, that fall-back move does not prevent this unit from being eligible to shoot / declare a charge.",[UNIT] [MOVE] [SHOOT] [MELEE] [FALL BACK AND SHOOT] [FALL BACK AND CHARGE],0
 orks_war_horde_enhancement_follow_me_ladz,orks_war_horde,FOLLOW ME LADZ,,20,FALSE,ORKS model only. This unit has [+2 M”].,"ORKS model only. This unit has +2"" M.",[UNIT] [MOVE] [STATS] [+2 M”],1
 orks_freebooter_krew_enhancement_bionik_workshop,orks_freebooter_krew,Bionik Workshop,,15,FALSE,"BIG MEK or PAINBOY. At Battle’s start, roll D3:
@@ -66,7 +66,7 @@ orks_flyboyz_enhancement_flyboss,orks_flyboyz,FLYBOSS (UP),,20,TRUE,"ORKS AIRCRA
 orks_flyboyz_enhancement_impulsive_recon,orks_flyboyz,IMPULSIVE RECON (UP),,15,TRUE,"ORKS AIRCRAFT unit only. In the first Movement phase, this unit can make an ingress move. [INGRESS MOVE]","ORKS AIRCRAFT unit only. In your first Movement phase, this unit can make an ingress move.",[MOVE] [INGRESS MOVE],0
 orks_brute_bosses_enhancement_surly_as_a_squiggoth,orks_brute_bosses,SURLY AS A SQUIGGOTH,,25,FALSE,"INFANTRY WARBOSS.
 Once per battle, if model is destroyed, on a 2+ return with 3 wounds.","INFANTRY WARBOSS model only. (Once per battle, per army) At the end of a phase in which this model is destroyed, roll one D6:
-- On a 2+, set this model back up on the battlefield as close as possible to where it was destroyed, unengaged, with 3 wounds remaining.",[COMMAND] [MOVE] [SHOOT] [MELEE],
+- On a 2+, set this model back up on the battlefield as close as possible to where it was destroyed, unengaged, with 3 wounds remaining.",[COMMAND] [MOVE] [SHOOT] [MELEE] [ONCE PER GAME],
 orks_brute_bosses_enhancement_brutal_but_kunnin,orks_brute_bosses,BRUTAL BUT KUNNIN',,30,FALSE,"WARBOSS model only.
 Model melee have +1 D. [+1 D]",WARBOSS model only. This model's melee attacks have +1 D.,[MELEE] [WEAPONS] [+1 D],1
 orks_brute_bosses_enhancement_blitzboss,orks_brute_bosses,BLITZBOSS,,20,FALSE,"WARBOSS. TRANSPORT its embarked in has +2"" M and 5+ InSv.
@@ -79,7 +79,7 @@ Re-roll hit rolls of 1. [RE-ROLL 1S TO HIT] [RE-ROLL 1S TO HIT]",WARBOSS model o
 orks_brute_bosses_enhancement_morgogs_finkin_cap,orks_brute_bosses,MORGOG'S FINKIN' CAP,,50,FALSE,"WARBOSS. Once per battle
 End of opponent's Move, if unengaged, Move D6"". If RILED UP, re-roll that D6.","WARBOSS model only. (Once per battle, per army) At the end of your opponent's Movement phase, if this unit is unengaged, this unit can make a normal move of:
 - Up to D6"".
-- If this unit is RILED UP, you can re-roll that D6.",[MOVE],
+- If this unit is RILED UP, you can re-roll that D6.",[MOVE] [ONCE PER GAME],
 orks_brute_bosses_enhancement_da_gobshot_thunderbuss,orks_brute_bosses,DA GOBSHOT THUNDERBUSS,,20,FALSE,"WARBOSS model only.
 Gains Da Gobshot Thunderbuss.","WARBOSS model only. This model has the following weapon:
 Da Gobshot Thunderbuss [LETHAL HITS: non-MONSTER / VEHICLE, RAPID FIRE 6]
