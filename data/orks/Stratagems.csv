@@ -11,13 +11,24 @@ orks_war_horde_stratagem_hit_em_harder_1cp,orks_war_horde,HIT 'EM HARDER,,1,Figh
 TARGET: That ORKS unit.
 
 EFFECT: Your unit's melee attacks have [LETHAL HITS].","MELEE, [LETHAL HITS]"
-orks_war_horde_stratagem_orks_is_never_beaten_1cp,orks_war_horde,ORKS IS NEVER BEATEN,,1,"Fight: non-TITANIC fight-on-death 
+orks_war_horde_stratagem_orks_is_never_beaten_1cp,orks_war_horde,ORKS IS NEVER BEATEN,"orks_war_horde_stratagem_orks_is_never_beaten_1cp_normal, orks_war_horde_stratagem_orks_is_never_beaten_1cp_riled_up",1,"Fight: non-TITANIC fight-on-death 
 on 4+ (3+ if RILED UP).","WHEN: Fight phase, when an enemy unit targets a friendly ORKS unit (excluding TITANIC units).
 
 TARGET: That ORKS unit.
 
 EFFECT: When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if your unit is RILED UP.
 - On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",MELEE
+orks_war_horde_stratagem_orks_is_never_beaten_1cp_normal,orks_war_horde,ORKS IS NEVER BEATEN,,1,Fight: non-TITANIC fight-on-death on 4+.,"WHEN: Fight phase, when an enemy unit targets a friendly ORKS (excluding TITANIC) unit.
+
+TARGET: That ORKS (excluding TITANIC) unit.
+
+EFFECT: When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6. On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",[MELEE]
+orks_war_horde_stratagem_orks_is_never_beaten_1cp_riled_up,orks_war_horde,"ORKS IS NEVER BEATEN
+(Riled Up)",,1,Fight: RILED UP non-TITANIC fight-on-death on 3+.,"WHEN: Fight phase, when an enemy unit targets a friendly RILED UP ORKS (excluding TITANIC) unit.
+
+TARGET: That RILED UP ORKS (excluding TITANIC) unit.
+
+EFFECT: When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6. On a 3+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",[MELEE] [RILED UP]
 orks_war_horde_stratagem_mow_em_down_1cp,orks_war_horde,MOW 'EM DOWN,,1,Fight: Charging non-WALKER VEHICLE melee gains [CLEAVE 1] (or +1 CLEAVE).,"WHEN: Fight phase, when a friendly ORKS VEHICLE unit (excluding WALKER units) that made a charge move this turn is selected to fight.
 
 TARGET: That ORKS VEHICLE unit.
@@ -116,7 +127,7 @@ orks_green_tide_stratagem_ere_we_go_1cp,orks_green_tide,'ERE WE GO,,1,"MOVE: BEA
 TARGET: That BEAST SNAGGA BOYZ / BOYZ unit.
 
 EFFECT: Your unit has +2 to advance rolls.",MOVE
-orks_bully_boyz_stratagem_too_arrogant_to_die_1cp,orks_bully_boyz,TOO ARROGANT TO DIE,,1,"MEGANOBZ / NOBZ
+orks_bully_boyz_stratagem_too_arrogant_to_die_1cp,orks_bully_boyz,TOO ARROGANT TO DIE,"orks_bully_boyz_stratagem_too_arrogant_to_die_1cp_normal, orks_bully_boyz_stratagem_too_arrogant_to_die_1cp_riled_up",1,"MEGANOBZ / NOBZ
 MELEE: Fight-on-death on 4+
 RILED UP on 3+","WHEN: Fight phase, when an enemy unit targets a friendly MEGANOBZ / NOBZ unit.
 
@@ -124,6 +135,19 @@ TARGET: That MEGANOBZ / NOBZ unit.
 
 EFFECT: When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if your unit is RILED UP:
 - On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",MELEE
+orks_bully_boyz_stratagem_too_arrogant_to_die_1cp_normal,orks_bully_boyz,TOO ARROGANT TO DIE,,1,"MEGANOBZ / NOBZ
+MELEE: Fight-on-death on 4+","WHEN: Fight phase, when an enemy unit targets a friendly MEGANOBZ / NOBZ unit.
+
+TARGET: That MEGANOBZ / NOBZ unit.
+
+EFFECT: When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6. On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",[MELEE]
+orks_bully_boyz_stratagem_too_arrogant_to_die_1cp_riled_up,orks_bully_boyz,"TOO ARROGANT TO DIE
+(Riled Up)",,1,"MEGANOBZ / NOBZ
+MELEE: Fight-on-death on 3+ while RILED UP","WHEN: Fight phase, when an enemy unit targets a friendly RILED UP MEGANOBZ / NOBZ unit.
+
+TARGET: That RILED UP MEGANOBZ / NOBZ unit.
+
+EFFECT: When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6. On a 3+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",[MELEE] [RILED UP]
 orks_bully_boyz_stratagem_armed_to_da_teef_1cp,orks_bully_boyz,ARMED TO DA TEEF,"orks_bully_boyz_stratagem_armed_to_da_teef_1cp_normal, orks_bully_boyz_stratagem_armed_to_da_teef_1cp_riled_up",1,"MEGANOBZ / NOBZ
 SHOOT or MELEE: [RE-ROLL 1S TO HIT]
 If RILED UP: [RE-ROLL ALL HITS]","WHEN: Your Shooting phase or the Fight phase, when a friendly MEGANOBZ / NOBZ unit is selected to attack.
@@ -132,7 +156,7 @@ TARGET: That MEGANOBZ / NOBZ unit.
 
 EFFECT: Your unit's attacks can:
 - Re-roll hit rolls of 1.
-- If your unit is RILED UP, re-roll hit rolls.","SHOOT, MELEE, [EXCLUSIVE]"
+- If your unit is RILED UP, re-roll hit rolls.","SHOOT, MELEE"
 orks_bully_boyz_stratagem_armed_to_da_teef_1cp_normal,orks_bully_boyz,ARMED TO DA TEEF,,1,"MEGANOBZ / NOBZ
 SHOOT or MELEE: [RE-ROLL 1S TO HIT]","WHEN: Your Shooting phase or the Fight phase, when a friendly MEGANOBZ / NOBZ unit is selected to attack.
 
@@ -145,7 +169,7 @@ SHOOT or MELEE: [RE-ROLL ALL HITS]","WHEN: Your Shooting phase or the Fight phas
 
 TARGET: That MEGANOBZ / NOBZ unit.
 
-EFFECT: If your unit is RILED UP, re-roll hit rolls.","SHOOT, MELEE, WEAPONS, ACTIVE, [RE-ROLL ALL HITS]"
+EFFECT: If your unit is RILED UP, re-roll hit rolls.","SHOOT, MELEE, WEAPONS, ACTIVE, [RE-ROLL ALL HITS] [RILED UP]"
 orks_bully_boyz_stratagem_hulking_brutes_1cp,orks_bully_boyz,HULKING BRUTES,,1,"Enemy SHOOTING
 MEGANOBZ / NOBZ
 1 CP: -1 To Wound for higher Strength
@@ -195,11 +219,22 @@ MONSTERS / VEHICLES take an extra hazard rolls.","WHEN: Your opponent's Movement
 TARGET: That BEAST SNAGGA unit.
 
 EFFECT: When an enemy unit engaged with your unit is selected to make a fall-back move, that enemy unit must use the desperate escape mode. If that enemy unit is a MONSTER / VEHICLE unit, that enemy unit makes three additional hazard rolls for each BEAST SNAGGA unit it is engaged with, with -1 from those hazard rolls if that enemy unit is battle-shocked.",
-orks_da_big_hunt_stratagem_goaded_into_action_1cp,orks_da_big_hunt,GOADED INTO ACTION,,1,"Opp Shooting: unengaged BEAST SNAGGA that lost a wound surge D6"" (re-roll if RILED UP).","WHEN: Your opponent's Shooting phase, when an enemy unit has shot.
+orks_da_big_hunt_stratagem_goaded_into_action_1cp,orks_da_big_hunt,GOADED INTO ACTION,"orks_da_big_hunt_stratagem_goaded_into_action_1cp_normal, orks_da_big_hunt_stratagem_goaded_into_action_1cp_riled_up",1,"Opp Shooting: unengaged BEAST SNAGGA that lost a wound surge D6"" (re-roll if RILED UP).","WHEN: Your opponent's Shooting phase, when an enemy unit has shot.
 
 TARGET: One friendly unengaged BEAST SNAGGA unit that lost a wound as a result of those attacks.
 
 EFFECT: Your unit can make a surge move of up to D6"". If your unit is RILED UP, it can re-roll that D6.",
+orks_da_big_hunt_stratagem_goaded_into_action_1cp_normal,orks_da_big_hunt,GOADED INTO ACTION,,1,"Opp Shooting: unengaged BEAST SNAGGA that lost a wound surge D6"".","WHEN: Your opponent's Shooting phase, when an enemy unit has shot.
+
+TARGET: One friendly unengaged BEAST SNAGGA unit that lost a wound as a result of those attacks.
+
+EFFECT: Your unit can make a surge move of up to D6"".",[SHOOT]
+orks_da_big_hunt_stratagem_goaded_into_action_1cp_riled_up,orks_da_big_hunt,"GOADED INTO ACTION
+(Riled Up)",,1,"Opp Shooting: RILED UP unengaged BEAST SNAGGA that lost a wound surge D6""; re-roll that D6.","WHEN: Your opponent's Shooting phase, when an enemy unit has shot.
+
+TARGET: One friendly unengaged BEAST SNAGGA unit that lost a wound as a result of those attacks.
+
+EFFECT: Your unit can make a surge move of up to D6"". If your unit is RILED UP, it can re-roll that D6.",[SHOOT] [RILED UP]
 orks_da_big_hunt_stratagem_instinctive_hunters_1cp,orks_da_big_hunt,INSTINCTIVE HUNTERS,,1,"End of opp Fight: unengaged BEAST SNAGGA within 6"" of a battlefield edge goes into Strategic Reserves.","WHEN: End of your opponent's Fight phase.
 
 TARGET: One friendly unengaged BEAST SNAGGA unit within 6"" of a battlefield edge.
@@ -275,13 +310,24 @@ orks_flyboyz_stratagem_long_uncontrolled_bursts_1cp,orks_flyboyz,"LONG, UNCONTRO
 TARGET: That ORKS AIRCRAFT / DEFFKOPTAS unit.
 
 EFFECT: When your unit's ranged attacks target a FLY unit, those attacks can re-roll hit rolls.","SHOOT, [RE-ROLL ALL HITS]"
-orks_flyboyz_stratagem_whirligig_evasion_1cp,orks_flyboyz,WHIRLIGIG EVASION,,1,"Opp Movement: unengaged DEFFKOPTAS within 8"" of an enemy that ended a move can Normal move D6"" (6"" if RILED UP).","WHEN: Your opponent's Movement phase, when an enemy unit ends a move.
+orks_flyboyz_stratagem_whirligig_evasion_1cp,orks_flyboyz,WHIRLIGIG EVASION,"orks_flyboyz_stratagem_whirligig_evasion_1cp_normal, orks_flyboyz_stratagem_whirligig_evasion_1cp_riled_up",1,"Opp Movement: unengaged DEFFKOPTAS within 8"" of an enemy that ended a move can Normal move D6"" (6"" if RILED UP).","WHEN: Your opponent's Movement phase, when an enemy unit ends a move.
 
 TARGET: One friendly unengaged DEFFKOPTAS unit within 8"" of that enemy unit.
 
 EFFECT: Your unit can make a normal move of:
 - Up to D6"".
 - Or, if your unit is RILED UP, up to 6"".",
+orks_flyboyz_stratagem_whirligig_evasion_1cp_normal,orks_flyboyz,WHIRLIGIG EVASION,,1,"Opp Movement: unengaged DEFFKOPTAS within 8"" of an enemy that ended a move can Normal move D6"".","WHEN: Your opponent's Movement phase, when an enemy unit ends a move.
+
+TARGET: One friendly unengaged DEFFKOPTAS unit within 8"" of that enemy unit.
+
+EFFECT: Your unit can make a normal move of up to D6"".",[MOVE]
+orks_flyboyz_stratagem_whirligig_evasion_1cp_riled_up,orks_flyboyz,"WHIRLIGIG EVASION
+(Riled Up)",,1,"Opp Movement: RILED UP unengaged DEFFKOPTAS within 8"" of an enemy that ended a move can Normal move 6"".","WHEN: Your opponent's Movement phase, when an enemy unit ends a move.
+
+TARGET: One friendly unengaged DEFFKOPTAS unit within 8"" of that enemy unit.
+
+EFFECT: Your unit can make a normal move of up to 6"" if your unit is RILED UP.",[MOVE] [RILED UP]
 orks_runt_swarm_stratagem_infested_war_zone_2cp,orks_runt_swarm,INFESTED WAR ZONE,,2,"Any phase
 Destroyed GRETCHIN unit is returned and in RESERVES.","WHEN: Any phase, when an enemy unit has attacked.
 
