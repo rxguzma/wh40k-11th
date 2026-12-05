@@ -241,7 +241,7 @@ Enemy ends move within 8"" and this unit is unengaged:
 - Make a normal move of up to D6"".
 - Or: If this unit is RILED UP, make a normal move of up to 5"".",,2,
 SUPREME_KUNNIN_normal,Supreme Kunnin’,,"REACTIVE MOVE
-Once per phase: Enemy ends move within 8"" and this unit is unengaged: Move D6""","Once per phase, per army: In your opponent's Movement phase, when an enemy unit ends a move within 8"" of this unit, if this unit is unengaged, this unit can make a normal move of up to D6"".",[MOVE],2,0
+Once per phase: Enemy ends move within 8"" and this unit is unengaged: Move D6""","Once per phase, per army: In your opponent's Movement phase, when an enemy unit ends a move within 8"" of this unit, if this unit is unengaged, this unit can make a normal move of up to D6"".",[MOVE] [NO RILED UP],2,0
 SUPREME_KUNNIN_riled_up,"Supreme Kunnin’
 (Riled Up)",,"REACTIVE MOVE
 Once per phase: Enemy ends move within 8"" and this unit is unengaged: Move 5"" instead.","Once per phase, per army: In your opponent's Movement phase, when an enemy unit ends a move within 8"" of this unit, if this unit is unengaged and RILED UP, this unit can make a normal move of up to 5"" instead.",[MOVE] [RILED UP],2,0

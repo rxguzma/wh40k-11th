@@ -22,7 +22,7 @@ orks_war_horde_stratagem_orks_is_never_beaten_1cp_normal,orks_war_horde,ORKS IS 
 
 TARGET: That ORKS (excluding TITANIC) unit.
 
-EFFECT: When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6. On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",[MELEE]
+EFFECT: When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6. On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",[MELEE] [NO RILED UP]
 orks_war_horde_stratagem_orks_is_never_beaten_1cp_riled_up,orks_war_horde,"ORKS IS NEVER BEATEN
 (Riled Up)",,1,Fight: RILED UP non-TITANIC fight-on-death on 3+.,"WHEN: Fight phase, when an enemy unit targets a friendly RILED UP ORKS (excluding TITANIC) unit.
 
@@ -140,7 +140,7 @@ MELEE: Fight-on-death on 4+","WHEN: Fight phase, when an enemy unit targets a fr
 
 TARGET: That MEGANOBZ / NOBZ unit.
 
-EFFECT: When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6. On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",[MELEE]
+EFFECT: When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6. On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",[MELEE] [NO RILED UP]
 orks_bully_boyz_stratagem_too_arrogant_to_die_1cp_riled_up,orks_bully_boyz,"TOO ARROGANT TO DIE
 (Riled Up)",,1,"MEGANOBZ / NOBZ
 MELEE: Fight-on-death on 3+ while RILED UP","WHEN: Fight phase, when an enemy unit targets a friendly RILED UP MEGANOBZ / NOBZ unit.
@@ -162,7 +162,7 @@ SHOOT or MELEE: [RE-ROLL 1S TO HIT]","WHEN: Your Shooting phase or the Fight pha
 
 TARGET: That MEGANOBZ / NOBZ unit.
 
-EFFECT: Your unit's attacks can re-roll hit rolls of 1.","SHOOT, MELEE, WEAPONS, ACTIVE, [RE-ROLL 1S TO HIT]"
+EFFECT: Your unit's attacks can re-roll hit rolls of 1.","SHOOT, MELEE, WEAPONS, ACTIVE, [RE-ROLL 1S TO HIT] [NO RILED UP]"
 orks_bully_boyz_stratagem_armed_to_da_teef_1cp_riled_up,orks_bully_boyz,"ARMED TO DA TEEF
 (Riled Up)",,1,"MEGANOBZ / NOBZ RILED UP
 SHOOT or MELEE: [RE-ROLL ALL HITS]","WHEN: Your Shooting phase or the Fight phase, when a friendly MEGANOBZ / NOBZ unit is selected to attack.
@@ -228,7 +228,7 @@ orks_da_big_hunt_stratagem_goaded_into_action_1cp_normal,orks_da_big_hunt,GOADED
 
 TARGET: One friendly unengaged BEAST SNAGGA unit that lost a wound as a result of those attacks.
 
-EFFECT: Your unit can make a surge move of up to D6"".",[SHOOT]
+EFFECT: Your unit can make a surge move of up to D6"".",[SHOOT] [NO RILED UP]
 orks_da_big_hunt_stratagem_goaded_into_action_1cp_riled_up,orks_da_big_hunt,"GOADED INTO ACTION
 (Riled Up)",,1,"Opp Shooting: RILED UP unengaged BEAST SNAGGA that lost a wound surge D6""; re-roll that D6.","WHEN: Your opponent's Shooting phase, when an enemy unit has shot.
 
@@ -321,7 +321,7 @@ orks_flyboyz_stratagem_whirligig_evasion_1cp_normal,orks_flyboyz,WHIRLIGIG EVASI
 
 TARGET: One friendly unengaged DEFFKOPTAS unit within 8"" of that enemy unit.
 
-EFFECT: Your unit can make a normal move of up to D6"".",[MOVE]
+EFFECT: Your unit can make a normal move of up to D6"".",[MOVE] [NO RILED UP]
 orks_flyboyz_stratagem_whirligig_evasion_1cp_riled_up,orks_flyboyz,"WHIRLIGIG EVASION
 (Riled Up)",,1,"Opp Movement: RILED UP unengaged DEFFKOPTAS within 8"" of an enemy that ended a move can Normal move 6"".","WHEN: Your opponent's Movement phase, when an enemy unit ends a move.
 
