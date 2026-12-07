@@ -19,7 +19,7 @@ KUSTOM_FORCE_FIELD,Kustom Force Field,,[UNIT] RANGE attacks: [INVULNERABLE SAVE 
 LEADER_BEASTBOSS,Leader: Beastboss,,Can Lead: BEAST SNAGGA BOYZ,LEADER: BEAST SNAGGA BOYZ,,3,
 LEADER_BIG_MEK,Leader: Big Mek,,"Can Lead: BOYZ, BREAKA BOYZ, FLASH GITZ, MEK GUNZ, NOBZ, TANKBUSTAS","LEADER: BOYZ, BREAKA BOYZ, LOOTAS, MEK GUNZ, NOBZ, TANKBUSTAS",,3,
 LEADER_BIG_MEK_IN_MEGA_ARMOUR,Leader: Big Mek in Mega Armour,,"Can Lead: MEGANOBZ, MEK GUNZ",LEADER: MEGANOBZ,,3,
-LEADER_BIG_MEK_WITH_SHOKK_ATTACK_GUN,Leader: Big Mek with Shokk Attack Gun,,"Can Lead: BOYZ, MEK GUNZ, NOBZ, TANKBUSTAS","LEADER: BOYZ, BREAKA BOYZ, LOOTAS, MEK GUNZ, NOBZ, TANKBUSTAS",,3,
+LEADER_BIG_MEK_WITH_SHOKK_ATTACK_GUN,Leader: Big Mek with Shokk Attack Gun,,"Can Lead: BOYZ, MEK GUNZ, NOBZ, TANKBUSTAS","LEADER: BOYZ, MEK GUNZ, NOBZ, TANKBUSTAS",,3,
 LEADER_BOSS_SNIKROT,Leader: Boss Snikrot,,Can Lead: KOMMANDOS,LEADER: KOMMANDOS,,3,
 LEADER_DEFFKILLA_WARTRIKE,Leader: Deffkilla Wartrike,,Can Lead: WARBIKERS,LEADER: WARBIKERS,,3,
 LEADER_WARBOSS,Leader: Warboss,,"Can Lead: BOYZ, BREAKA BOYZ, NOBZ","LEADER: BOYZ, BREAKA BOYZ, NOBZ",,3,
@@ -294,7 +294,7 @@ COMPOSITION_BIG_MEK_MA,Unit Composition (Big Mek in Mega Armour),,1 Big Mek in M
 This model is equipped with: 1 Kustom Shoota; 1 Power Klaw.
 
 WARGEAR OPTIONS: This model can be equipped with one of the following: 1 Telleport Blasta; 1 Kustom Force Field. This model's Kustom Shoota can be replaced with one of the following: 1 Killsaw; 1 Kombi-weapon; 1 Kustom Mega-blasta.",,3,
-SUPPORT_SHOKKA,Support Shokka,,"Within 3"" of friendly ORKS INFANTRY (excluding other SAG) [LONE OP 3""]","While this model is within 3"" of a friendly ORKS INFANTRY unit (excluding BIG MEK WITH SHOKK ATTACK GUN units), this model has Lone Operative.","[LONE OP 3""]",3,0
+SUPPORT_SHOKKA,Support Shokka,,"Within 3"" of friendly ORKS INFANTRY (excluding other SAG) [LONE OP]","While this model is within 3"" of a friendly ORKS INFANTRY unit (excluding BIG MEK WITH SHOKK ATTACK GUN units), this model has Lone Operative.",[LONE OP],3,0
 EVEN_MORE_DAKKA,Even More Dakka,,RILED UP: RANGE [SUSTAINED HITS 1],"If this unit is RILED UP, this unit's ranged attacks have [SUSTAINED HITS 1].",[ACTIVE] [SHOOT] [WEAPONS] [SUSTAINED HITS 1] [RILED UP],2,0
 BLITZ_DEM_GITS,Blitz Dem Gits!,,Blitzkannon vs non-MONSTER / VEHICLE [+6 A],"In your Shooting phase, if this unit's Blitzkannon weapon targets a unit (excluding MONSTER / VEHICLE units), that weapon has +6 A.",[SHOOT] [WEAPONS] [ACTIVE] [+6 A (Blitzkannon)],2,0
 KUSTOM_DAKKA,Kustom Dakka,,ANYTIME — RANGE [IGNORES COVER],This unit's ranged attacks have [IGNORES COVER].,"[SHOOT] [WEAPONS] [IGNORES COVER]
