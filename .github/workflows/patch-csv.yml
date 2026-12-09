@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Weapon_Stats.csv","id_column":"Weapon_ID","row_id":"SHOKK_ATTACK_GUN","column":"St","value":"12"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"LEADER_BIG_MEK_WITH_SHOKK_ATTACK_GUN","column":"Long_Description","value":"LEADER\u003a BOYZ, MEK GUNZ, NOBZ, TANKBUSTAS"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"SUPPORT_SHOKKA","column":"Short_Description","value":"Within 3\" of friendly ORKS INFANTRY (excluding other SAG) [LONE OP]"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"SUPPORT_SHOKKA","column":"Tags","value":"[LONE OP]"},{"file":"data/orks/Unit_Profiles.csv","id_column":"Unit_ID","row_id":"BIG_MEK_WITH_SHOKK_ATTACK_GUN","column":"Point_2","value":"x1 (2nd+), 125"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"MOBILE_FORTRESS","column":"Tags","value":"[INCOMING RANGE -1 D]"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"MOBILE_FORTRESS","column":"Long_Description","value":"Ranged attacks that target this unit have -1 D."}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
