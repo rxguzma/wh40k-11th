@@ -209,13 +209,13 @@ Firing Deck [+1 TO HIT]","WHEN: Your Shooting phase, when a friendly ORKS TRANSP
 TARGET: That ORKS TRANSPORT unit.
 
 EFFECT: Your unit's ranged attacks with weapons selected for the Firing Deck ability have +1 to hit rolls.","SHOOT, [+1 TO HIT]"
-orks_wreckas_stratagem_grab_it_1cp,orks_wreckas,GRAB IT,,1,"Shoot and Move BREAKA BOYZ / FLASH GITZ / TANKBUSTAS 6"" onto an objective.","WHEN: Your Shooting phase, when a friendly unengaged BREAKA BOYZ / FLASH GITZ / TANKBUSTAS unit has shot.
+orks_wreckas_stratagem_grab_it_1cp,orks_wreckas,GRAB IT,,1,"Shoot and Move BREAKA BOYZ / FLASH GITZ / TANKBUSTAS 6"" onto an objective (no charge or embark).","WHEN: Your Shooting phase, when a friendly unengaged BREAKA BOYZ / FLASH GITZ / TANKBUSTAS unit has shot.
 
 TARGET: That BREAKA BOYZ / FLASH GITZ / TANKBUSTAS unit.
 
 EFFECT:
 - Your unit can make a normal move of up to 6"", and must end that move within range of an objective.
-- Your unit is not eligible to declare a charge until the end of the turn.",
+- Your unit is not eligible to declare a charge or embark within a Transport until the end of the turn.",
 orks_wreckas_stratagem_gun_crazy_show_offs_1cp,orks_wreckas,GUN-CRAZY SHOW-OFFS,,1,Opp shooting: FLASH GITZ / TANKBUSTAS hit by enemy can shoot back at same enemy.,"WHEN: Your opponent's Shooting phase, when an enemy unit has shot.
 
 TARGET: One friendly FLASH GITZ / TANKBUSTAS unit hit by those attacks.
@@ -354,12 +354,16 @@ TARGET: That GRETCHIN unit.
 EFFECT: Your unit can make a normal move of:
 - Up to D6"".
 - Or, up to 6"" instead if your unit is an attached unit.",
-orks_runt_swarm_stratagem_grot_shields_1cp,orks_runt_swarm,GROT SHIELDS,,1,"Opponent Shooting
-GRETCHIN within 3” absorb hits for INFANTRY unit, suffer 1 mortal per intercepted hit.","WHEN: Your opponent's Shooting phase, when an enemy unit targets a friendly ORKS INFANTRY unit (excluding GRETCHIN units).
+orks_runt_swarm_stratagem_grot_shields_1cp,orks_runt_swarm,GROT SHIELDS,,1,"Opponent Shooting: GRETCHIN within 3"" intercept hits on ORKS INFANTRY, suffer 1 mortal per hit until destroyed.","WHEN: Your opponent's Shooting phase, when an enemy unit targets a friendly ORKS INFANTRY unit (excluding GRETCHIN units).
 
 TARGET: One friendly GRETCHIN unit within 3"" of that ORKS INFANTRY unit.
 
-EFFECT: When a hit roll for that enemy unit's ranged attacks that target that ORKS unit results in a hit, if a model in your GRETCHIN unit is on the battlefield, end the attack sequence for that attack and your GRETCHIN unit suffers 1 mortal wound.",SHOOT
+EFFECT: When an enemy unit is making attacks, at the end of the Hit Rolls step, if those attacks target that ORKS INFANTRY unit, your opponent does the following:
+- Select one hit.
+- End the attack sequence for that hit.
+- Your GRETCHIN unit suffers one mortal wound.
+
+Your opponent repeats these steps until there are no hits to resolve, or until your GRETCHIN unit is destroyed (whichever happens first). When your GRETCHIN unit is destroyed, the attack sequence continues for any remaining hits.",SHOOT
 orks_shoota_boyz_stratagem_kustom_dakka_1cp,orks_shoota_boyz,KUSTOM DAKKA,,1,SHOOTING: INFANTRY ranged vs non-MONSTER / VEHICLE [+1 TO WOUND],"WHEN: Your Shooting phase, when a friendly ORKS INFANTRY unit is selected to shoot.
 
 TARGET: That ORKS INFANTRY unit.
