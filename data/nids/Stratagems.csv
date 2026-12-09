@@ -161,3 +161,9 @@ Ranged attacks have [IGNORES COVER].","WHEN: Your Shooting phase, when a friendl
 TARGET: That TYRANID WARRIORS unit.
 
 EFFECT: Your unit’s ranged attacks have [IGNORE COVER].","SHOOT, [IGNORES COVER]"
+tyranids_crusher_stampede_stratagem_subdermal_cysts_2cp,tyranids_crusher_stampede,Subdermal Cysts,2,2CP: Attacks targeting this MONSTER have -1 D until those attacks end.,"WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly TYRANIDS MONSTER unit.
+TARGET: That TYRANIDS MONSTER unit.
+EFFECT: Attacks that target your unit have ‑1 D until that enemy unit has attacked.",
+tyranids_crusher_stampede_stratagem_untrammelled_ferocity_1cp,tyranids_crusher_stampede,Untrammelled Ferocity,1,MONSTER gains MOBILE.,"WHEN: Your Movement/Charge phase, when a friendly TYRANIDS MONSTER unit is selected to move or declares a charge.
+TARGET: That TYRANIDS MONSTER unit.
+EFFECT: Your unit has MOBILE.",
