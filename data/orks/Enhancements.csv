@@ -40,7 +40,7 @@ orks_taktikal_brigade_enhancement_kill_kommanda,orks_taktikal_brigade,KILL KOMMA
 - Infiltrators
 - Stealth",[COMMAND] [SHOOT] [INFILTRATORS] [STEALTH],0
 orks_taktikal_brigade_enhancement_throat_slittas,orks_taktikal_brigade,THROAT-SLITTAS (UP),,15,TRUE,KOMMANDOS / STORMBOYZ unit only. Melee has [LETHAL HITS: non-MONSTER / VEHICLE]. [LETHAL HITS],KOMMANDOS / STORMBOYZ unit only. This unit's melee attacks have [LETHAL HITS: non-MONSTER / VEHICLE].,[UNIT] [MELEE] [WEAPONS] [LETHAL HITS: non-MONSTER / VEHICLE],0
-orks_wreckas_enhancement_kaptins_hat,orks_wreckas,KAPTIN'S HAT,,25,FALSE,"BIG MEK / WARBOSS INFANTRY only.
+orks_wreckas_enhancement_kaptins_hat,orks_wreckas,KAPTIN'S HAT,,35,FALSE,"BIG MEK / WARBOSS INFANTRY only.
 After deployment, [REDEPLOY 3] INFANTRY; can go into Strategic Reserves ignoring limits.","BIG MEK / WARBOSS INFANTRY model only. When both players have deployed their armies, you can redeploy up to three friendly ORKS INFANTRY units. When doing so, you can set those units up in strategic reserves, regardless of how many units are already in strategic reserves.",[COMMAND] [REDEPLOY 3],0
 orks_wreckas_enhancement_supa_snazz_dakka,orks_wreckas,SUPA-SNAZZ DAKKA (UP),,25,TRUE,FLASH GITZ unit only. Snazzgun weapons have [RAPID FIRE 1].,FLASH GITZ unit only. This unit's Snazzgun weapons have [RAPID FIRE 1].,[PERSISTENT] [SHOOT] [WEAPONS] [RAPID FIRE 1],1
 orks_da_big_hunt_enhancement_glory_hog,orks_da_big_hunt,GLORY HOG,,25,FALSE,BEAST SNAGGA model only. [FALL BACK AND CHARGE],"BEAST SNAGGA model only. When this unit is selected to make a fall-back move, that fall-back move does not prevent this unit from being eligible to declare a charge.",[UNIT] [MOVE] [MELEE] [FALL BACK AND CHARGE],0
@@ -58,7 +58,7 @@ MEK gets Lone Op.
 Also, WALKER within 3"" re-rolls hit 1s. [RE-ROLL 1S TO HIT]","BIG MEK model only. While this model is within 3"" of a friendly ORKS WALKER unit (excluding BIG MEK units):
 - This model has Lone Operative.
 - In your Shooting phase, you can select one friendly ORKS WALKER unit within 3"" of this model. That unit's attacks can re-roll hit rolls of 1 until the end of the turn.",[RE-ROLL 1S TO HIT],0
-orks_blitz_brigade_enhancement_targetin_gizmos,orks_blitz_brigade,TARGETIN' GIZMOS (UP),"orks_blitz_brigade_enhancement_targetin_gizmos_cover, orks_blitz_brigade_enhancement_targetin_gizmos_sustained",25,TRUE,"WAGON with embarked by BIG MEK:
+orks_blitz_brigade_enhancement_targetin_gizmos,orks_blitz_brigade,TARGETIN' GIZMOS (UP),"orks_blitz_brigade_enhancement_targetin_gizmos_cover, orks_blitz_brigade_enhancement_targetin_gizmos_sustained",35,TRUE,"WAGON with embarked by BIG MEK:
 [IGNORES COVER]
 If RILED UP: [SUSTAINED HITS 1]","WAGON unit only. While a BIG MEK model is embarked within this unit:
 - This unit's ranged attacks have [IGNORES COVER].
