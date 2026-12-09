@@ -180,7 +180,7 @@ MOBBED,Mobbed,,"CHARGE: Engaged MONSTER / VEHICLE take [-1 BATTLESHOCK]
 If 13+ models [-2 BATTLE-SHOCK]","When this unit ends a charge move, each enemy MONSTER / VEHICLE unit engaged with this unit makes a battle-shock roll:
 - With -1 to that battle-shock roll
 - Or with -2 to that battle-shock roll if this unit has 13+ models.",[MELEE] [ENEMY -1 BATTLE-SHOCK] [ENEMY -2 BATTLE-SHOCK],2,
-MOBILE_FORTRESS,Mobile Fortress,,ANYTIME — [INCOMING RANGE -1 D],Ranged attacks targeting this model have -1 D,"SHOOT, [INCOMING RANGE -1 D]",1,1
+MOBILE_FORTRESS,Mobile Fortress,,ANYTIME — [INCOMING RANGE -1 D],Ranged attacks that target this unit have -1 D.,[INCOMING RANGE -1 D],1,1
 NOWHERE_TO_HIDE,Nowhere to Hide,,vs HIDDEN units: [+1 TO HIT],This unit’s attacks that target a hidden unit have +1 to hit rolls.,[ACTIVE] [SHOOT] [MELEE] [WEAPONS] [+1 TO HIT],2,0
 ROKKIT_BARRAGE,Rokkit Barrage,,After shooting: one hit enemy unit takes Battle-shock with -1,"In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. That unit makes a battle-shock roll, with -1 to that battle-shock roll.",SHOOT,2,
 ROKKIT_CHARGE,Rokkit Charge,,"CHARGE and [Optional]: 
