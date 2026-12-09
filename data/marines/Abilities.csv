@@ -41,11 +41,11 @@ The Company Champion is equipped with: bolt pistol; master-crafted power weapon.
 One Company Veteran is equipped with: bolt pistol; master-crafted heavy bolter; close combat weapon.
 
 One Company Veteran is equipped with: bolt pistol; master-crafted bolt rifle; close combat weapon.",,2,
-DARK_ANGELS_BODYGUARD,Dark Angels Bodyguard,,"Within 3"" of friendly DARK ANGELS INFANTRY [LONE OP 3""]","While this unit is within 3"" of a friendly DARK ANGELS INFANTRY unit, this unit has Lone Operative.","[LONE OP 3""]",1,
+DARK_ANGELS_BODYGUARD,Dark Angels Bodyguard,,"Within 3"" of friendly ADEPTUS ASTARTES INFANTRY [LONE OP 3""]","While this unit is within 3"" of a friendly ADEPTUS ASTARTES INFANTRY unit, this unit has Lone Operative.","[LONE OP 3""]",1,
 MASTER_STRATEGIST,Master Strategist,,COMMAND choose 1 extra Combat Doctrine,"In your Command phase, you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase, in addition to any other combat doctrine.",OTHER,2,
-THE_WATCHERS,The Watchers,,[FNP 4+] vs PSYCHIC / MORTAL WOUNDS,This unit has Feel No Pain 4+ against psychic attacks and mortal wounds.,"OTHER, [FNP 4+]",2,
-DEATHWING,Deathwing,,"Ignore BS/WS modifiers.
-Oath Target: [+1 TO HIT]","Each time a model in this unit makes an attack, you can ignore any or all modifiers to that attack’s Ballistic Skill or Weapon Skill characteristics and/or to the Hit roll. 
+DEATHWING,Deathwing,,Terminator units (excluding Deathwatch Terminator Squad). Ignore BS/WS modifiers. Oath Target: [+1 TO HIT],"Terminator units (excluding Deathwatch Terminator Squad).
+
+Each time a model in this unit makes an attack, you can ignore any or all modifiers to that attack’s Ballistic Skill or Weapon Skill characteristics and/or to the Hit roll.
 
 In addition, each time a model in this unit makes an attack that targets the enemy unit you selected at the start of your Command phase for the Oath of Moment ability, add 1 to the Hit roll.",[ACTIVE] [SHOOT] [MELEE] [WEAPONS] [+1 TO HIT],2,0
 DECIMATOR_PROTOCOLS,Decimator Protocols,,"Range: [RE-ROLL 1S TO HIT], if on an objective, [RE-ROLL ALL HITS].","Each time a model in this unit makes a ranged attack, re-roll a Hit roll of 1. If the target of that attack is an enemy unit within range of an objective marker, you can re-roll the Hit roll instead.","SHOOT, [RE-ROLL 1S TO HIT] [RE-ROLL ALL HITS]",2,
@@ -112,19 +112,19 @@ PRIMARCH_OF_THE_FIRST_LEGION,Primarch of the First Legion,,"MIST-WREATHED SHADOW
 COMMAND, UNENGAGED: Enter Reserves. Next MOVE can Ingress, even Turn 1
 
 MARTIAL EXEMPLAR
-AURA 6\"": DARK ANGELS MELEE re-roll Hit 1s and Wound 1s
+AURA 6"", ADEPTUS ASTARTES MELEE re-roll Hit 1s and Wound 1s
 
 NO HIDING FROM THE WATCHERS
-AURA 6\"": DARK ANGELS [FNP 5+] vs PSYCHIC / MORTAL WOUNDS","At the start of your Command phase, select up to two Primarch of the First Legion abilities. Until the start of your next Command phase, this model has those abilities.
+AURA 6"", ADEPTUS ASTARTES [FNP 5+] vs PSYCHIC / MORTAL WOUNDS","At the start of your Command phase, select up to two Primarch of the First Legion abilities. Until the start of your next Command phase, this model has those abilities.
 
 MIST-WREATHED SHADOW REALMS
 In your Command phase, if this unit is unengaged, you can use this ability. If you do, place this unit in Strategic Reserves. This unit can make an Ingress move in your next Movement phase, including in your first turn.
 
 MARTIAL EXEMPLAR
-While a friendly DARK ANGELS unit is within 6\"" of this unit, the melee attacks of that unit can re-roll hit rolls of 1 and re-roll wound rolls of 1.
+While a friendly ADEPTUS ASTARTES unit is within 6"" of this unit, the melee attacks of that unit can re-roll hit rolls of 1 and re-roll wound rolls of 1.
 
 NO HIDING FROM THE WATCHERS
-While a friendly DARK ANGELS unit is within 6\"" of this unit, that unit has Feel No Pain 5+ against psychic attacks and mortal wounds.",OTHER,2,
+While a friendly ADEPTUS ASTARTES unit is within 6"" of this unit, that unit has Feel No Pain 5+ against psychic attacks and mortal wounds.",OTHER,2,
 PRIORITY_OBJECTIVE_IDENTIFIED,Priority Target Identified,,"COMMAND — Select visible terrain; enemies within it have +3"" detection range until end of turn.","Once per battle, per unit — In your Command phase, you can use this ability. If you do, select one visible terrain feature. That terrain feature is Identified until the end of the turn. While an enemy unit is within an identified terrain feature, that enemy unit has +3"" detection range.",,2,
 PSYCHIC_HOOD,Psychic Hood,,FNP 4+ against psychic attacks.,This unit has Feel No Pain 4+ against psychic attacks.,"SHOOT, MELEE",2,
 PURGATION_RUN,Purgation Run,,"After shooting: move up to D6""; cannot charge","In your Shooting phase, after this unit has shot, it can make a Normal move of up to D6"". If it does, until the end of the turn, this unit is not eligible to declare a charge.",,2,
@@ -194,7 +194,8 @@ TERMINATUS_ASSAULT,Terminatus Assault,,"CHARGE this turn
 Claws [SUSTAIN 1 vs non-MONSTER / VEHICLE]
 Hammers [SUSTAIN 1 vs  MONSTER / VEHICLE]","If this unit made a charge move this turn, this unit’s Lightning Claws weapons have [SUSTAINED HITS 1 — non-MONSTER/VEHICLE]. This unit’s Thunder Hammer weapons have [SUSTAINED HITS 1 — MONSTER/VEHICLE].",[MELEE] [WEAPONS] [ACTIVE],2,
 TERROR_TROOPS_AURA,Terror Troops (Aura),,"Enemy model within 3"" of UNIT — -1 OC.","While an enemy model is within 3"" of this unit, that enemy model has -1 OC.",,2,
-THE_EMPERORS_SHIELD,The Emperor’s Shield,,Incoming S > T [-1 TO WOUND],Attacks targeting this unit with Strength greater than Toughness have -1 to wound rolls.,"OTHER, [INCOMING -1 TO WOUND]",2,
+THE_EMPERORS_SHIELD,The Emperor’s Shield,,Incoming S > T [-1 TO WOUND]. Once per battle: 3+ InSv.,"Attacks that target this unit with a S greater than this unit's T have -1 to wound rolls.
+(Once per battle, per army) When attacks are allocated to this model, you can use this ability. If you do, this model has 3+ InSv.","OTHER, [INCOMING -1 TO WOUND]",2,
 THE_LION_HELM,The Lion Helm,,"Unit has 4++. Once per battle, 4+++ vs. Mortal Wounds. [INVULNERABLE SAVE 4+] [FNP 4+]","Models in the bearer’s unit have a 4+ invulnerable save. In addition, once per battle, at any time, the bearer can summon a Watcher in the Dark. When it does, until the end of the phase, models in the bearer’s unit have the FNP 4+ ability against mortal wounds.","SHOOT, MELEE, [INVULNERABLE SAVE 4+] [FNP 4+]",2,
 FULL_THROTTLE_ASSAULT,Full-throttle Assault,"FULL_THROTTLE_ASSAULT_THUNDER_HAMMER, FULL_THROTTLE_ASSAULT_OTHER_MELEE","CHARGE. MELEE [SUSTAIN 1]
 MELEE +1 D and Hammer +1 To Hit","If this unit made a charge move this turn, this unit’s Thunder Hammer weapons have +1 to hit rolls and [SUSTAINED HITS 1]. Other melee weapons have +1 D and [SUSTAINED HITS 1].",[MELEE] [WEAPONS] [ACTIVE] [SUSTAINED HITS 1],2,
