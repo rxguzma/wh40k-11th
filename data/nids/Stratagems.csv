@@ -170,3 +170,6 @@ EFFECT: Your unit has MOBILE.",
 tyranids_synaptic_nexus_stratagem_reinforced_hive_node_1cp,tyranids_synaptic_nexus,Reinforced Hive Node,1,1CP: SYNAPSE unit worsens incoming AP by 1 until attacker finishes. [INCOMING -1 AP],"WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.
 TARGET: One SYNAPSE unit from your army selected as a target of the attacking unit.
 EFFECT: Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.",[INCOMING -1 AP]
+tyranids_unending_swarm_stratagem_synaptic_goading_1cp,tyranids_unending_swarm,Synaptic Goading,1,ENDLESS MULTITUDE within Synapse Range: re-roll surge move D6; may move towards closest objective instead of closest enemy.,"WHEN: Any phase, just before an ENDLESS MULTITUDE unit from your army that is within Synapse Range of your army makes a surge move.
+TARGET: That ENDLESS MULTITUDE unit.
+EFFECT: When making that surge move, you can re-roll the D6 to determine how far your unit moves, and your unit can end that move as close as possible to the closest objective marker (instead of as close as possible to the closest enemy unit). All other rules for making surge moves still apply.",
