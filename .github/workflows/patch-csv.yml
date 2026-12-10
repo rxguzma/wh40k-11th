@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"DAMAGED_1_6","column":"Tags","value":"[ACTIVE] [SHOOT] [MELEE] [WEAPONS] [-1 TO HIT] [DEFAULT OFF]"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"DAMAGED_7","column":"Tags","value":"[ACTIVE] [SHOOT] [MELEE] [WEAPONS] [-1 TO HIT] [DEFAULT OFF]"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"DAMAGED_4","column":"Tags","value":"[ACTIVE] [SHOOT] [MELEE] [WEAPONS] [-1 TO HIT] [DEFAULT OFF]"},{"file":"data/universal/Universal_Abilities.csv","id_column":"Ability_ID","row_id":"*","mode":"add_column","column":"Tags"},{"file":"data/universal/Universal_Abilities.csv","id_column":"Ability_ID","row_id":"DAMAGED_1_10","column":"Tags","value":"[ACTIVE] [SHOOT] [MELEE] [WEAPONS] [-1 TO HIT] [DEFAULT OFF]"},{"file":"data/universal/Universal_Abilities.csv","id_column":"Ability_ID","row_id":"DAMAGED_1_4","column":"Tags","value":"[ACTIVE] [SHOOT] [MELEE] [WEAPONS] [-1 TO HIT] [DEFAULT OFF]"},{"file":"data/universal/Universal_Abilities.csv","id_column":"Ability_ID","row_id":"DAMAGED_1_5","column":"Tags","value":"[ACTIVE] [SHOOT] [MELEE] [WEAPONS] [-1 TO HIT] [DEFAULT OFF]"},{"file":"data/universal/Universal_Abilities.csv","id_column":"Ability_ID","row_id":"DAMAGED_1_6","column":"Tags","value":"[ACTIVE] [SHOOT] [MELEE] [WEAPONS] [-1 TO HIT] [DEFAULT OFF]"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/nids/Detachment_Definitions.csv","id_column":"Detachment_Name","row_id":"UNENDING SWARM","column":"DP_Cost","value":"1"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
