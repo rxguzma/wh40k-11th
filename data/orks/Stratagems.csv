@@ -117,18 +117,18 @@ orks_green_tide_stratagem_unbridled_carnage_1cp,orks_green_tide,UNBRIDLED CARNAG
 
 TARGET: That BOYZ unit.
 
-EFFECT: Unit's melee attacks have +1 A.","MELEE, [+1 A]"
+EFFECT: Unit's melee attacks have +1 A.","MELEE, [+1 A] [TARGET: BOYZ] [UNIT]"
 orks_green_tide_stratagem_mob_mentality_1cp,orks_green_tide,MOB MENTALITY,,1,"COMMAND: INFANTRY 13+ models auto-pass Battleshock for any another visible ORKS within 12"".","WHEN: Start of the Battle-shock step of your Command phase.
 
 TARGET: One friendly ORKS INFANTRY unit of 13+ models.
 
-EFFECT: Select one visible friendly ORKS unit within 12"" of your unit. That unit's battle-shock rolls are automatically successful.",COMMAND
+EFFECT: Select one visible friendly ORKS unit within 12"" of your unit. That unit's battle-shock rolls are automatically successful.",COMMAND [TARGET: INFANTRY]
 orks_green_tide_stratagem_ere_we_go_1cp,orks_green_tide,'ERE WE GO,,1,"MOVE: BEAST SNAGGA / BOYZ 
 +2 to Advance rolls.","WHEN: Your Movement phase, when a friendly BEAST SNAGGA BOYZ / BOYZ unit is selected to move.
 
 TARGET: That BEAST SNAGGA BOYZ / BOYZ unit.
 
-EFFECT: Your unit has +2 to advance rolls.",MOVE
+EFFECT: Your unit has +2 to advance rolls.",MOVE [TARGET: BEAST SNAGGA BOYZ] [TARGET: BOYZ] [UNIT]
 orks_bully_boyz_stratagem_too_arrogant_to_die_1cp,orks_bully_boyz,TOO ARROGANT TO DIE,"orks_bully_boyz_stratagem_too_arrogant_to_die_1cp_normal, orks_bully_boyz_stratagem_too_arrogant_to_die_1cp_riled_up",1,"MEGANOBZ / NOBZ
 MELEE: Fight-on-death on 4+
 RILED UP on 3+","WHEN: Fight phase, when an enemy unit targets a friendly MEGANOBZ / NOBZ unit.
