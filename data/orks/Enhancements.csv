@@ -17,12 +17,14 @@ orks_freebooter_krew_enhancement_razgits_magik_map,orks_freebooter_krew,Razgit�
 orks_rollin_deff_enhancement_targetin_gizmos,orks_rollin_deff,Targetin’ Gizmos,"orks_rollin_deff_enhancement_targetin_gizmos_cover, orks_rollin_deff_enhancement_targetin_gizmos_sustained",15,FALSE,"WAGON. With BIG MEK embarked, RANGED attacks [IGNORES COVER]
 
 If RILED UP: [SUSTAINED HITS 1]","WAGON unit only. While a BIG MEK model is embarked within this unit, this unit’s ranged attacks have [IGNORES COVER]. If the Waaagh! is active for this unit, this unit’s ranged attacks also have [SUSTAINED HITS 1].",,0
-orks_green_tide_enhancement_ferocious_show_off,orks_green_tide,FEROCIOUS SHOW-OFF (less than 11),orks_green_tide_enhancement_ferocious_show_off_11_plus_bonus,15,FALSE,Melee [+1 A] if fewer than 11 models.,"ORKS INFANTRY model only. This model's melee attacks have:
+orks_green_tide_enhancement_ferocious_show_off,orks_green_tide,"FEROCIOUS SHOW-OFF
+(less than 11)",orks_green_tide_enhancement_ferocious_show_off_11_plus_bonus,15,FALSE,Melee [+1 A] if fewer than 11 models.,"ORKS INFANTRY model only. This model's melee attacks have:
 - +1 A
 - Or, if this unit has 11+ models, +2 A.","MELEE, WEAPONS, ACTIVE, +1 A",0
-orks_green_tide_enhancement_ferocious_show_off_11_plus_bonus,orks_green_tide,FEROCIOUS SHOW-OFF (more than 11),,,0,Melee [+2 A] if 11+ models.,"ORKS INFANTRY model only. This model's melee attacks have:
+orks_green_tide_enhancement_ferocious_show_off_11_plus_bonus,orks_green_tide,"FEROCIOUS SHOW-OFF
+(more than 11)",,,0,Melee +1 A (for a total of +2 A) if 11+ models,"ORKS INFANTRY model only. This model's melee attacks have:
 - +1 A
-- Or, if this unit has 11+ models, +2 A.","MELEE, WEAPONS, ACTIVE, +2 A, DEFAULT OFF",0
+- Or, if this unit has 11+ models, +2 A.","MELEE, WEAPONS, ACTIVE, +1 A, DEFAULT OFF",0
 orks_green_tide_enhancement_ardboyz,orks_green_tide,'ARDBOYZ (UP),,25,TRUE,"BOYZ unit
 [SAVE 4+]",BOYZ unit only. This unit has 4+ Sv.,[UNIT] [SHOOT] [MELEE] [STATS] [SAVE 4+],1
 orks_bully_boyz_enhancement_wimp_kickaz,orks_bully_boyz,WIMP-KICKAZ (UP),"orks_bully_boyz_enhancement_wimp_kickaz_normal, orks_bully_boyz_enhancement_wimp_kickaz_riled_up",15,TRUE,NOBZ unit only. Engaged enemy that Falls Back must use desperate escape; -1 hazard rolls if this unit is RILED UP. [FORCE DESPERATE ESCAPE] [ENEMY -1 HAZARD],"NOBZ unit only. When an enemy unit engaged with this unit is selected to make a fall-back move:
