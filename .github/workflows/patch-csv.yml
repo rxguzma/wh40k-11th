@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Weapon_Stats.csv","id_column":"Weapon_ID","row_id":"*","mode":"add_column","column":"Default_Active","after_column":"Weapon_Set_Order"},{"file":"data/orks/Weapon_Stats.csv","id_column":"Weapon_ID","row_id":"KOMBI_ROKKIT_SHOOTA","column":"Default_Active","value":"0"},{"file":"data/orks/Weapon_Stats.csv","id_column":"Weapon_ID","row_id":"SLUGGA","column":"Default_Active","value":"0"},{"file":"data/orks/Weapon_Stats.csv","id_column":"Weapon_ID","row_id":"ROKKIT_LAUNCHA_BLASTA","column":"Default_Active","value":"0"},{"file":"data/orks/Weapon_Stats.csv","id_column":"Weapon_ID","row_id":"KOMBI_WEAPON_SHOOTA","column":"Default_Active","value":"0"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Weapon_Abilities.csv","id_column":"Weapon_ID","row_id":"*","mode":"remove_column","column":"Weapon_Ability_ID"},{"file":"data/marines/Weapon_Abilities.csv","id_column":"Weapon_ID","row_id":"*","mode":"remove_column","column":"Weapon_Ability_ID"},{"file":"data/nids/Weapon_Abilities.csv","id_column":"Weapon_ID","row_id":"*","mode":"remove_column","column":"Weapon_Ability_ID"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
