@@ -53,7 +53,8 @@ SCOUTS 6\""","TACTICUS model only. This unit has Scouts 6"".",,0
 space_marines_tacticus_firestorm_force_enhancement_cyber_familiar,space_marines_tacticus_firestorm_force,CYBER-FAMILIAR,,15,FALSE,"TACTICUS only
 After deployment: Redeploy up to 3 ASTARTES INFANTRY
 Can place in STRATEGIC RESERVES","TACTICUS model only. When both players have deployed their armies, you can redeploy up to three friendly ADEPTUS ASTARTES INFANTRY units. When doing so, you can set those units up in strategic reserves, regardless of how many units are already in strategic reserves.",,0
-space_marines_tacticus_firestorm_force_enhancement_tempered_in_battle_aura,space_marines_tacticus_firestorm_force,TEMPERED IN BATTLE (AURA),,10,FALSE,"TACTICUS only
+space_marines_tacticus_firestorm_force_enhancement_tempered_in_battle_aura,space_marines_tacticus_firestorm_force,"TEMPERED IN BATTLE
+(AURA)",,10,FALSE,"TACTICUS only
 ASTARTES within 6"": Re-roll LEADERSHIP","TACTICUS model only. Friendly ADEPTUS ASTARTES units within 6"" of this model can re-roll leadership rolls.",,0
 space_marines_phobos_shadow_force_enhancement_venator_omni_auspex,space_marines_phobos_shadow_force,VENATOR OMNI-AUSPEX,,15,FALSE,"PHOBOS only
 vs HIDDEN: Re-roll WOUND 1s
@@ -86,7 +87,8 @@ SPOTTED: +3"" Detection Range","ADEPTUS ASTARTES SPEEDER unit only. At the start
 • While a unit is spotted, that unit has +3"" detection range.",,0
 space_marines_ironclad_champions_enhancement_artificer_sarcophagus_upgrade,space_marines_ironclad_champions,ARTIFICER SARCOPHAGUS UPGRADE,,40,FALSE,"DREADNOUGHT only
 Attacks against unit: [INCOMING -1 D]",DREADNOUGHT unit only. Attacks that target this unit have -1 D.,[INCOMING -1 D],0
-space_marines_ironclad_champions_enhancement_venerable_champion_aura_upgrade,space_marines_ironclad_champions,VENERABLE CHAMPION (AURA) UPGRADE,,30,FALSE,"DREADNOUGHT only
+space_marines_ironclad_champions_enhancement_venerable_champion_aura_upgrade,space_marines_ironclad_champions,"VENERABLE CHAMPION
+(AURA) UPGRADE",,30,FALSE,"DREADNOUGHT only
 ASTARTES INFANTRY / MOUNTED within 6"": Re-roll Hit rolls of 1","DREADNOUGHT unit only. While a friendly ADEPTUS ASTARTES INFANTRY/MOUNTED unit is within 6"" of this unit, that unit’s attacks can re-roll hit rolls of 1.",,0
 space_marines_medusas_wrath_enhancement_adept_of_the_omnissiah,space_marines_medusas_wrath,ADEPT OF THE OMNISSIAH,,25,0,"Enemy attacks — VEHICLE within 6"" gets [FNP 5+] until those attacks end.",,"ACTIVE, FNP 5+",0
 space_marines_medusas_wrath_enhancement_master_of_the_machine_war,space_marines_medusas_wrath,MASTER OF THE MACHINE WAR,,25,0,"COMMAND — VEHICLE within 6"" gains DEVASTATOR or TACTICAL DOCTRINE until next COMMAND.",,ACTIVE,0
@@ -111,4 +113,5 @@ INFANTRY within 6"" gets chosen COMBAT DOCTRINE","CAPTAIN model only. In your Mo
 space_marines_wrath_of_the_rock_ancient_weapons,space_marines_wrath_of_the_rock,ANCIENT WEAPONS,,20,FALSE,Bearer MELEE [+2 S] [+1 AP],,"+2 S, +1 AP, MELEE",0
 space_marines_wrath_of_the_rock_deathwing_assault,space_marines_wrath_of_the_rock,DEATHWING ASSAULT,,15,FALSE,DEATHWING: Turn 1 Ingress,,,0
 space_marines_wrath_of_the_rock_lord_of_the_ravenwing,space_marines_wrath_of_the_rock,LORD OF THE RAVENWING,,15,FALSE,RAVENWING [RE-ROLL CHARGE],,RE-ROLL CHARGE,0
-space_marines_wrath_of_the_rock_tempered_in_battle,space_marines_wrath_of_the_rock,TEMPERED IN BATTLE (AURA),,10,FALSE,"AURA 6"": ANY UNIT [RE-ROLL LEADERSHIP]",,,0
+space_marines_wrath_of_the_rock_tempered_in_battle,space_marines_wrath_of_the_rock,"TEMPERED IN BATTLE
+(AURA)",,10,FALSE,"AURA 6"": ANY UNIT [RE-ROLL LEADERSHIP]",,,0

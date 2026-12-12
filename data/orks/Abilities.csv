@@ -4,7 +4,8 @@ CLEAVE 1,CLEAVE 1,,Add +1 melee attack per 5 target models [CLEAVE 1],"When dete
 CLEAVE 2,CLEAVE 2,,Add +2 attack dice per 5 target models if targeting one unit [CLEAVE 2],"Each time you gather attack dice for this weapon, if you only selected one target for all of this weapon’s attacks, add 2 additional attack dice for every five models that were in the target unit in the Select Targets step, rounding down.","MELEE, [CLEAVE 2]",2,
 KOMBI,KOMBI,,Choose one profile [KOMBI],"Before selecting targets for this weapon, select one of its eligible profiles to make an attack with.","SHOOT, [KOMBI]",2,
 CLOSE-QUARTERS,CLOSE-QUARTERS,,Can shoot while engaged; must target engaged enemy [CLOSE-QUARTERS],"This weapon can be shot while the bearer’s unit is within Engagement Range, but must target one of those enemy units.","SHOOT, [CLOSE-QUARTERS]",2,
-COMPOSITION_LOOTAS,Composition (Lootas),,1 Spanners + 4 Lootas,"UNIT COMPOSITION: 1-2 Spanners, 4-8 Lootas.
+COMPOSITION_LOOTAS,"Composition
+(Lootas)",,1 Spanners + 4 Lootas,"UNIT COMPOSITION: 1-2 Spanners, 4-8 Lootas.
 
 Every Spanner is equipped with: big shoota; close combat weapon. Every Loota is equipped with: deffgun; close combat weapon.",,2,
 DA_BIGGER_DEY_IZ,Da Bigger Dey Iz...,,vs MONSTER / VEHICLE — MELEE [RE-ROLL ALL WOUNDS],This unit's melee attacks that target a MONSTER / VEHICLE unit can re-roll wound rolls.,[ACTIVE] [MELEE] [WEAPONS] [RE-ROLL ALL WOUNDS],2,0
@@ -42,7 +43,8 @@ MORE_DAKKA_riled_up,"More Dakka
 - If this unit is RILED UP, [SUSTAINED HITS 1]",[UNIT] [ACTIVE] [SHOOT] [WEAPONS] [SUSTAINED HITS 1] [RILED UP],2,0
 ONE_LAST_KILL,One Last Kill,,[FIGHT ON DEATH 2+].,"In the Fight phase, when this model is destroyed, if this unit has not been selected to fight this phase, roll one D6:
 - On a 2+, do not remove this model from the battlefield. When this unit has fought, or at the end of the phase (whichever comes first), this model is removed from the battlefield.","MELEE, [FIGHT ON DEATH 2+]",1,
-PROPHET_OF_DA_GREAT_WAAAGH,Prophet of da Great Waaagh! (Aura),,"AURA: ORKS within 6"" — MELEE [+1 TO HIT] [+1 TO WOUND]","While a friendly ORKS unit is within 6"" of this unit, that unit’s melee attacks have:
+PROPHET_OF_DA_GREAT_WAAAGH,"Prophet of da Great Waaagh!
+(Aura)",,"AURA: ORKS within 6"" — MELEE [+1 TO HIT] [+1 TO WOUND]","While a friendly ORKS unit is within 6"" of this unit, that unit’s melee attacks have:
 - +1 to hit rolls
 - +1 to wound rolls","[ROSTER_ALL]
 [ACTIVE]
@@ -86,19 +88,22 @@ TRANSPORT_KILL_RIG,Transport 12,,Transport capacity 12 BEAST SNAGGA INFANTRY,Tra
 TRANSPORT_STOMPA,Transport 22,,"Transport capacity 22 Orks Infantry (Mega/Jump=2, Ghaz=4)",This model has a transport capacity of 22 ORKS INFANTRY models. Each MEGA ARMOUR / JUMP PACK model takes up the space of 2 models. Each GHAZGHKULL THRAKA model takes up the space of 4 models.,,3,
 TRANSPORT_TRUKK,Transport 12,,Capacity 12 ORKS INFANTRY (Mega Armour = 2; no Ghaz/Jump Pack),This model has a transport capacity of 12 ORKS INFANTRY models. It cannot transport GHAZGHKULL THRAKA / JUMP PACK models. Each MEGA ARMOUR model takes up the space of 2 models.,,3,
 TROPHY_HUNTERS,Trophy Hunters,,Charge +1”,This unit has +1 to charge rolls,MELEE,2,1
-UNIT_COMPOSITION_BURNAS,Unit Composition (Burnas),,1 Spanner to 4 Burnas,"UNIT COMPOSITION: 1-2 Spanners, 4-8 Burna Boyz.
+UNIT_COMPOSITION_BURNAS,"Unit Composition
+(Burnas)",,1 Spanner to 4 Burnas,"UNIT COMPOSITION: 1-2 Spanners, 4-8 Burna Boyz.
 
 Every Spanner is equipped with: close combat weapon; big shoota. Every Burna Boy is equipped with: burna; cuttin’ flames.",,3,
 WAAAGH_BANNER,Waaagh! Banner,,[UNIT] ANYTIME: +1 Charge,This unit has +1 to charge rolls.,[MELEE] [UNIT],2,0
 WAAAGH_WAZDAKKA,Waaagh! Wazdakka,,IF WARLORD: WARBIKERS are [BATTLELINE],"If this model is your WARLORD, WARBIKER units from your army have the BATTLELINE keyword.",[BATTLELINE],2,0
 AERIAL_MANOEUVRE,Aerial Manoeuvre,,End opponent’s FIGHT phase: if unengaged [STRATEGIC RESERVES],"At the end of your opponent’s Fight phase, if this unit is unengaged, you can place this unit in strategic reserves.",[MELEE] [STRATEGIC RESERVES],2,0
 AMMO_RUNTS,Ammo Runts,,Once per battle — RANGE [+1 TO HIT],"Ammo Runts (Once per battle, per unit): In your Shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this unit’s ranged attacks have +1 to hit rolls. Place any number of Ammo Runt tokens next to the unit, removing them when this ability is used.",[UNIT] [ACTIVE] [SHOOT] [WEAPONS] [+1 TO HIT] [ONCE PER GAME],2,0
-BEASTSCENT,Beastscent (Wurrboy Psychic Lvl 1),,"[Disembark] the [ALL ATTACKS]
+BEASTSCENT,"Beastscent
+(Wurrboy Psychic Lvl 1)",,"[Disembark] the [ALL ATTACKS]
  vs MONSTER / VEHICLE [+1 TO WOUND]
 Test on D6, battle-shock on a 1","In your Movement phase, when a unit embarked within this unit is selected to make a disembark move, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:
 - On a 1, this unit is battle-shocked
 - That disembarking unit’s attacks that target a MONSTER / VEHICLE unit have +1 to wound rolls until the end of the turn","MOVE, SHOOT, MELEE, +1 TO WOUND",2,
-BOMB_SQUIGS_TANKBUSTAS,Bomb Squigs (Tankbustas),,"Once per turn (max twice/battle): after Normal move, D3 mortals on 3+ to visible enemy within 12""","Bomb Squigs (Once per turn, twice per battle, per unit): In your Movement phase, when this unit ends a normal move, you can select one visible enemy unit within 12"" of this unit and roll one D6:
+BOMB_SQUIGS_TANKBUSTAS,"Bomb Squigs
+(Tankbustas)",,"Once per turn (max twice/battle): after Normal move, D3 mortals on 3+ to visible enemy within 12""","Bomb Squigs (Once per turn, twice per battle, per unit): In your Movement phase, when this unit ends a normal move, you can select one visible enemy unit within 12"" of this unit and roll one D6:
 - On a 3+, that enemy unit suffers D3 mortal wounds.
 Place two Bomb Squig tokens next to the unit, removing one each time this ability is used.",,2,
 BRUTAL_IMPACT,Brutal Impact,,CHARGE this turn [+1 D],"If this unit made a charge move this turn, this unit’s attacks have +1D","[ACTIVE]
@@ -107,55 +112,66 @@ BRUTAL_IMPACT,Brutal Impact,,CHARGE this turn [+1 D],"If this unit made a charge
 [+1 D]",2,0
 BUST_EM,Bust ’Em,,After shooting: one hit enemy becomes busted. SPEED FREEKS get [LETHAL HITS] vs busted units.,"In your Shooting phase, when this unit shoots, you can select one enemy unit hit by those attacks. That unit is busted until the end of the turn.
 - Friendly SPEED FREEKS units that target a busted unit have [LETHAL HITS].","SHOOT, MELEE, [LETHAL HITS] [LETHAL HITS]",2,
-COMPOSITION_BATTLEWAGON,Unit Composition (Battlewagon),,1 Battlewagon. Crushin’ Bulk.,"UNIT COMPOSITION: 1 Battlewagon model.
+COMPOSITION_BATTLEWAGON,"Unit Composition
+(Battlewagon)",,1 Battlewagon. Crushin’ Bulk.,"UNIT COMPOSITION: 1 Battlewagon model.
 
 This model is equipped with: 1 Crushin' Bulk.
 
 WARGEAR OPTIONS: This model can be equipped with 1 Wreckin' Ball. This model can be equipped with up to 4 Big Shootas. This model can be equipped with 1 Grabbin' Klaw.",,3,
-COMPOSITION_BEAST_SNAGGA_BOYZ,Unit Composition (Beast Snagga Boyz),,"1-2 Nobs (W 3, 6++) + 9-18 Boys (W 1). Optional Thump Gun per 10.","UNIT COMPOSITION: 1-2 Nob models, 9-18 Beast Snagga Boy models.
+COMPOSITION_BEAST_SNAGGA_BOYZ,"Unit Composition
+(Beast Snagga Boyz)",,"1-2 Nobs (W 3, 6++) + 9-18 Boys (W 1). Optional Thump Gun per 10.","UNIT COMPOSITION: 1-2 Nob models, 9-18 Beast Snagga Boy models.
 
 Beast Snagga Boy: W 1. Nob: W 3, invulnerable save 6+.
 
 Every Nob is equipped with: 1 Power Snappa; 1 Slugga. Every Beast Snagga Boy is equipped with: 1 Choppa; 1 Slugga.
 
 WARGEAR OPTIONS: For every 10 models in this unit, 1 Beast Snagga Boy model can be equipped with 1 Thump Gun.",,3,
-COMPOSITION_BOYZ,Unit Composition (Boyz),,1-2 Nobs (W 3) + 9-18 Boys (W 1).,"UNIT COMPOSITION: 1-2 Nob models, 9-18 Boy models.
+COMPOSITION_BOYZ,"Unit Composition
+(Boyz)",,1-2 Nobs (W 3) + 9-18 Boys (W 1).,"UNIT COMPOSITION: 1-2 Nob models, 9-18 Boy models.
 
 Boy: W 1. Nob: W 3.
 
 Every Nob is equipped with: 1 Kustom Choppa; 1 Kombi-skorcha.
 
 Every Boy is equipped with: 1 Choppa; 1 Shoota; 1 Slugga.",,3,
-COMPOSITION_BREAKA_BOYZ,Unit Composition (Breaka Boyz),,1 Nob (3W) + 5 Breaka Boyz (2W).,"UNIT COMPOSITION: 1 Nob model (3 Wounds), 5 Breaka Boy models (2 Wounds each).
+COMPOSITION_BREAKA_BOYZ,"Unit Composition
+(Breaka Boyz)",,1 Nob (3W) + 5 Breaka Boyz (2W).,"UNIT COMPOSITION: 1 Nob model (3 Wounds), 5 Breaka Boy models (2 Wounds each).
 
 The Nob is equipped with: 1 Choppa; 1 Smash Hammer. The Nob can replace his Smash Hammer with 1 Rokkit Pistol. Every Breaka Boy is equipped with: 1 Smash Hammer.",,3,
-COMPOSITION_DEFFKOPTAS,Unit Composition (Deffkoptas),,3-6 Deffkoptas. Rokkit Launcha default; up to 1 Kustom Mega-blasta per 3 models.,"3-6 Deffkopta models.
+COMPOSITION_DEFFKOPTAS,"Unit Composition
+(Deffkoptas)",,3-6 Deffkoptas. Rokkit Launcha default; up to 1 Kustom Mega-blasta per 3 models.,"3-6 Deffkopta models.
 
 Every model is equipped with: 1 Choppa; 1 Rokkit Launcha; 1 Slugga; 1 Spinnin' Blades.
 
 WARGEAR OPTIONS: For every 3 models in this unit, 1 model can have their Rokkit Launcha replaced with 1 Kustom Mega-blasta.",,3,
-COMPOSITION_KOMMANDOS,Unit Composition (Kommandos),,1 Nob + 9 Kommandos. Default Choppa + Slugga.,"UNIT COMPOSITION: 1 Nob model, 9 Kommando models.
+COMPOSITION_KOMMANDOS,"Unit Composition
+(Kommandos)",,1 Nob + 9 Kommandos. Default Choppa + Slugga.,"UNIT COMPOSITION: 1 Nob model, 9 Kommando models.
 
 Every model is equipped with: 1 Choppa; 1 Slugga.",,3,
-COMPOSITION_NOBZ,Unit Composition (Nobz),,5-10 Nobz. Default Kustom Krumpa + Kustom Shoota.,"UNIT COMPOSITION: 5-10 Nob models.
+COMPOSITION_NOBZ,"Unit Composition
+(Nobz)",,5-10 Nobz. Default Kustom Krumpa + Kustom Shoota.,"UNIT COMPOSITION: 5-10 Nob models.
 
 Every model is equipped with: 1 Kustom Krumpa; 1 Kustom Shoota.
 
 WARGEAR OPTIONS: For every 5 models in this unit, 1 model can have their Kustom Krumpa and Kustom Shoota replaced with 1 Big Skorcha and 1 Kustom Choppa. For every 5 models in this unit, 1 model can have their Kustom Krumpa and Kustom Shoota replaced with 1 Kustom Big Shoota and 1 Kustom Choppa. For every 5 models in this unit, 1 model can have their Kustom Krumpa and Kustom Shoota replaced with 1 Big Choppa. For every 5 models in this unit, 1 model can have their Kustom Shoota replaced with 1 Paired Krumpas. Any number of models can each have their Kustom Shoota replaced with 1 Kombi-rokkit.",,3,
-COMPOSITION_SQUIGHOG_BOYZ,Unit Composition (Squighog Boyz),,1-2 Nob on Smasha Squig + 3-6 Squighog Boyz.,"UNIT COMPOSITION: 1-2 Nob on Smasha Squig models, 3-6 Squighog Boy models.
+COMPOSITION_SQUIGHOG_BOYZ,"Unit Composition
+(Squighog Boyz)",,1-2 Nob on Smasha Squig + 3-6 Squighog Boyz.,"UNIT COMPOSITION: 1-2 Nob on Smasha Squig models, 3-6 Squighog Boy models.
 
 Every Nob on Smasha Squig is equipped with: 1 Big Choppa; 1 Slugga; 1 Squig's Jaws. Every Squighog Boy is equipped with: 1 Saddlegit's Shiv; 1 Squig's Jaws; 1 Stikka.",,3,
-COMPOSITION_STORMBOYZ,Unit Composition (Stormboyz),,1 Nob + 4-9 Stormboyz.,"UNIT COMPOSITION: 1 Nob model, 4-9 Stormboy models.
+COMPOSITION_STORMBOYZ,"Unit Composition
+(Stormboyz)",,1 Nob + 4-9 Stormboyz.,"UNIT COMPOSITION: 1 Nob model, 4-9 Stormboy models.
 
 The Nob is equipped with: 1 Kustom Choppa; 1 Slugga. Every Stormboy is equipped with: 1 Choppa; 1 Slugga.
 
 WARGEAR OPTIONS: The Nob can have their Kustom Choppa replaced with 1 Power Klaw.",,3,
-COMPOSITION_TANKBUSTAS,Unit Composition (Tankbustas),,1 Nob + 5 Tankbustas. Busta Rokkit Launcha / Gitstikka / Rokkit Pistol.,"UNIT COMPOSITION: 1 Nob model, 5 Tankbusta models.
+COMPOSITION_TANKBUSTAS,"Unit Composition
+(Tankbustas)",,1 Nob + 5 Tankbustas. Busta Rokkit Launcha / Gitstikka / Rokkit Pistol.,"UNIT COMPOSITION: 1 Nob model, 5 Tankbusta models.
 
 The Nob is equipped with: 1 Choppa; 2 Rokkit Pistol. Every Tankbusta is equipped with: 1 Busta Rokkit Launcha; 1 Gitstikka.
 
 WARGEAR OPTIONS: The Nob can have their Rokkit Pistol replaced with 1 Smash Hammer. 1 Tankbusta model can be equipped with one of the following: 1 Busta Rokkit Launcha; 1 Pulsa Rokkit.",,3,
-COMPOSITION_WARBIKERS,Unit Composition (Warbikers),,1 Biker Nob + 2-5 Warbikers.,"UNIT COMPOSITION: 1 Biker Nob model, 2-5 Warbiker models.
+COMPOSITION_WARBIKERS,"Unit Composition
+(Warbikers)",,1 Biker Nob + 2-5 Warbikers.,"UNIT COMPOSITION: 1 Biker Nob model, 2-5 Warbiker models.
 
 The Biker Nob is equipped with: 1 Kustom Choppa; 1 Dual Kombi-rokkit. Every Warbiker is equipped with: 1 Choppa; 1 Dual Dakkagun.",,3,
 DAMAGED_1_6,Damaged 1-6,,While 1–6 wounds remaining: [-1 TO HIT],CORE: Damaged 1-6,[ACTIVE] [SHOOT] [MELEE] [WEAPONS] [-1 TO HIT] [DEFAULT OFF],2,0
@@ -192,7 +208,8 @@ STEALTH,Stealth,,ANYTIME [STEALTH],CORE: Stealth,[STEALTH],1,1
 SUPER_HEAVY_WALKER,Super-heavy Walker,,CORE: Super-heavy Walker,CORE: Super-heavy Walker,,2,
 TACTICAL_KNOW_WOTZ,Tactical Know-wotz,,Can split into two units of 5 at start; assign Bomb Squig and Found ’Em! separately,"In the Declare Battle Formations step, you can split this unit into two units, each with a starting strength of 5. If you do, select which one of those units will have the Bomb Squig ability and which one of those units will have the Found ’Em! ability.",,2,
 WAAAGH_EFFIGY,Waaagh! Effigy,,ANYTIME [RILED UP] [INVULNERABLE SAVE 5+],This unit is RILED UP.,[SHOOT] [MELEE] [INVULNERABLE SAVE 5+],2,1
-WARPATH,Warpath (Psychic Lvl 1),,"Melee attacks gain [LETHAL HITS] and PSYCHIC
+WARPATH,"Warpath
+(Psychic Lvl 1)",,"Melee attacks gain [LETHAL HITS] and PSYCHIC
 Test on D6, battle-shock on a 1","In the Fight phase, when this unit is selected to fight, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:
 - On a 1, this unit is battle-shocked
 - This unit’s melee attacks have [LETHAL HITS] and [PSYCHIC].",[ACTIVE] [MELEE] [WEAPONS] [LETHAL HITS],2,0
@@ -202,17 +219,20 @@ NEVER_TOO_BUSY_TO_FIGHT,Never Too Busy to Fight,,[UNIT] can start [ACTION while 
 ARROGANT_INVULNERABILITY,Arrogant Invulnerability,,Incoming attacks: [INCOMING -1 AP],Attacks that target this unit have -1 AP,"SHOOT, MELEE, [INCOMING -1 AP]",1,1
 BIG_AN_SHOOTY,Big an’ Shooty,,ANYTIME — RANGE [RE-ROLL 1S TO HIT],This unit’s ranged attacks can re-roll hit rolls of 1.,[SHOOT] [WEAPONS] [RE-ROLL 1S TO HIT],2,1
 BIG_AN_STOMPY,Big an’ Stompy,,ANYTIME — MELEE [RE-ROLL 1S TO HIT],This unit’s melee attacks can re-roll hit rolls of 1.,[MELEE] [WEAPONS] [RE-ROLL 1S TO HIT],2,1
-COMPOSITION_DEFF_DREAD,Unit Composition (Deff Dread),,"1 Deff Dread. Big Shoota, Dread Klaws, Skorcha.","UNIT COMPOSITION: 1 Deff Dread model.
+COMPOSITION_DEFF_DREAD,"Unit Composition
+(Deff Dread)",,"1 Deff Dread. Big Shoota, Dread Klaws, Skorcha.","UNIT COMPOSITION: 1 Deff Dread model.
 
 This model is equipped with: 1 Big Shoota; 1 Dread Klaws; 1 Skorcha.
 
 WARGEAR OPTIONS: This model's Big Shoota can be replaced with one of the following: 1 Extra Klaw; 1 Kustom Mega-blasta; 1 Rokkit Launcha. This model's Skorcha can be replaced with one of the following: 1 Extra Klaw; 1 Big Shoota; 1 Kustom Mega-blasta; 1 Rokkit Launcha.",,3,
-COMPOSITION_GUNWAGON,Unit Composition (Gunwagon),,1 Gunwagon. Crushin’ Bulk + Kannon.,"UNIT COMPOSITION: 1 Gunwagon model.
+COMPOSITION_GUNWAGON,"Unit Composition
+(Gunwagon)",,1 Gunwagon. Crushin’ Bulk + Kannon.,"UNIT COMPOSITION: 1 Gunwagon model.
 
 This model is equipped with: 1 Crushin' Bulk; 1 Kannon.
 
 WARGEAR OPTIONS: This model can be equipped with 1 Wreckin' Ball. This model can be equipped with 1 Grabbin' Klaw. This model can be equipped with 1 Lobba. This model can be equipped with up to 4 Big Shootas. This model's Kannon can be replaced with one of the following: 1 Killkannon; 1 Zzap Gun.",,3,
-COMPOSITION_MEGANOBZ,Unit Composition (Meganobz),,2-6 Meganobz. Default Kustom Shoota + Power Klaw.,"UNIT COMPOSITION: 2-6 Meganob models.
+COMPOSITION_MEGANOBZ,"Unit Composition
+(Meganobz)",,2-6 Meganobz. Default Kustom Shoota + Power Klaw.,"UNIT COMPOSITION: 2-6 Meganob models.
 
 Every model is equipped with: 1 Kustom Shoota; 1 Power Klaw.
 
@@ -263,7 +283,8 @@ DA_JUMP,Da Jump,,[UNIT] Psychic: on 2+ → Strategic Reserves and [DEEP STRIKE],
 DEFF_FROM_THE_SHADOWS,Deff from the Shadows,,"From battle round 1 onwards, [INGRESS] from SR at end of opponent Movement.","Deff from the Shadows (First battle round onwards): At the end of your opponent's Movement phase, if this unit is in strategic reserves, this unit can make an Ingress move.",[INGRESS],2,
 BOSS_AMMO_RUNT,Boss' Ammo Runt,,"Once per battle. 
 RANGE [+1 TO HIT]","Boss' Ammo Runt (Once per battle, per unit): In your Shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this model's ranged attacks have +1 to hit rolls. Place a Boss' Ammo Runt token next to the unit, removing it when this ability is used.",[SHOOT] [WEAPONS] [ACTIVE] [+1 TO HIT] [ONCE PER GAME],2,0
-COMPOSITION_WARBOSS,Unit Composition (Warboss),,1 Warboss. Default Kustom Choppa + Kustom Shoota.,"UNIT COMPOSITION: 1 Warboss model.
+COMPOSITION_WARBOSS,"Unit Composition
+(Warboss)",,1 Warboss. Default Kustom Choppa + Kustom Shoota.,"UNIT COMPOSITION: 1 Warboss model.
 
 This model is equipped with: 1 Kustom Choppa; 1 Kustom Shoota.
 
@@ -274,7 +295,8 @@ KEEP_HUNTIN,Keep Huntin',,"Once per Battle Round: BEAST SNAGGAS 6"" are un-shock
 DODGE_DIS,Dodge Dis!,,[UNIT] MELEE and SHOOTING: [+1 TO HIT],This unit's attacks have +1 to hit rolls.,[UNIT] [SHOOT] [MELEE] [WEAPONS] [+1 TO HIT],2,1
 BEAST_SNAGGA_FOLLOWING,Beast Snagga Following,,"Within 3"" of friendly BEAST SNAGGA (excluding MONSTER CHARACTER) [LONE OP 3""]","While this unit is within 3"" of a friendly BEAST SNAGGA unit (excluding MONSTER CHARACTER units), this unit has Lone Operative.","[LONE OP 3""]",2,0
 BOSS_OF_DA_HUNT,Boss of da Hunt,,"Within 3"" of friendly BEAST SNAGGA (excluding MONSTER CHARACTER) [LONE OP 3""]","While this unit is within 3"" of a friendly BEAST SNAGGA unit (excluding MONSTER CHARACTER units), this unit has Lone Operative.","[LONE OP 3""]",2,0
-COMPOSITION_BEASTBOSS_SQUIGOSAUR,Unit Composition (Beastboss on Squigosaur),,"1 Beastboss on Squigosaur. Beastchoppa, Slugga, Jaws. Optional Thump Gun.","UNIT COMPOSITION: 1 Beastboss on Squigosaur model.
+COMPOSITION_BEASTBOSS_SQUIGOSAUR,"Unit Composition
+(Beastboss on Squigosaur)",,"1 Beastboss on Squigosaur. Beastchoppa, Slugga, Jaws. Optional Thump Gun.","UNIT COMPOSITION: 1 Beastboss on Squigosaur model.
 
 This model is equipped with: 1 Beastchoppa; 1 Slugga; 1 Squigosaur's Jaws.
 
@@ -283,13 +305,15 @@ LONE_OPERATIVE,LONE OP,,CORE: [LONE OPERATIVE],CORE: Lone Operative,"SHOOT, [LON
 UNSTABLE_ENERGIES,Unstable Energies,,ARMY RULE: Unstable Energies,ARMY RULE: Unstable Energies,,2,
 KNUCKLE_IMPETUS,Knuckle Impetus,,"On charge, D6 per engaged model: 4+ MW.","When this unit ends a charge move, you can select one enemy unit engaged with this unit. If you do, roll one D6 for each model in this unit engaged with that enemy unit:
 - For each 4+, that enemy unit suffers 1 mortal wound.",MELEE,2,
-COMPOSITION_BIG_MEK,Unit Composition (Big Mek),,1 Big Mek. Kustom Mega-blasta + Power Klaw.,"UNIT COMPOSITION: 1 Big Mek model.
+COMPOSITION_BIG_MEK,"Unit Composition
+(Big Mek)",,1 Big Mek. Kustom Mega-blasta + Power Klaw.,"UNIT COMPOSITION: 1 Big Mek model.
 
 This model is equipped with: 1 Kustom Mega-blasta; 1 Power Klaw.
 
 WARGEAR OPTIONS: This model's Power Klaw can be replaced with 1 Drilla. This model's Kustom Mega-blasta can be replaced with 1 Traktor Blasta.",,3,
 FIX_DAT_ARMOUR,Fix Dat Armour Up,,"Once per battle, heal 3 wounds.","Fix Dat Armour Up (Once per battle, per unit): In your Command phase, this unit heals 3 wounds. Place a Grot Oiler token next to the unit, removing it when this ability is used.",[ONCE PER GAME],2,
-COMPOSITION_BIG_MEK_MA,Unit Composition (Big Mek in Mega Armour),,1 Big Mek in Mega Armour. Kustom Shoota + Power Klaw.,"UNIT COMPOSITION: 1 Big Mek in Mega Armour model.
+COMPOSITION_BIG_MEK_MA,"Unit Composition
+(Big Mek in Mega Armour)",,1 Big Mek in Mega Armour. Kustom Shoota + Power Klaw.,"UNIT COMPOSITION: 1 Big Mek in Mega Armour model.
 
 This model is equipped with: 1 Kustom Shoota; 1 Power Klaw.
 
@@ -316,7 +340,8 @@ RIDIN_WIV_DA_HERD,Ridin' wiv da Herd,,"If attached to a Mounted unit, loses Infa
 - Has MOUNTED and not INFANTRY
 - Has +4"" M",[+4 M”],2,
 THEYLL_LEARN_YA,That’ll Learn Ya,,"Once per battle round: if Battle-shocked with 4+ Gretchin, destroy D3 Gretchin to recover.","That’ll Learn Ya (Once per battle round, per unit): When this unit becomes Battle-shocked, if this unit contains 4 or more Gretchin models, you can roll one D3. If you do, that many Gretchin models in this unit are destroyed and this unit is no longer Battle-shocked.",,2,
-COMPOSITION_MEK_GUNZ,Unit Composition (Mek Gunz),,1-3 Mek Gunz. Scavenged Shivs + Smasha Gun.,"UNIT COMPOSITION: 1-3 Mek Gunz models.
+COMPOSITION_MEK_GUNZ,"Unit Composition
+(Mek Gunz)",,1-3 Mek Gunz. Scavenged Shivs + Smasha Gun.,"UNIT COMPOSITION: 1-3 Mek Gunz models.
 
 Every model is equipped with: 1 Scavenged Shivs; 1 Smasha Gun.
 
@@ -336,7 +361,8 @@ WAZBOM_FORCE_FIELD,Wazbom Force Field,,ANYTIME: does not have SMOKE [INVULNERABL
 - Do not have SMOKE.","SHOOT, MELEE, [INVULNERABLE SAVE 5+]",2,1
 DRIVE_BY_SKORCHIN,Drive-by Skorchin',,"Visible non-MONSTER / VEHICLE within 6"" cannot be Overwatched this turn.","In your Movement phase, you can select one visible enemy unit (excluding MONSTER / VEHICLE units) within 6"" of this unit:
 - That enemy unit cannot be targeted with the Fire Overwatch stratagem until the end of the turn.",MOVE,2,
-COMPOSITION_WARBUGGIES,Unit Composition (Warbuggies),,"1-2 Warbuggy. Extra Dakka, Mek Speshul, Spiked Ram.","UNIT COMPOSITION: 1-2 Warbuggy models.
+COMPOSITION_WARBUGGIES,"Unit Composition
+(Warbuggies)",,"1-2 Warbuggy. Extra Dakka, Mek Speshul, Spiked Ram.","UNIT COMPOSITION: 1-2 Warbuggy models.
 
 Every model is equipped with: 1 Extra Dakka; 1 Mek Speshul; 1 Spiked Ram.
 
@@ -350,17 +376,20 @@ FORTIFICATION,Fortification,,Standard fortification targeting / fall-back rules.
 - When that enemy unit is selected to make a fall-back move, if that enemy unit is only engaged with FORTIFICATION units, and that enemy unit is not battle-shocked, hazard rolls made for that enemy unit are automatically passed.","SHOOT, [OUTGOING RANGE -1 TO HIT] [ENEMY AUTO-PASS HAZARD]",2,
 RAMSHACKLE_COVER,Ramshackle Cover,,If target is not fully visible because of this unit [TARGET GETS COVER],"When an attack targets a unit that is not fully visible to the attacking model because of this unit, the target has the benefit of cover against that attack.","SHOOT, [TARGET GETS COVER]",2,0
 TRANSPORT_BOSSBUNKA,Transport 11,,11 Orks Infantry. No Ghaz. Mega/Jump = 2.,Transport: This model has a transport capacity of 11 ORKS INFANTRY models. It cannot transport GHAZGHKULL THRAKA models. Each MEGA ARMOUR / JUMP PACK model takes up the space of 2 models.,,3,
-COMPOSITION_BOSSBUNKA,Unit Composition (Big’ed Bossbunka),,1 Big’ed Bossbunka. Big Shoota + Gaze of Gork.,"UNIT COMPOSITION: 1 Big'ed Bossbunka model.
+COMPOSITION_BOSSBUNKA,"Unit Composition
+(Big’ed Bossbunka)",,1 Big’ed Bossbunka. Big Shoota + Gaze of Gork.,"UNIT COMPOSITION: 1 Big'ed Bossbunka model.
 
 This model is equipped with: 1 Big Shoota; 1 Gaze of Gork.
 
 WARGEAR OPTIONS: This model can be equipped with up to 3 Big Shootas.",,3,
-COMPOSITION_DAKKAJET,Unit Composition (Dakkajet),,1 Dakkajet. Armoured Impact + 2 Dual Supa-shootas.,"UNIT COMPOSITION: 1 Dakkajet model.
+COMPOSITION_DAKKAJET,"Unit Composition
+(Dakkajet)",,1 Dakkajet. Armoured Impact + 2 Dual Supa-shootas.,"UNIT COMPOSITION: 1 Dakkajet model.
 
 This model is equipped with: 1 Armoured Impact; 2 Dual Supa-shootas.
 
 WARGEAR OPTIONS: This model can be equipped with 1 Dual Supa-shoota.",,3,
-COMPOSITION_BURNA_BOMMER,Unit Composition (Burna-Bommer),,"1 Burna-Bommer. Armoured Impact, Dual Big Shoota, Dual Supa-shoota.","UNIT COMPOSITION: 1 Burna-Bommer model.
+COMPOSITION_BURNA_BOMMER,"Unit Composition
+(Burna-Bommer)",,"1 Burna-Bommer. Armoured Impact, Dual Big Shoota, Dual Supa-shoota.","UNIT COMPOSITION: 1 Burna-Bommer model.
 
 This model is equipped with: 1 Armoured Impact; 1 Dual Big Shoota; 1 Dual Supa-shoota.
 
@@ -378,24 +407,42 @@ SUPPORT_MEK,SUPPORT,,"Can Support: BOYZ, FLASH GITZ, MEK GUNZ, NOBZ, TANKBUSTAS"
 SUPPORT_PAINBOSS,SUPPORT,,"Can Support: BEAST SNAGGA BOYZ, SQUIGHOG BOYZ",,,3,
 SUPPORT_RUNTHERD,SUPPORT,,Can Support: GRETCHIN,,,3,
 SUPPORT_WEIRDBOY,SUPPORT,,"Can Support: BEAST SNAGGA BOYZ, BOYZ",,,3,
-LED_BY_BEAST_SNAGGA_BOYZ,LED BY (BEAST SNAGGA BOYZ),,"Can be led by: BEASTBOSS, PAINBOSS, WEIRDBOY",,,3,
-LED_BY_BOYZ,LED BY (BOYZ),,"Can be led by: BIG MEK, BIG MEK WITH SHOKK ATTACK GUN, WARBOSS, BANNERNOB, BIGBOSS, MEK, PAINBOY, WEIRDBOY",,,3,
-LED_BY_BREAKA_BOYZ,LED BY (BREAKA BOYZ),,"Can be led by: BIG MEK, WARBOSS, BIGBOSS, PAINBOY",,,3,
-LED_BY_FLASH_GITZ,LED BY (FLASH GITZ),,"Can be led by: BIG MEK, MEK, PAINBOY",,,3,
-LED_BY_MEK_GUNZ,LED BY (MEK GUNZ),,"Can be led by: BIG MEK, BIG MEK IN MEGA ARMOUR, BIG MEK WITH SHOKK ATTACK GUN, MEK",,,3,
-LED_BY_NOBZ,LED BY (NOBZ),,"Can be led by: BIG MEK, BIG MEK WITH SHOKK ATTACK GUN, WARBOSS, BANNERNOB, BIGBOSS, MEK, PAINBOY",,,3,
-LED_BY_TANKBUSTAS,LED BY (TANKBUSTAS),,"Can be led by: BIG MEK, BIG MEK WITH SHOKK ATTACK GUN, MEK, PAINBOY",,,3,
-LED_BY_MEGANOBZ,LED BY (MEGANOBZ),,"Can be led by: BIG MEK IN MEGA ARMOUR, NAZDREG, WARBOSS IN MEGA ARMOUR",,,3,
-LED_BY_KOMMANDOS,LED BY (KOMMANDOS),,Can be led by: BOSS SNIKROT,,,3,
-LED_BY_WARBIKERS,LED BY (WARBIKERS),,Can be led by: DEFFKILLA WARTRIKE,,,3,
-LED_BY_GRETCHIN,LED BY (GRETCHIN),,"Can be led by: ZODGROD WORTSNAGGA, RUNTHERD",,,3,
-LED_BY_SQUIGHOG_BOYZ,LED BY (SQUIGHOG BOYZ),,Can be led by: PAINBOSS,,,3,
+LED_BY_BEAST_SNAGGA_BOYZ,"LED BY
+(BEAST SNAGGA BOYZ)",,"Can be led by: BEASTBOSS, PAINBOSS, WEIRDBOY",,,3,
+LED_BY_BOYZ,"LED BY
+(BOYZ)",,"Can be led by: BIG MEK, BIG MEK WITH SHOKK ATTACK GUN, WARBOSS, BANNERNOB, BIGBOSS, MEK, PAINBOY, WEIRDBOY",,,3,
+LED_BY_BREAKA_BOYZ,"LED BY
+(BREAKA BOYZ)",,"Can be led by: BIG MEK, WARBOSS, BIGBOSS, PAINBOY",,,3,
+LED_BY_FLASH_GITZ,"LED BY
+(FLASH GITZ)",,"Can be led by: BIG MEK, MEK, PAINBOY",,,3,
+LED_BY_MEK_GUNZ,"LED BY
+(MEK GUNZ)",,"Can be led by: BIG MEK, BIG MEK IN MEGA ARMOUR, BIG MEK WITH SHOKK ATTACK GUN, MEK",,,3,
+LED_BY_NOBZ,"LED BY
+(NOBZ)",,"Can be led by: BIG MEK, BIG MEK WITH SHOKK ATTACK GUN, WARBOSS, BANNERNOB, BIGBOSS, MEK, PAINBOY",,,3,
+LED_BY_TANKBUSTAS,"LED BY
+(TANKBUSTAS)",,"Can be led by: BIG MEK, BIG MEK WITH SHOKK ATTACK GUN, MEK, PAINBOY",,,3,
+LED_BY_MEGANOBZ,"LED BY
+(MEGANOBZ)",,"Can be led by: BIG MEK IN MEGA ARMOUR, NAZDREG, WARBOSS IN MEGA ARMOUR",,,3,
+LED_BY_KOMMANDOS,"LED BY
+(KOMMANDOS)",,Can be led by: BOSS SNIKROT,,,3,
+LED_BY_WARBIKERS,"LED BY
+(WARBIKERS)",,Can be led by: DEFFKILLA WARTRIKE,,,3,
+LED_BY_GRETCHIN,"LED BY
+(GRETCHIN)",,"Can be led by: ZODGROD WORTSNAGGA, RUNTHERD",,,3,
+LED_BY_SQUIGHOG_BOYZ,"LED BY
+(SQUIGHOG BOYZ)",,Can be led by: PAINBOSS,,,3,
 BOYZ_NOB_WOUNDS,Nobz,,Nobz are 3 Wounds.,,,3,
 SQUIGHOG_BOYZ_SMASHA_NOB_PROFILE,Nobz on Smasha Squig,,Nobz on Smasha Squig has 4 Wounds.,,,3,
 BEAST_SNAGGA_BOYZ_NOB_PROFILE,Beast Snagga Nobz,,Beast Snagga Nobz have 3 Wounds.,,,3,
-DATS_OUR_LOOT_REROLL_ONES,Dat’s Our Loot! (1s),,[RE-ROLL 1S TO HIT],"Each time a model in this unit makes a ranged attack, re-roll a Hit roll of 1.",[SHOOT] [WEAPONS] [ACTIVE] [RE-ROLL 1S TO HIT],2,0
-DATS_OUR_LOOT_REROLL_ALL,Dat’s Our Loot! (Objective),,Target within range of objective: [RE-ROLL ALL HITS],"If the ranged attack targets a unit within range of an objective marker, you can re-roll the Hit roll instead.",[SHOOT] [WEAPONS] [ACTIVE] [RE-ROLL ALL HITS],2,0
-PYROMANIAKS_REROLL_ONES,Pyromaniaks (1s),,"Burna vs target within 6"": [RE-ROLL 1S TO WOUND]","Each time a model in this unit makes a ranged attack with a burna that targets an enemy unit within 6"", re-roll a Wound roll of 1.",[SHOOT] [WEAPONS] [ACTIVE] [RE-ROLL 1S TO WOUND (Burna)],2,0
-PYROMANIAKS_REROLL_ALL,Pyromaniaks (Objective),,"Burna vs target within 6"" and on objective: [RE-ROLL ALL WOUNDS]","If the burna targets an enemy unit within 6"" and that target is within range of an objective marker, you can re-roll the Wound roll instead.",[SHOOT] [WEAPONS] [ACTIVE] [RE-ROLL ALL WOUNDS (Burna)],2,0
-BURNA_BOMB_FIGHT,Burna Bomb (Drop Bomb),,End of opponent Fight phase: D3 MW on 2+; target cannot be hidden until end of your next turn.,"At the end of your opponent's Fight phase, select one visible enemy unit (excluding Lone Operative and MONSTER / VEHICLE units) within 18"" of this unit and roll one D6. On a 2+, that enemy unit suffers D3 mortal wounds and cannot be hidden until the end of your next turn.",[MELEE],2,0
-BURNA_BOMB_SHOOT,Burna Bomb (Target),,RANGE vs bombed target: [IGNORES COVER],Ranged attacks that target the affected enemy unit have [IGNORES COVER] until the end of your next turn.,[SHOOT] [WEAPONS] [ACTIVE] [IGNORES COVER],2,0
+DATS_OUR_LOOT_REROLL_ONES,"Dat’s Our Loot!
+(1s)",,[RE-ROLL 1S TO HIT],"Each time a model in this unit makes a ranged attack, re-roll a Hit roll of 1.",[SHOOT] [WEAPONS] [ACTIVE] [RE-ROLL 1S TO HIT],2,0
+DATS_OUR_LOOT_REROLL_ALL,"Dat’s Our Loot!
+(Objective)",,Target within range of objective: [RE-ROLL ALL HITS],"If the ranged attack targets a unit within range of an objective marker, you can re-roll the Hit roll instead.",[SHOOT] [WEAPONS] [ACTIVE] [RE-ROLL ALL HITS],2,0
+PYROMANIAKS_REROLL_ONES,"Pyromaniaks
+(1s)",,"Burna vs target within 6"": [RE-ROLL 1S TO WOUND]","Each time a model in this unit makes a ranged attack with a burna that targets an enemy unit within 6"", re-roll a Wound roll of 1.",[SHOOT] [WEAPONS] [ACTIVE] [RE-ROLL 1S TO WOUND (Burna)],2,0
+PYROMANIAKS_REROLL_ALL,"Pyromaniaks
+(Objective)",,"Burna vs target within 6"" and on objective: [RE-ROLL ALL WOUNDS]","If the burna targets an enemy unit within 6"" and that target is within range of an objective marker, you can re-roll the Wound roll instead.",[SHOOT] [WEAPONS] [ACTIVE] [RE-ROLL ALL WOUNDS (Burna)],2,0
+BURNA_BOMB_FIGHT,"Burna Bomb
+(Drop Bomb)",,End of opponent Fight phase: D3 MW on 2+; target cannot be hidden until end of your next turn.,"At the end of your opponent's Fight phase, select one visible enemy unit (excluding Lone Operative and MONSTER / VEHICLE units) within 18"" of this unit and roll one D6. On a 2+, that enemy unit suffers D3 mortal wounds and cannot be hidden until the end of your next turn.",[MELEE],2,0
+BURNA_BOMB_SHOOT,"Burna Bomb
+(Target)",,RANGE vs bombed target: [IGNORES COVER],Ranged attacks that target the affected enemy unit have [IGNORES COVER] until the end of your next turn.,[SHOOT] [WEAPONS] [ACTIVE] [IGNORES COVER],2,0

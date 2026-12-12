@@ -80,7 +80,8 @@ BLANK | order=50
 LABEL | Sergeant | order=60
 WEAPON | INTERCESSORS_BOLT_PISTOL | order=70 | qty=1
 WEAPON | CERAMITE_FISTS_TROOPS | order=90 | qty=1","PER_MODEL:2 [id=MODELS_RIFLE;label=Eliminator Rifles;section=Eliminators] | SNIPER [w=BOLT_SNIPER_RIFLE], LAS [w=LAS_FUSIL;+5]","UNIT [id=SERGEANT_RIFLE;label=Sergeant Rifle;section=Sergeant;count=1] | SNIPER [w=BOLT_SNIPER_RIFLE], INSTIGATOR [w=ELIMINATOR_INSTIGATOR_BOLT_CARBINE], LAS [w=LAS_FUSIL;+5]",,,
-ERADICATOR_SQUAD_HEAVY_BOLTERS,Eradicators (Bolters),"5""",6,3+,3,6+,1,"INFANTRY, EXPLOSIVES, GRAVIS, IMPERIUM",https://wahapedia.ru/wh40k11ed/factions/space-marines/Eradicator-Squad-with-Heavy-Bolters,OVERLAPPING_DESTRUCTION,,"x3, 100","x6, 215",,,,"LABEL | Eradicators | order=10
+ERADICATOR_SQUAD_HEAVY_BOLTERS,"Eradicators
+(Bolters)","5""",6,3+,3,6+,1,"INFANTRY, EXPLOSIVES, GRAVIS, IMPERIUM",https://wahapedia.ru/wh40k11ed/factions/space-marines/Eradicator-Squad-with-Heavy-Bolters,OVERLAPPING_DESTRUCTION,,"x3, 100","x6, 215",,,,"LABEL | Eradicators | order=10
 WEAPON | INTERCESSORS_BOLT_PISTOL | order=20
 WEAPON | HEAVY_BOLTER_ERADICATORS | order=30
 WEAPON | CERAMITE_FISTS_TROOPS | order=40
@@ -89,7 +90,8 @@ LABEL | Sergeant | order=60
 WEAPON | INTERCESSORS_BOLT_PISTOL | order=70 | qty=1
 WEAPON | HEAVY_BOLTER_ERADICATORS | order=80 | qty=1
 WEAPON | CERAMITE_FISTS_TROOPS | order=90 | qty=1",,,,,
-ERADICATOR_SQUAD_MELTA,Eradicators (Meltas),"5""",6,3+,3,6+,1,"INFANTRY, EXPLOSIVES, GRAVIS, IMPERIUM",https://wahapedia.ru/wh40k11ed/factions/space-marines/Eradicator-Squad,TOTAL_OBLITERATION,,"x3, 110","x6, 200",,,,"LABEL | Eradicators | order=10
+ERADICATOR_SQUAD_MELTA,"Eradicators
+(Meltas)","5""",6,3+,3,6+,1,"INFANTRY, EXPLOSIVES, GRAVIS, IMPERIUM",https://wahapedia.ru/wh40k11ed/factions/space-marines/Eradicator-Squad,TOTAL_OBLITERATION,,"x3, 110","x6, 200",,,,"LABEL | Eradicators | order=10
 WEAPON | INTERCESSORS_BOLT_PISTOL | order=20
 WEAPON | MELTA_RIFLE | order=30
 WEAPON | ERADICATOR_MELTA_RIFLE_HUNTER | order=40
