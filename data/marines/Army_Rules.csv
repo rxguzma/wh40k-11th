@@ -17,8 +17,8 @@ space_marines_army_rule_combat_doctrines,Marines,COMBAT DOCTRINES,"At the start 
 
 Unless otherwise stated:
 • You can only select each combat doctrine once per battle.
-• Only one combat doctrine can be active for each unit. If a rule makes a combat doctrine active for a unit, any combat doctrine previously active for that unit is no longer active for that unit.",
-space_marines_army_rule_assault_doctrine,Marines,ASSAULT DOCTRINE,ADVANCE & CHARGE,ADVANCE & CHARGE,
-space_marines_army_rule_devastator_doctrine,Marines,DEVASTATOR DOCTRINE,RANGED have ASSAULT,RANGED have ASSAULT,
-space_marines_army_rule_tactical_doctrine,Marines,TACTICAL DOCTRINE,"FALL BACK, SHOOT & CHARGE","FALL BACK, SHOOT & CHARGE",
-space_marines_army_rule_transhuman_strategist,Marines,TRANSHUMAN STRATEGIST,WARLORD gains +1 CP,"At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
+• Only one combat doctrine can be active for each unit. If a rule makes a combat doctrine active for a unit, any combat doctrine previously active for that unit is no longer active for that unit.",COMMAND
+space_marines_army_rule_assault_doctrine,Marines,ASSAULT DOCTRINE,ADVANCE & CHARGE,ADVANCE & CHARGE,MOVE
+space_marines_army_rule_devastator_doctrine,Marines,DEVASTATOR DOCTRINE,RANGED have ASSAULT,RANGED have ASSAULT,SHOOT
+space_marines_army_rule_tactical_doctrine,Marines,TACTICAL DOCTRINE,"FALL BACK, SHOOT & CHARGE","FALL BACK, SHOOT & CHARGE","MOVE, SHOOT"
+space_marines_army_rule_transhuman_strategist,Marines,TRANSHUMAN STRATEGIST,WARLORD gains +1 CP,"At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",COMMAND

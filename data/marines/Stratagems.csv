@@ -6,7 +6,7 @@ EFFECT: Attacks that target your unit have -1 AP until that enemy unit has attac
 space_marines_gladius_task_force_stratagem_adaptive_strategy_1cp,space_marines_gladius_task_force,ADAPTIVE STRATEGY,1,"COMMAND phase
 Select different doctrine","WHEN: Your Command phase.
 TARGET: One friendly ADEPTUS ASTARTES unit.
-EFFECT: Select one combat doctrine. That combat doctrine is active for your unit until the start of your next Command phase.",
+EFFECT: Select one combat doctrine. That combat doctrine is active for your unit until the start of your next Command phase.",COMMAND
 space_marines_gladius_task_force_stratagem_a_worthy_death_1cp,space_marines_gladius_task_force,A WORTHY DEATH,1,Fight on Death 4+,"WHEN: Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.
 TARGET: That ADEPTUS ASTARTES unit.
 EFFECT: When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6:
@@ -21,13 +21,13 @@ space_marines_gladius_task_force_stratagem_responsive_tactics_1cp,space_marines_
 INFANTRY / MOUNTED
 Reactive Move D6”","WHEN: Your opponent’s Movement phase, when an enemy unit ends a move within 8"" of a friendly unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit.
 TARGET: That ADEPTUS ASTARTES INFANTRY/MOUNTED unit.
-EFFECT: Your unit can make a normal move of up to D6"".",
+EFFECT: Your unit can make a normal move of up to D6"".",MOVE
 space_marines_assault_brethren_stratagem_armour_of_contempt_1cp,space_marines_assault_brethren,ARMOUR OF CONTEMPT,1,"Enemy SHOOTING / FIGHT
 Attacks: -1 AP","WHEN: Your opponent's Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.
 
 TARGET: That ADEPTUS ASTARTES unit.
 
-EFFECT: Attacks that target your unit have -1 AP until that enemy unit has attacked.",OTHER
+EFFECT: Attacks that target your unit have -1 AP until that enemy unit has attacked.","SHOOT, MELEE, OTHER"
 space_marines_assault_brethren_stratagem_gene_wrought_might_1cp,space_marines_assault_brethren,GENE-WROUGHT MIGHT,1,"MELEE gets [LANCE]
 In ASSAULT: [LANCE] and [+1 AP]","WHEN: Fight phase, when a friendly ADEPTUS ASTARTES unit is selected to fight.
 
@@ -64,7 +64,7 @@ TARGET: That ADEPTUS ASTARTES INFANTRY/MOUNTED unit.
 
 EFFECT: Your unit can make a normal move of:
 • Up to D6"".
-• Or: If the tactical doctrine is active for your unit, up to 6"".",
+• Or: If the tactical doctrine is active for your unit, up to 6"".",MOVE
 space_marines_devastator_brethren_stratagem_armour_of_contempt_1cp,space_marines_devastator_brethren,ARMOUR OF CONTEMPT,1,"Enemy SHOOTING / FIGHT
 Attacks: -1 AP","WHEN: Your opponent's Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.
 
@@ -101,7 +101,7 @@ space_marines_terminator_stormforce_stratagem_gunship_extraction_1cp,space_marin
 
 TARGET: One friendly unengaged ADEPTUS ASTARTES TERMINATOR unit.
 
-EFFECT: Place your unit in strategic reserves.",[STRATEGIC RESERVES]
+EFFECT: Place your unit in strategic reserves.","MELEE, [STRATEGIC RESERVES]"
 space_marines_tacticus_attack_force_stratagem_relentless_assault_1cp,space_marines_tacticus_attack_force,RELENTLESS ASSAULT,1,"TACTICUS SHOOTING / FIGHT
 vs non-MONSTER / VEHICLE: SUSTAINED HITS 1
 vs MONSTER / VEHICLE: LETHAL HITS","WHEN: Your Shooting phase or the Fight phase, when a friendly TACTICUS unit is selected to attack.
@@ -121,13 +121,13 @@ space_marines_tacticus_attack_force_stratagem_tactical_focus_1cp,space_marines_t
 
 TARGET: That TACTICUS unit.
 
-EFFECT: When making that consolidation move, your unit can move up to D3+3"".",
+EFFECT: When making that consolidation move, your unit can move up to D3+3"".",MELEE
 space_marines_tacticus_firestorm_force_stratagem_for_the_emperor_1cp,space_marines_tacticus_firestorm_force,FOR THE EMPEROR!,1,"COMMAND: TACTICUS on OBJECTIVE
 +1 OC until end of turn","WHEN: Command phase.
 
 TARGET: One friendly TACTICUS unit that is within range of an objective.
 
-EFFECT: Your unit has +1 OC until the end of the turn.",
+EFFECT: Your unit has +1 OC until the end of the turn.",COMMAND
 space_marines_tacticus_firestorm_force_stratagem_relentless_assault_1cp,space_marines_tacticus_firestorm_force,RELENTLESS ASSAULT,1,"TACTICUS SHOOTING / FIGHT
 vs non-MONSTER / VEHICLE: SUSTAINED HITS 1
 vs MONSTER / VEHICLE: LETHAL HITS","WHEN: Your Shooting phase or the Fight phase, when a friendly TACTICUS unit is selected to attack.
@@ -161,13 +161,13 @@ TARGET: One friendly unengaged PHOBOS/SCOUT SQUAD unit.
 
 EFFECT: If your unit is controlling an objective, that objective is snared. While an objective is snared, when an enemy unit ends a move within range of that objective, roll one D6:
 • On a 2+, that enemy unit suffers D6 mortal wounds.
-• That objective is no longer snared.",
+• That objective is no longer snared.",MOVE
 space_marines_phobos_shadow_force_stratagem_tactical_withdrawal_1cp,space_marines_phobos_shadow_force,TACTICAL WITHDRAWAL,1,"End enemy FIGHT
 Unengaged PHOBOS / SCOUT: STRATEGIC RESERVES","WHEN: End of your opponent’s Fight phase.
 
 TARGET: One friendly unengaged PHOBOS/SCOUT SQUAD unit.
 
-EFFECT: Place your unit in strategic reserves.",
+EFFECT: Place your unit in strategic reserves.",MELEE
 space_marines_phobos_shock_force_stratagem_strike_from_the_shadows_1cp,space_marines_phobos_shock_force,STRIKE FROM THE SHADOWS,1,"HIDDEN PHOBOS SHOOTING / FIGHT
 Attacks: +1 S & [LETHAL HITS]","WHEN: Your Shooting phase or the Fight phase, when a friendly hidden PHOBOS unit is selected to attack.
 
@@ -184,7 +184,7 @@ TARGET: That PHOBOS unit.
 
 EFFECT: Your unit can make a normal move of:
 • Up to D6"".
-• Or: If the tactical doctrine is active for your unit, up to 6"".",
+• Or: If the tactical doctrine is active for your unit, up to 6"".",MOVE
 space_marines_phobos_shock_force_stratagem_umbral_evasion_1cp,space_marines_phobos_shock_force,UMBRAL EVASION,1,"Enemy SHOOTING
 PHOBOS: -1 to Hit","WHEN: Your opponent’s Shooting phase, when an enemy unit targets a friendly PHOBOS unit.
 
@@ -204,7 +204,7 @@ TARGET: That GRAVIS unit.
 
 EFFECT:
 • If your unit is unengaged, your unit can make a normal move of up to 5"", and must end that move within range of an objective.
-• Your unit is not eligible to declare a charge or embark within a TRANSPORT until the end of the turn.",
+• Your unit is not eligible to declare a charge or embark within a TRANSPORT until the end of the turn.",SHOOT
 space_marines_gravis_linebreaker_force_stratagem_armoured_impact_1cp,space_marines_gravis_linebreaker_force,ARMOURED IMPACT,1,"After CHARGE: D6 per engaged model
 Each 3+: 1 MW","WHEN: Your Charge phase, when a friendly GRAVIS unit ends a charge move.
 
@@ -223,7 +223,7 @@ Secure controlled OBJECTIVE","WHEN: End of your Movement phase.
 
 TARGET: One friendly GRAVIS unit.
 
-EFFECT: Select one objective your unit is controlling. That objective is secured.",
+EFFECT: Select one objective your unit is controlling. That objective is secured.",MOVE
 space_marines_gravis_siege_force_stratagem_suppression_volleys_1cp,space_marines_gravis_siege_force,SUPPRESSION VOLLEYS,1,"After SHOOTING: Enemy hit takes BATTLE-SHOCK
 -1 to BATTLE-SHOCK roll","WHEN: Your Shooting phase, when a friendly GRAVIS unit has shot.
 
@@ -238,12 +238,12 @@ TARGET: One friendly ADEPTUS ASTARTES MOUNTED unit that was eligible to fight th
 
 EFFECT:
 • If your unit is unengaged, your unit can make a normal move.
-• Or: If your unit is engaged, your unit can make a fall-back move.",
+• Or: If your unit is engaged, your unit can make a fall-back move.",MELEE
 space_marines_stormlance_task_force_stratagem_sudden_onslaught_1cp,space_marines_stormlance_task_force,SUDDEN ONSLAUGHT,1,"MOUNTED / SPEEDER ADVANCE: 6""","WHEN: Your Movement phase, when a friendly ADEPTUS ASTARTES MOUNTED/SPEEDER unit is selected to make an advance move.
 
 TARGET: That ADEPTUS ASTARTES MOUNTED/SPEEDER unit.
 
-EFFECT: Your unit can change its advance rolls to a 6.",
+EFFECT: Your unit can change its advance rolls to a 6.",MOVE
 space_marines_stormlance_task_force_stratagem_hurtling_targets_1cp,space_marines_stormlance_task_force,HURTLING TARGETS,1,"Enemy SHOOTING
 MOUNTED / SPEEDER: -1 to Hit","WHEN: Your opponent’s Shooting phase, when an enemy unit targets a friendly ADEPTUS ASTARTES MOUNTED/SPEEDER unit.
 
@@ -255,7 +255,7 @@ DREADNOUGHT: Engaged enemy units take BATTLE-SHOCK at -1","WHEN: Start of the Fi
 
 TARGET: One friendly DREADNOUGHT unit.
 
-EFFECT: Each enemy unit engaged with your unit makes a battle-shock roll, with -1 to that battle-shock roll.",
+EFFECT: Each enemy unit engaged with your unit makes a battle-shock roll, with -1 to that battle-shock roll.",MELEE
 space_marines_ironclad_champions_stratagem_mercy_is_weakness_1cp,space_marines_ironclad_champions,MERCY IS WEAKNESS,1,"DREADNOUGHT SHOOTING / FIGHT
 Attacks: LETHAL HITS or SUSTAINED HITS 1","WHEN: Your Shooting phase or the Fight phase, when a friendly DREADNOUGHT unit is selected to attack.
 
@@ -269,7 +269,7 @@ DREADNOUGHT: MOBILE","WHEN: Your Movement/Charge phase, when a friendly DREADNOU
 
 TARGET: That DREADNOUGHT unit.
 
-EFFECT: Your unit has MOBILE.",
+EFFECT: Your unit has MOBILE.",MOVE
 space_marines_medusas_wrath_stratagem_ancient_fury,space_marines_medusas_wrath,ANCIENT FURY,1,COMMAND DREADNOUGHT until next COMMAND — [+1 M] [+1 T] [+1 LD] [+1 OC] [+1 To Hit].,,"ACTIVE, STATS, SHOOT, MELEE, WEAPONS, +1 M, +1 T, +1 LD, +1 OC, +1 TO HIT"
 space_marines_medusas_wrath_stratagem_spirits_of_iron,space_marines_medusas_wrath,SPIRITS OF IRON,1,Unit gets FNP 5+ vs MORTAL WOUNDS for phase.,,ACTIVE
 space_marines_medusas_wrath_stratagem_mercy_is_weakness,space_marines_medusas_wrath,MERCY IS WEAKNESS,1,SHOOTING/FIGHT — attacks gain [SUSTAINED HITS 1]; VEHICLE also +1 to Wound.,,"ACTIVE, SHOOT, MELEE, WEAPONS, SUSTAINED HITS 1"
@@ -281,7 +281,7 @@ space_marines_ironstorm_spearhead_stratagem_layered_ceramite_1cp,space_marines_i
 
 TARGET: That ADEPTUS ASTARTES VEHICLE unit.
 
-EFFECT: Your unit has Feel No Pain 5+ against mortal wounds.","ACTIVE, FNP 5+ VS MORTAL WOUNDS"
+EFFECT: Your unit has Feel No Pain 5+ against mortal wounds.","COMMAND, MOVE, SHOOT, MELEE, ACTIVE, FNP 5+ VS MORTAL WOUNDS"
 space_marines_ironstorm_spearhead_stratagem_might_of_the_machine_spirit_1cp,space_marines_ironstorm_spearhead,MIGHT OF THE MACHINE SPIRIT,1,"COMMAND VEHICLE until next COMMAND:
 Ignore M / BS / Hit / Wound modifiers","WHEN: Your Command phase.
 
@@ -310,16 +310,16 @@ Embark","WHEN: End of the Fight phase.
 
 TARGET: One friendly unengaged ADEPTUS ASTARTES INFANTRY unit that was eligible to fight this phase, is wholly within 6"" of a friendly TRANSPORT unit, and is eligible to embark within that TRANSPORT unit.
 
-EFFECT: Your unit embarks within that TRANSPORT unit.",ACTIVE
+EFFECT: Your unit embarks within that TRANSPORT unit.","MELEE, ACTIVE"
 space_marines_gauntlet_task_force_stratagem_storm_and_secure_1cp,space_marines_gauntlet_task_force,STORM AND SECURE,1,"End MOVEMENT TRANSPORT with BATTLELINE embarked:
 Secure controlled OBJECTIVE","WHEN: End of your Movement phase.
 
 TARGET: One friendly ADEPTUS ASTARTES TRANSPORT unit that has an ADEPTUS ASTARTES BATTLELINE unit embarked within it.
 
-EFFECT: Select one objective your unit is controlling. That objective is secured.",ACTIVE
+EFFECT: Select one objective your unit is controlling. That objective is secured.","MOVE, ACTIVE"
 space_marines_wrath_of_the_rock_in_sacrifice_victory,space_marines_wrath_of_the_rock,"IN SACRIFICE, VICTORY",1,DEATHWING / RAVENWING destroyed on controlled Objective: Secure it,,
 space_marines_wrath_of_the_rock_inescapable_justice,space_marines_wrath_of_the_rock,INESCAPABLE JUSTICE,1,FIGHT: ANY UNIT MELEE [PRECISION],,"PRECISION, MELEE"
-space_marines_wrath_of_the_rock_knights_of_iron,space_marines_wrath_of_the_rock,KNIGHTS OF IRON,1,MOVE / CHARGE: RAVENWING gets MOBILE,,
-space_marines_wrath_of_the_rock_lions_will,space_marines_wrath_of_the_rock,LION’S WILL,1,COMMAND: ANY UNIT on Objective [+1 OC] this turn,,+1 OC
+space_marines_wrath_of_the_rock_knights_of_iron,space_marines_wrath_of_the_rock,KNIGHTS OF IRON,1,MOVE / CHARGE: RAVENWING gets MOBILE,,MOVE
+space_marines_wrath_of_the_rock_lions_will,space_marines_wrath_of_the_rock,LION’S WILL,1,COMMAND: ANY UNIT on Objective [+1 OC] this turn,,"COMMAND, +1 OC"
 space_marines_wrath_of_the_rock_relics_of_the_dark_age,space_marines_wrath_of_the_rock,RELICS OF THE DARK AGE,1,SHOOT: INFANTRY / MOUNTED RANGED [+2 S],,"+2 S, SHOOT"
-space_marines_wrath_of_the_rock_tactical_mastery,space_marines_wrath_of_the_rock,TACTICAL MASTERY,1,COMMAND: DEATHWING / RAVENWING choose Doctrine until next Command,,
+space_marines_wrath_of_the_rock_tactical_mastery,space_marines_wrath_of_the_rock,TACTICAL MASTERY,1,COMMAND: DEATHWING / RAVENWING choose Doctrine until next Command,,COMMAND
