@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Detachment_Definitions.csv","id_column":"Rule_ID","row_id":"orks_brute_bosses_detachment_rule_ard_as_nails","column":"Tags","value":"MELEE, [TARGET: WARBOSS]"},{"file":"data/orks/Detachment_Definitions.csv","id_column":"Rule_ID","row_id":"orks_brute_bosses_detachment_rule_ard_as_nails_normal","column":"Tags","value":"[MELEE] [NO RILED UP] [TARGET: WARBOSS]"},{"file":"data/orks/Detachment_Definitions.csv","id_column":"Rule_ID","row_id":"orks_brute_bosses_detachment_rule_ard_as_nails_riled_up","column":"Tags","value":"[MELEE] [RILED UP] [TARGET: WARBOSS]"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Detachment_Definitions.csv","id_column":"Rule_ID","row_id":"orks_brute_bosses_detachment_rule_ard_as_nails","column":"Tags","value":"MELEE, [TARGET\u003a WARBOSS]"},{"file":"data/orks/Detachment_Definitions.csv","id_column":"Rule_ID","row_id":"orks_brute_bosses_detachment_rule_ard_as_nails_normal","column":"Tags","value":"[MELEE] [NO RILED UP] [TARGET\u003a WARBOSS]"},{"file":"data/orks/Detachment_Definitions.csv","id_column":"Rule_ID","row_id":"orks_brute_bosses_detachment_rule_ard_as_nails_riled_up","column":"Tags","value":"[MELEE] [RILED UP] [TARGET\u003a WARBOSS]"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
