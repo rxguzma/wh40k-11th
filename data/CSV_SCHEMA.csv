@@ -4,8 +4,6 @@ army,Abilities.csv,2,Ability Name,YES,AUTHORITATIVE,Visible ability name.
 army,Abilities.csv,4,Short_Description,NO,AUTHORITATIVE,
 army,Abilities.csv,5,Long_Description,NO,AUTHORITATIVE,
 army,Abilities.csv,6,Tags,NO,AUTHORITATIVE,Bracketed Display_Tag references. Category/scope metadata is owned only by Universal Tag_Definitions.csv.
-army,Abilities.csv,7,Visibility_ID,YES,AUTHORITATIVE,"Sole canonical Ability placement field; valid values are 1, 2, or 3."
-army,Abilities.csv,8,Default_Active,NO,AUTHORITATIVE,Optional current activation default (1/0/blank). Blank means unspecified.
 army,Abilities.csv,3,Effect_IDs,NO,AUTHORITATIVE,Ordered comma-separated child effect IDs declared only on the parent rule.
 army,Army_Rules.csv,1,Army_Rule_ID,YES,AUTHORITATIVE,Stable unique army-rule key.
 army,Army_Rules.csv,2,Army_Name,YES,AUTHORITATIVE,Owning army name.
@@ -88,7 +86,6 @@ universal,Universal_Abilities.csv,1,Ability_ID,YES,AUTHORITATIVE,
 universal,Universal_Abilities.csv,2,Ability Name,YES,AUTHORITATIVE,
 universal,Universal_Abilities.csv,3,Short_Description,NO,AUTHORITATIVE,
 universal,Universal_Abilities.csv,4,Long_Description,NO,AUTHORITATIVE,
-universal,Universal_Abilities.csv,5,Visibility_ID,YES,AUTHORITATIVE,"Sole canonical Ability placement field; valid values are 1, 2, or 3."
 universal,Universal_Stratagems.csv,1,Detachment_ID,YES,AUTHORITATIVE,
 universal,Universal_Stratagems.csv,2,Detachment_Name,NO,AUTHORITATIVE,
 universal,Universal_Stratagems.csv,3,Item_Type,YES,AUTHORITATIVE,
@@ -117,3 +114,5 @@ universal,Tag_Definitions.csv,10,Value,NO,AUTHORITATIVE,Machine-readable effect 
 universal,Tag_Definitions.csv,11,Sort_Order,NO,AUTHORITATIVE,Canonical display order within the universal Tag library.
 army,Weapon_Stats.csv,9,Weapon_Set,NO,AUTHORITATIVE,Optional shared loadout weapon-set key; multiple weapon profiles may be selected as one item.
 army,Weapon_Stats.csv,10,Weapon_Set_Order,NO,AUTHORITATIVE,Optional ordinal ordering of multiple profiles in a Weapon_Set.
+army,Abilities.csv,7,Default_Active,NO,AUTHORITATIVE,Optional current activation default (1/0/blank). Blank means unspecified.
+universal,Universal_Abilities.csv,5,Tags,NO,AUTHORITATIVE,Exact control and mechanic tags. HIDDEN affects presentation only.
