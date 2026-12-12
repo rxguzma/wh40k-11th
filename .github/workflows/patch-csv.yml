@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/nids/Detachment_Definitions.csv","id_column":"Detachment_Name","row_id":"UNENDING SWARM","column":"DP_Cost","value":"1"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"CLEVER_KNOW_WOTZ","column":"Tags","value":"[MOVE] [SHOOT] [MELEE] [WEAPONS] [+1 TO HIT]\n[DEFAULT OFF]\n[UNIT]"},{"file":"data/orks/Stratagems.csv","id_column":"Stratagem_ID","row_id":"orks_wreckas_stratagem_grab_it_1cp","column":"Tags","mode":"replace_regex_in_row","pattern":"\\A(?![\\s\\S]*\\[SHOOT\\])([\\s\\S]*)\\Z","to":"\\g<1> [SHOOT]"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
