@@ -11,7 +11,7 @@ orks_more_dakka,Orks,MORE DAKKA!,orks_more_dakka_detachment_rule_dakka_dakka_dak
 (Riled Up)",,,,,INFANTRY ranged get [SUSTAINED HITS 1].,"Friendly ORKS INFANTRY units’ ranged attacks have [ASSAULT].
 
 In your Shooting phase, if the Waaagh! is active for your army, friendly ORKS INFANTRY units’ ranged attacks have [SUSTAINED HITS 1].",[SHOOT] [WEAPONS] [SUSTAINED HITS 1] [RILED UP] [TARGET: INFANTRY] [UNIT],0
-orks_freebooter_krew,Orks,FREEBOOTER KREW,orks_freebooter_krew_detachment_rule_here_be_loot,HERE BE LOOT,,2,Take and Hold,,"Start of Command: Select Loot objective. ORKS INFANTRY, MOUNTED, WALKER attacks gain [SUSTAINED HITS 1] if they STAND in it or TARGET units within it.","At the start of your Command phase, select one objective marker; until the start of your next Command phase, that marker is your loot objective. Each time a model in an ORKS INFANTRY, ORKS MOUNTED or ORKS WALKER unit from your army makes an attack, that attack has [SUSTAINED HITS 1] if the unit is within range of your loot objective or if the attack targets a unit within range of your loot objective.",[SUSTAINED HITS 1] [SUSTAINED HITS 1] [TARGET: INFANTRY] [TARGET: MOUNTED] [TARGET: WALKER] [UNIT],0
+orks_freebooter_krew,Orks,FREEBOOTER KREW,orks_freebooter_krew_detachment_rule_here_be_loot,HERE BE LOOT,,2,Take and Hold,,"Start of Command: Select Loot objective. ORKS INFANTRY, MOUNTED, WALKER attacks gain [SUSTAINED HITS 1] if they STAND in it or TARGET units within it.","At the start of your Command phase, select one objective marker; until the start of your next Command phase, that marker is your loot objective. Each time a model in an ORKS INFANTRY, ORKS MOUNTED or ORKS WALKER unit from your army makes an attack, that attack has [SUSTAINED HITS 1] if the unit is within range of your loot objective or if the attack targets a unit within range of your loot objective.",[SUSTAINED HITS 1] [SUSTAINED HITS 1] [TARGET: INFANTRY] [TARGET: MOUNTED] [TARGET: WALKER] [UNIT] [DEFAULT OFF],0
 orks_rollin_deff,Orks,ROLLIN’ DEFF,orks_rollin_deff_detachment_rule_thundering_wagons,THUNDERING WAGONS,,1,Priority Assets,,"WAGON [RE-ROLL CHARGE] & [ADVANCE 6]
 
 BATTLEWAGON, HUNTA & KILL RIG.","Friendly BATTLEWAGON, HUNTA RIG, KILL RIG units have WAGON. 
@@ -27,7 +27,7 @@ If a friendly ORKS INFANTRY unit made a charge move this turn, that unit's melee
 orks_green_tide,Orks,GREEN TIDE,orks_green_tide_detachment_rule_mob_handed_brutality_boyz_sustain,"MOB-HANDED BRUTALITY
 (Boyz Only)",,,,,BOYZ MELEE: [SUSTAIN 1],Friendly BOYZ melee attacks have [SUSTAINED HITS 1].,"MELEE, WEAPONS, ACTIVE, [SUSTAINED HITS 1] [TARGET: BOYZ] [UNIT]",0
 orks_green_tide,Orks,GREEN TIDE,orks_green_tide_detachment_rule_mob_handed_brutality_infantry_charge_lethal,"MOB-HANDED BRUTALITY
-(All Infantry)",,,,,Other INFANTRY CHARGE and gain [LETHAL HITS: non-MONSTER / VEHICLE],"After this INFANTRY unit makes a Charge move, its melee attacks have [LETHAL HITS: non-MONSTER / VEHICLE].","MELEE, WEAPONS, ACTIVE, [LETHAL HITS: non-MONSTER / VEHICLE] [TARGET: INFANTRY] [UNIT]",0
+(All Infantry)",,,,,Other INFANTRY CHARGE and gain [LETHAL HITS: non-MONSTER / VEHICLE],"After this INFANTRY unit makes a Charge move, its melee attacks have [LETHAL HITS: non-MONSTER / VEHICLE].","MELEE, WEAPONS, ACTIVE, [LETHAL HITS: non-MONSTER / VEHICLE] [TARGET: INFANTRY] [UNIT] [DEFAULT OFF]",0
 orks_bully_boyz,Orks,BULLY BOYZ,orks_bully_boyz_detachment_rule_displays_of_savagery,DISPLAYS OF SAVAGERY,,1,Purge the Foe,,"MEGANOBZ / NOBZ 
 MELEE: [SUSTAINED HITS 1]",Friendly MEGANOBZ / NOBZ units' melee attacks have [SUSTAINED HITS 1].,"MELEE, [SUSTAINED HITS 1] [TARGET: MEGANOBZ] [TARGET: NOBZ] [UNIT]",0
 orks_taktikal_brigade,Orks,TAKTIKAL BRIGADE,orks_taktikal_brigade_detachment_rule_suspiciously_well_organised,SUSPICIOUSLY WELL ORGANISED,,1,Take and Hold,,STORMBOYZ have BATTLELINE. BOYZ / KOMMANDOS / STORMBOYZ can Fall Back and still charge. [FALL BACK AND CHARGE],"Friendly STORMBOYZ units have BATTLELINE.
@@ -36,8 +36,8 @@ When a friendly BOYZ / KOMMANDOS / STORMBOYZ unit is selected to make a fall-bac
 orks_wreckas,Orks,WRECKAS,orks_wreckas_detachment_rule_wreckin_and_lootin,WRECKIN' AND LOOTIN',,1,Priority Assets,,"BREAKA BOYZ / FLASH GITZ / TANKBUSTAS
 RANGE of Objective [Re-roll 1s To Hit]","In your Shooting phase, when a friendly BREAKA BOYZ / FLASH GITZ / TANKBUSTAS unit is selected to shoot, if any of the following apply, that unit's attacks can re-roll hit rolls of 1:
 - That unit is within range of an objective.
-- The target of that attack is within range of an objective.","SHOOT, WEAPONS, RE-ROLL 1S TO HIT [TARGET: BREAKA BOYZ] [TARGET: FLASH GITZ] [TARGET: TANKBUSTAS] [UNIT]",0
-orks_da_big_hunt,Orks,DA BIG HUNT,orks_da_big_hunt_detachment_rule_da_hunt_is_on,DA HUNT IS ON,,1,Purge the Foe,,BEAST SNAGGAs attacks vs MONSTER / VEHICLE: [+1 AP],Friendly BEAST SNAGGA units' attacks that target a MONSTER / VEHICLE unit have +1 AP.,[ACTIVE] [MELEE] [WEAPONS] [+1 AP] [TARGET: BEAST SNAGGA] [UNIT],0
+- The target of that attack is within range of an objective.","SHOOT, WEAPONS, RE-ROLL 1S TO HIT [TARGET: BREAKA BOYZ] [TARGET: FLASH GITZ] [TARGET: TANKBUSTAS] [UNIT] [DEFAULT OFF]",0
+orks_da_big_hunt,Orks,DA BIG HUNT,orks_da_big_hunt_detachment_rule_da_hunt_is_on,DA HUNT IS ON,,1,Purge the Foe,,BEAST SNAGGAs attacks vs MONSTER / VEHICLE: [+1 AP],Friendly BEAST SNAGGA units' attacks that target a MONSTER / VEHICLE unit have +1 AP.,[ACTIVE] [MELEE] [WEAPONS] [+1 AP] [TARGET: BEAST SNAGGA] [UNIT] [DEFAULT OFF],0
 orks_madcap_meks,Orks,MADCAP MEKS,orks_madcap_meks_detachment_rule_unpredictable_genius,UNPREDICTABLE GENIUS,,1,Disruption,,"When BIG MEK / MEK GUNZ / MORKANAUT / WAZBOM BLASTAJET puts all ranged attacks into one enemy, roll D6 table. [+1 TO HIT] [+1 TO HIT] [ENEMY -1 T]","In your Shooting phase, when all of a friendly BIG MEK / MEK GUNZ / MORKANAUT / WAZBOM BLASTAJET unit's ranged attacks target a single enemy unit, roll one D6:
 
 UNPREDICTABLE GENIUS
@@ -46,7 +46,7 @@ D6  RESULT
 2-3  Hop Splat: Select one other enemy unit within 3"" of the target. That unit suffers D3 mortal wounds.
 4  Seekerz: Those attacks have +1 to hit rolls.
 5  Lifted: The target unit has FLY, and cannot have the benefit of cover, until your unit has shot.
-6  Runtified: The target unit has -1 T until your unit has shot.",[+1 TO HIT] [+1 TO HIT] [ENEMY -1 T] [TARGET: BIG MEK] [TARGET: MEK GUNZ] [TARGET: MORKANAUT] [TARGET: WAZBOM BLASTAJET] [UNIT],0
+6  Runtified: The target unit has -1 T until your unit has shot.",[+1 TO HIT] [+1 TO HIT] [ENEMY -1 T] [TARGET: BIG MEK] [TARGET: MEK GUNZ] [TARGET: MORKANAUT] [TARGET: WAZBOM BLASTAJET] [UNIT] [DEFAULT OFF],0
 orks_dread_mob,Orks,DREAD MOB,orks_dread_mob_detachment_rule_try_dat_button,TRY DAT BUTTON!,,1,Purge the Foe,,"TRY DAT BUTTON! D6
 1-2  +1 A
 3-4  +2 S
@@ -61,7 +61,7 @@ D6  RESULT
 3-4  +2 S
 5-6  +1 AP
 
-If you rolled two D6, when this unit has attacked, this unit makes one hazard roll.", [TARGET: WALKER] [UNIT],0
+If you rolled two D6, when this unit has attacked, this unit makes one hazard roll.", [TARGET: WALKER] [UNIT] [DEFAULT OFF],0
 orks_blitz_brigade,Orks,BLITZ BRIGADE,orks_blitz_brigade_detachment_rule_unstoppable_momentum,UNSTOPPABLE MOMENTUM,,1,Take and Hold,,"WAGON
 Re-roll Charges & can Advance flat 6. [RE-ROLL CHARGE] [ADVANCE 6]","Friendly WAGON units can re-roll charge rolls.
 
@@ -86,11 +86,11 @@ Fight on death 3+ or 2+ if RILED UP","When a friendly WARBOSS model is destroyed
 - On a 3+, do not remove this WARBOSS model from the battlefield. When this unit has fought, or at the end of the phase (whichever comes first), this WARBOSS model is removed from the battlefield.","MELEE, [TARGET: WARBOSS]",
 orks_brute_bosses,Orks,BRUTE BOSSES,orks_brute_bosses_detachment_rule_ard_as_nails_normal,'ARD AS NAILS,,,,,"WARBOSS
 Fight on death 3+","When a friendly WARBOSS model is destroyed, if this unit has not been selected to fight this phase, roll one D6, with +1 to the roll if your unit is RILED UP.
-- On a 3+, do not remove this WARBOSS model from the battlefield. When this unit has fought, or at the end of the phase (whichever comes first), this WARBOSS model is removed from the battlefield.",[MELEE] [NO RILED UP] [TARGET: WARBOSS],0
+- On a 3+, do not remove this WARBOSS model from the battlefield. When this unit has fought, or at the end of the phase (whichever comes first), this WARBOSS model is removed from the battlefield.",[MELEE] [NO RILED UP] [TARGET: WARBOSS] [DEFAULT OFF],0
 orks_brute_bosses,Orks,BRUTE BOSSES,orks_brute_bosses_detachment_rule_ard_as_nails_riled_up,"'ARD AS NAILS
 (Riled Up)",,,,,"WARBOSS
 Fight on death 2+ while RILED UP","When a friendly WARBOSS model is destroyed, if this unit has not been selected to fight this phase, roll one D6, with +1 to the roll if your unit is RILED UP.
-- On a 3+, do not remove this WARBOSS model from the battlefield. When this unit has fought, or at the end of the phase (whichever comes first), this WARBOSS model is removed from the battlefield.",[MELEE] [RILED UP] [TARGET: WARBOSS],0
+- On a 3+, do not remove this WARBOSS model from the battlefield. When this unit has fought, or at the end of the phase (whichever comes first), this WARBOSS model is removed from the battlefield.",[MELEE] [RILED UP] [TARGET: WARBOSS] [DEFAULT OFF],0
 orks_wurrband,Orks,WURRBAND,orks_wurrband_detachment_rule_powers_of_da_waaagh,POWERS OF DA WAAAGH!,,1,Disruption,,"ORKS PSYKER [PSYCHIC] attacks gain +1 S, plus +1 S per 5 models in/embarked with the unit. ORKS PSYKERS gain Roar of Mork and Visions of Violence. [FIGHTS FIRST]","Friendly ORKS PSYKER models' [PSYCHIC] attacks have:
 - +1 S.
 - +1 S for every 5 models in this unit (or embarked within this model).
