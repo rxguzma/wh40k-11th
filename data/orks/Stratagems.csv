@@ -5,7 +5,7 @@ TARGET: That ORKS INFANTRY unit. You can target that unit with this stratagem ev
 
 EFFECT: Roll one D3:
 - Your unit suffers a number of mortal wounds equal to the result.
-- Your unit is no longer battle-shocked.","COMMAND, MOVE, SHOOT, MELEE"
+- Your unit is no longer battle-shocked.","COMMAND, MOVE, SHOOT, MELEE [TARGET: INFANTRY] [UNIT]"
 orks_war_horde_stratagem_hit_em_harder_1cp,orks_war_horde,HIT 'EM HARDER,,1,Fight: Melee attacks gain [LETHAL HITS].,"WHEN: Fight phase, when a friendly ORKS unit is selected to fight.
 
 TARGET: That ORKS unit.
@@ -37,12 +37,12 @@ TARGET: That ORKS VEHICLE unit.
 
 EFFECT: Your unit's melee attacks have:
 - [CLEAVE 1]
-- Or if that attack already has [CLEAVE], +1 to the value of that [CLEAVE] (e.g. [CLEAVE 1] becomes [CLEAVE 2]).","MELEE, [CLEAVE 1]"
+- Or if that attack already has [CLEAVE], +1 to the value of that [CLEAVE] (e.g. [CLEAVE 1] becomes [CLEAVE 2]).","MELEE, [CLEAVE 1] [TARGET: VEHICLE] [UNIT]"
 orks_war_horde_stratagem_fungus_fuel_injection_1cp,orks_war_horde,FUNGUS-FUEL INJECTION,,1,Movement: MOUNTED / VEHICLE [+2 M”],"WHEN: Your Movement phase, when a friendly ORKS MOUNTED / VEHICLE unit is selected to move.
 
 TARGET: That ORKS MOUNTED / VEHICLE unit.
 
-EFFECT: Your unit has +2"" M.","MOVE, [+2 M”]"
+EFFECT: Your unit has +2"" M.","MOVE, [+2 M”] [TARGET: MOUNTED] [TARGET: VEHICLE] [UNIT]"
 orks_war_horde_stratagem_close_range_dakka_1cp,orks_war_horde,CLOSE-RANGE DAKKA,,1,Shooting: ORKS unit’s ranged attacks gain [RAPID FIRE 1] (or +1 RAPID FIRE).,"WHEN: Your Shooting phase, when a friendly ORKS unit is selected to shoot.
 
 TARGET: That ORKS unit.
