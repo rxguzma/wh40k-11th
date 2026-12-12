@@ -30,7 +30,7 @@ HEAVY_RANGE,HEAVY,Range - Weapon Rules,Applies Heavy to Ranged weapons.,TRUE,WEA
 IGNORES_COVER_RANGE,IGNORES COVER,Range - Weapon Rules,Applies Ignores Cover to Ranged weapons.,TRUE,WEAPON_RULE,RANGE,IGNORES_COVER,SET,1,608
 BLAST_RANGE,BLAST,Range - Weapon Rules,Applies Blast to Ranged weapons.,TRUE,WEAPON_RULE,RANGE,BLAST,SET,1,609
 RAPID_FIRE_1_RANGE,RAPID FIRE 1,Range - Weapon Rules,Applies Rapid Fire 1 to Ranged weapons.,TRUE,WEAPON_STAT,RANGE,A,ADD,1,610
-MELTA_1_RANGE,MELTA 1,Range - Weapon Rules,Applies Melta 1 to Ranged weapons.,TRUE,WEAPON_RULE,RANGE,MELTA,SET,1,611
+MELTA_1_RANGE,MELTA 1,Range - Weapon Rules,Applies Melta 1 to Ranged weapons.,TRUE,WEAPON_STAT,RANGE,D,ADD,1,611
 MINUS_1_SV,-1 SV,Unit Stats,Improves the Unit Save characteristic by 1.,TRUE,STAT,UNIT,SV,IMPROVE,1,705
 MINUS_1_LD,-1 LD,Unit Stats,Improves the Unit Leadership characteristic by 1.,TRUE,STAT,UNIT,LD,IMPROVE,1,706
 OVERWATCH_RANGE,OVERWATCH,Range - Weapon Rules,Applies Overwatch to Ranged attacks.,TRUE,WEAPON_RULE,RANGE,OVERWATCH,SET,1,614
@@ -150,3 +150,5 @@ RAPID_FIRE_4_RANGE,RAPID FIRE 4,Range - Weapon Rules,Applies Rapid Fire 4 to Ran
 RAPID_FIRE_6_RANGE,RAPID FIRE 6,Range - Weapon Rules,Applies Rapid Fire 6 to Ranged weapons.,TRUE,WEAPON_STAT,RANGE,A,ADD,6,6106
 RAPID_FIRE_8_RANGE,RAPID FIRE 8,Range - Weapon Rules,Applies Rapid Fire 8 to Ranged weapons.,TRUE,WEAPON_STAT,RANGE,A,ADD,8,6108
 RAPID_FIRE_12_RANGE,RAPID FIRE 12,Range - Weapon Rules,Applies Rapid Fire 12 to Ranged weapons.,TRUE,WEAPON_STAT,RANGE,A,ADD,12,6112
+MELTA_2_RANGE,MELTA 2,Range - Weapon Rules,Adds 2 Damage within half range.,TRUE,WEAPON_STAT,RANGE,D,ADD,2,6202
+MELTA_3_RANGE,MELTA 3,Range - Weapon Rules,Adds 3 Damage within half range.,TRUE,WEAPON_STAT,RANGE,D,ADD,3,6203
