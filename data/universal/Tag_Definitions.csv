@@ -23,12 +23,12 @@ INFO_ENEMY_MINUS_1_LD,ENEMY -1 LD,Info Only,An affected enemy suffers -1 Leaders
 INFO_ENEMY_MINUS_2_M,ENEMY -2 M”,Info Only,An affected enemy suffers -2 Movement as described by the source rule. Informational only; no runtime effect.,TRUE,,,,,,912
 INFO_ENEMY_GROUNDED,ENEMY GROUNDED,Info Only,An affected enemy is grounded as described by the source rule. Informational only; no runtime effect.,TRUE,,,,,,913
 INFO_INCOMING_RANGE_HIT_1_3_FAILS,INCOMING RANGE HIT 1-3 FAILS,Info Only,Incoming ranged attacks fail on unmodified hit rolls of 1-3 as described by the source rule. Informational only; no runtime effect.,TRUE,,,,,,914
-CLEAVE_1_MELEE,CLEAVE 1,Melee - Weapon Rules,Adds 1 Melee attack per 5 target models.,TRUE,WEAPON_RULE,MELEE,CLEAVE,SET,1,306
-CLEAVE_2_MELEE,CLEAVE 2,Melee - Weapon Rules,Adds 2 Melee attacks per 5 target models.,TRUE,WEAPON_RULE,MELEE,CLEAVE,SET,2,307
+CLEAVE_1_MELEE,CLEAVE 1,Melee - Weapon Rules,Adds 1 Melee attack per 5 target models.,TRUE,WEAPON_STAT,MELEE,A,ADD_PER_COUNT,1/4,306
+CLEAVE_2_MELEE,CLEAVE 2,Melee - Weapon Rules,Adds 2 Melee attacks per 5 target models.,TRUE,WEAPON_STAT,MELEE,A,ADD_PER_COUNT,2/4,307
 TORRENT_RANGE,TORRENT,Range - Weapon Rules,Applies Torrent to Ranged weapons.,TRUE,WEAPON_RULE,RANGE,TORRENT,SET,1,606
-HEAVY_RANGE,HEAVY,Range - Weapon Rules,Applies Heavy to Ranged weapons.,TRUE,WEAPON_RULE,RANGE,HEAVY,SET,1,607
+HEAVY_RANGE,HEAVY,Range - Weapon Rules,Applies Heavy to Ranged weapons.,TRUE,WEAPON_STAT,RANGE,BS,IMPROVE,1,607
 IGNORES_COVER_RANGE,IGNORES COVER,Range - Weapon Rules,Applies Ignores Cover to Ranged weapons.,TRUE,WEAPON_RULE,RANGE,IGNORES_COVER,SET,1,608
-BLAST_RANGE,BLAST,Range - Weapon Rules,Applies Blast to Ranged weapons.,TRUE,WEAPON_RULE,RANGE,BLAST,SET,1,609
+BLAST_RANGE,BLAST,Range - Weapon Rules,Applies Blast to Ranged weapons.,TRUE,WEAPON_STAT,RANGE,A,ADD_PER_COUNT,1/4,609
 RAPID_FIRE_1_RANGE,RAPID FIRE 1,Range - Weapon Rules,Applies Rapid Fire 1 to Ranged weapons.,TRUE,WEAPON_STAT,RANGE,A,ADD,1,610
 MELTA_1_RANGE,MELTA 1,Range - Weapon Rules,Applies Melta 1 to Ranged weapons.,TRUE,WEAPON_STAT,RANGE,D,ADD,1,611
 MINUS_1_SV,-1 SV,Unit Stats,Improves the Unit Save characteristic by 1.,TRUE,STAT,UNIT,SV,IMPROVE,1,705
@@ -152,3 +152,8 @@ RAPID_FIRE_8_RANGE,RAPID FIRE 8,Range - Weapon Rules,Applies Rapid Fire 8 to Ran
 RAPID_FIRE_12_RANGE,RAPID FIRE 12,Range - Weapon Rules,Applies Rapid Fire 12 to Ranged weapons.,TRUE,WEAPON_STAT,RANGE,A,ADD,12,6112
 MELTA_2_RANGE,MELTA 2,Range - Weapon Rules,Adds 2 Damage within half range.,TRUE,WEAPON_STAT,RANGE,D,ADD,2,6202
 MELTA_3_RANGE,MELTA 3,Range - Weapon Rules,Adds 3 Damage within half range.,TRUE,WEAPON_STAT,RANGE,D,ADD,3,6203
+BLAST_1_RANGE,BLAST 1,Range - Weapon Rules,Adds 1 Ranged attacks per 5 target models.,TRUE,WEAPON_STAT,RANGE,A,ADD_PER_COUNT,1/4,6301
+BLAST_2_RANGE,BLAST 2,Range - Weapon Rules,Adds 2 Ranged attacks per 5 target models.,TRUE,WEAPON_STAT,RANGE,A,ADD_PER_COUNT,2/4,6302
+BLAST_3_RANGE,BLAST 3,Range - Weapon Rules,Adds 3 Ranged attacks per 5 target models.,TRUE,WEAPON_STAT,RANGE,A,ADD_PER_COUNT,3/4,6303
+BLAST_4_RANGE,BLAST 4,Range - Weapon Rules,Adds 4 Ranged attacks per 5 target models.,TRUE,WEAPON_STAT,RANGE,A,ADD_PER_COUNT,4/4,6304
+CLEAVE_4_MELEE,CLEAVE 4,Melee - Weapon Rules,Adds 4 Melee attacks per 5 target models.,TRUE,WEAPON_STAT,MELEE,A,ADD_PER_COUNT,4/4,6404
