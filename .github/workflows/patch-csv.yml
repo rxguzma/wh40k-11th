@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Enhancements.csv","id_column":"Enhancement_ID","row_id":"orks_green_tide_enhancement_ferocious_show_off","sets":{"Enhancement_Name":"FEROCIOUS SHOW-OFF (Less than 11)","Effect_IDs":"orks_green_tide_enhancement_ferocious_show_off_11_plus_bonus","Short_Description":"Melee [+1 A] if fewer than 11 models.","Tags":"MELEE, WEAPONS, ACTIVE, +1 A"}},{"file":"data/orks/Enhancements.csv","id_column":"Enhancement_ID","row_id":"orks_green_tide_enhancement_ferocious_show_off_11_plus_bonus","sets":{"Enhancement_Name":"FEROCIOUS SHOW-OFF (11 or more)","Short_Description":"Melee [+2 A] if 11+ models.","Long_Description":"ORKS INFANTRY model only. This model''s melee attacks have:\n- +1 A\n- Or, if this unit has 11+ models, +2 A.","Tags":"MELEE, WEAPONS, ACTIVE, +2 A, DEFAULT OFF"}},{"file":"data/orks/Enhancements.csv","id_column":"Enhancement_ID","row_id":"orks_green_tide_enhancement_ferocious_show_off_plus_1_a","mode":"delete"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Enhancements.csv","id_column":"Enhancement_ID","row_id":"orks_green_tide_enhancement_ferocious_show_off","column":"Enhancement_Name","value":"FEROCIOUS SHOW-OFF (less than 11)"},{"file":"data/orks/Enhancements.csv","id_column":"Enhancement_ID","row_id":"orks_green_tide_enhancement_ferocious_show_off_11_plus_bonus","column":"Enhancement_Name","value":"FEROCIOUS SHOW-OFF (more than 11)"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
