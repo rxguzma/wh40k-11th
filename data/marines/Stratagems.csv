@@ -211,7 +211,7 @@ Each 3+: 1 MW","WHEN: Your Charge phase, when a friendly GRAVIS unit ends a char
 TARGET: That GRAVIS unit.
 
 EFFECT: When your unit ends a charge move, you can select one enemy unit engaged with your unit. If you do, roll one D6 for each model in your unit engaged with that enemy unit:
-• For each 3+, that enemy unit suffers 1 mortal wound.", [TARGET: GRAVIS] [UNIT]
+• For each 3+, that enemy unit suffers 1 mortal wound.",[TARGET: GRAVIS] [UNIT] [MOVE]
 space_marines_gravis_siege_force_stratagem_annihilating_force_1cp,space_marines_gravis_siege_force,ANNIHILATING FORCE,1,"GRAVIS SHOOTING / FIGHT
 Attacks: [LETHAL HITS]","WHEN: Your Shooting phase or the Fight phase, when a friendly GRAVIS unit is selected to attack.
 
@@ -270,12 +270,12 @@ DREADNOUGHT: MOBILE","WHEN: Your Movement/Charge phase, when a friendly DREADNOU
 TARGET: That DREADNOUGHT unit.
 
 EFFECT: Your unit has MOBILE.",MOVE [TARGET: DREADNOUGHT] [UNIT]
-space_marines_medusas_wrath_stratagem_ancient_fury,space_marines_medusas_wrath,ANCIENT FURY,1,COMMAND DREADNOUGHT until next COMMAND — [+1 M] [+1 T] [+1 LD] [+1 OC] [+1 To Hit].,,"ACTIVE, STATS, SHOOT, MELEE, WEAPONS, +1 M, +1 T, +1 LD, +1 OC, +1 TO HIT [TARGET: DREADNOUGHT] [UNIT]"
-space_marines_medusas_wrath_stratagem_spirits_of_iron,space_marines_medusas_wrath,SPIRITS OF IRON,1,Unit gets FNP 5+ vs MORTAL WOUNDS for phase.,,ACTIVE
+space_marines_medusas_wrath_stratagem_ancient_fury,space_marines_medusas_wrath,ANCIENT FURY,1,COMMAND DREADNOUGHT until next COMMAND — [+1 M] [+1 T] [+1 LD] [+1 OC] [+1 To Hit].,,[TARGET: DREADNOUGHT] [UNIT] [ACTIVE] [STATS] [WEAPONS] [+1 M] [+1 T] [+1 LD] [+1 OC] [+1 TO HIT] [COMMAND] [MOVE] [SHOOT] [MELEE]
+space_marines_medusas_wrath_stratagem_spirits_of_iron,space_marines_medusas_wrath,SPIRITS OF IRON,1,Unit gets FNP 5+ vs MORTAL WOUNDS for phase.,,[ACTIVE] [COMMAND] [MOVE] [SHOOT] [MELEE]
 space_marines_medusas_wrath_stratagem_mercy_is_weakness,space_marines_medusas_wrath,MERCY IS WEAKNESS,1,SHOOTING/FIGHT — attacks gain [SUSTAINED HITS 1]; VEHICLE also +1 to Wound.,,"ACTIVE, SHOOT, MELEE, WEAPONS, SUSTAINED HITS 1"
-space_marines_medusas_wrath_stratagem_unbowed_conviction,space_marines_medusas_wrath,UNBOWED CONVICTION,1,COMMAND below Starting Strength — ignore BS/WS/Hit/Wound modifiers for round.,,ACTIVE
+space_marines_medusas_wrath_stratagem_unbowed_conviction,space_marines_medusas_wrath,UNBOWED CONVICTION,1,COMMAND below Starting Strength — ignore BS/WS/Hit/Wound modifiers for round.,,[ACTIVE] [COMMAND] [SHOOT] [MELEE]
 space_marines_medusas_wrath_stratagem_power_of_the_machine_spirit,space_marines_medusas_wrath,POWER OF THE MACHINE SPIRIT,1,After enemy SHOOTS VEHICLE — SNAP SHOOT back; at/below HALF-STRENGTH shoot normally.,,"ACTIVE, SHOOT [TARGET: VEHICLE] [UNIT]"
-space_marines_medusas_wrath_stratagem_vengeful_animus,space_marines_medusas_wrath,VENGEFUL ANIMUS,1,Automatically trigger DEADLY DEMISE.,,ACTIVE
+space_marines_medusas_wrath_stratagem_vengeful_animus,space_marines_medusas_wrath,VENGEFUL ANIMUS,1,Automatically trigger DEADLY DEMISE.,,[ACTIVE] [COMMAND] [MOVE] [SHOOT] [MELEE]
 space_marines_ironstorm_spearhead_stratagem_layered_ceramite_1cp,space_marines_ironstorm_spearhead,LAYERED CERAMITE,1,"Any phase VEHICLE suffers mortal wound:
 [FNP 5+ VS MORTAL WOUNDS]","WHEN: Any phase, when a friendly ADEPTUS ASTARTES VEHICLE unit suffers a mortal wound.
 
@@ -290,7 +290,7 @@ TARGET: One friendly ADEPTUS ASTARTES VEHICLE unit (excluding DEDICATED TRANSPOR
 EFFECT: Until the start of your next Command phase, your unit can ignore modifiers to your unit’s:
 • M.
 • BS.
-• Hit rolls and wound rolls.","ACTIVE, IGNORE MOVE MODIFIERS, IGNORE BS MODIFIERS, IGNORE HIT MODIFIERS, IGNORE WOUND MODIFIERS [TARGET: VEHICLE] [UNIT]"
+• Hit rolls and wound rolls.",[TARGET: VEHICLE] [UNIT] [ACTIVE] [IGNORE MOVE MODIFIERS] [IGNORE BS MODIFIERS] [IGNORE HIT MODIFIERS] [IGNORE WOUND MODIFIERS] [COMMAND] [MOVE] [SHOOT] [MELEE]
 space_marines_ironstorm_spearhead_stratagem_headhunter_doctrine_1cp,space_marines_ironstorm_spearhead,HEADHUNTER DOCTRINE,1,"SHOOTING VEHICLE:
 [LETHAL HITS: MONSTER/VEHICLE]","WHEN: Your Shooting phase, when a friendly ADEPTUS ASTARTES VEHICLE unit (excluding DEDICATED TRANSPORT/FLY/WALKER units) is selected to shoot.
 
@@ -304,7 +304,7 @@ TARGET: That ADEPTUS ASTARTES unit.
 
 EFFECT: While making that move, each model in your unit can be set up within the set-up distance of that TRANSPORT.
 
-This allows you to set up your unit within the set-up distance of your TRANSPORT, instead of wholly within that distance.",ACTIVE
+This allows you to set up your unit within the set-up distance of your TRANSPORT, instead of wholly within that distance.",[ACTIVE] [COMMAND] [MOVE] [SHOOT] [MELEE]
 space_marines_gauntlet_task_force_stratagem_duty_is_never_done_1cp,space_marines_gauntlet_task_force,DUTY IS NEVER DONE,1,"End FIGHT unengaged INFANTRY within 6"" of TRANSPORT:
 Embark","WHEN: End of the Fight phase.
 
@@ -317,7 +317,7 @@ Secure controlled OBJECTIVE","WHEN: End of your Movement phase.
 TARGET: One friendly ADEPTUS ASTARTES TRANSPORT unit that has an ADEPTUS ASTARTES BATTLELINE unit embarked within it.
 
 EFFECT: Select one objective your unit is controlling. That objective is secured.","MOVE, ACTIVE [TARGET: TRANSPORT] [UNIT]"
-space_marines_wrath_of_the_rock_in_sacrifice_victory,space_marines_wrath_of_the_rock,"IN SACRIFICE, VICTORY",1,DEATHWING / RAVENWING destroyed on controlled Objective: Secure it,, [TARGET: DEATHWING] [TARGET: RAVENWING] [UNIT]
+space_marines_wrath_of_the_rock_in_sacrifice_victory,space_marines_wrath_of_the_rock,"IN SACRIFICE, VICTORY",1,DEATHWING / RAVENWING destroyed on controlled Objective: Secure it,,[TARGET: DEATHWING] [TARGET: RAVENWING] [UNIT] [COMMAND] [MOVE] [SHOOT] [MELEE]
 space_marines_wrath_of_the_rock_inescapable_justice,space_marines_wrath_of_the_rock,INESCAPABLE JUSTICE,1,FIGHT: ANY UNIT MELEE [PRECISION],,"PRECISION, MELEE"
 space_marines_wrath_of_the_rock_knights_of_iron,space_marines_wrath_of_the_rock,KNIGHTS OF IRON,1,MOVE / CHARGE: RAVENWING gets MOBILE,,MOVE [TARGET: RAVENWING] [UNIT]
 space_marines_wrath_of_the_rock_lions_will,space_marines_wrath_of_the_rock,LION’S WILL,1,COMMAND: ANY UNIT on Objective [+1 OC] this turn,,"COMMAND, +1 OC"
