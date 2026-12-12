@@ -29,7 +29,7 @@ TORRENT_RANGE,TORRENT,Range - Weapon Rules,Applies Torrent to Ranged weapons.,TR
 HEAVY_RANGE,HEAVY,Range - Weapon Rules,Applies Heavy to Ranged weapons.,TRUE,WEAPON_RULE,RANGE,HEAVY,SET,1,607
 IGNORES_COVER_RANGE,IGNORES COVER,Range - Weapon Rules,Applies Ignores Cover to Ranged weapons.,TRUE,WEAPON_RULE,RANGE,IGNORES_COVER,SET,1,608
 BLAST_RANGE,BLAST,Range - Weapon Rules,Applies Blast to Ranged weapons.,TRUE,WEAPON_RULE,RANGE,BLAST,SET,1,609
-RAPID_FIRE_1_RANGE,RAPID FIRE 1,Range - Weapon Rules,Applies Rapid Fire 1 to Ranged weapons.,TRUE,WEAPON_RULE,RANGE,RAPID_FIRE,SET,1,610
+RAPID_FIRE_1_RANGE,RAPID FIRE 1,Range - Weapon Rules,Applies Rapid Fire 1 to Ranged weapons.,TRUE,WEAPON_STAT,RANGE,A,ADD,1,610
 MELTA_1_RANGE,MELTA 1,Range - Weapon Rules,Applies Melta 1 to Ranged weapons.,TRUE,WEAPON_RULE,RANGE,MELTA,SET,1,611
 MINUS_1_SV,-1 SV,Unit Stats,Improves the Unit Save characteristic by 1.,TRUE,STAT,UNIT,SV,IMPROVE,1,705
 MINUS_1_LD,-1 LD,Unit Stats,Improves the Unit Leadership characteristic by 1.,TRUE,STAT,UNIT,LD,IMPROVE,1,706
@@ -144,3 +144,9 @@ TARGET_SHIVS_PLUS_1_S,+1 S (Scavenged Shivs),Weapon Stats,Applies to the explici
 TARGET_BURNA_REROLL_1S_WOUND,RE-ROLL 1S TO WOUND (Burna),Combat Modifiers,Applies to the explicitly identified canonical weapon only.,TRUE,REROLL,WEAPON:BURNA,WOUND,ONES,1,800
 TARGET_BURNA_REROLL_ALL_WOUNDS,RE-ROLL ALL WOUNDS (Burna),Combat Modifiers,Applies to the explicitly identified canonical weapon only.,TRUE,REROLL,WEAPON:BURNA,WOUND,ALL,1,800
 TARGET_BUTCHA_BOYZ_PLUS_2_A_PER_COUNT,+2 A PER EMBARKED MODEL (Butcha Boyz),Weapon Stats,Applies to the explicitly identified canonical weapon only.,TRUE,WEAPON_STAT,WEAPON:BUTCHA_BOYZ,A,ADD_PER_COUNT,2/11,800
+RAPID_FIRE_2_RANGE,RAPID FIRE 2,Range - Weapon Rules,Applies Rapid Fire 2 to Ranged weapons.,TRUE,WEAPON_STAT,RANGE,A,ADD,2,6102
+RAPID_FIRE_3_RANGE,RAPID FIRE 3,Range - Weapon Rules,Applies Rapid Fire 3 to Ranged weapons.,TRUE,WEAPON_STAT,RANGE,A,ADD,3,6103
+RAPID_FIRE_4_RANGE,RAPID FIRE 4,Range - Weapon Rules,Applies Rapid Fire 4 to Ranged weapons.,TRUE,WEAPON_STAT,RANGE,A,ADD,4,6104
+RAPID_FIRE_6_RANGE,RAPID FIRE 6,Range - Weapon Rules,Applies Rapid Fire 6 to Ranged weapons.,TRUE,WEAPON_STAT,RANGE,A,ADD,6,6106
+RAPID_FIRE_8_RANGE,RAPID FIRE 8,Range - Weapon Rules,Applies Rapid Fire 8 to Ranged weapons.,TRUE,WEAPON_STAT,RANGE,A,ADD,8,6108
+RAPID_FIRE_12_RANGE,RAPID FIRE 12,Range - Weapon Rules,Applies Rapid Fire 12 to Ranged weapons.,TRUE,WEAPON_STAT,RANGE,A,ADD,12,6112
