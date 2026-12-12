@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"CLEVER_KNOW_WOTZ","column":"Tags","value":"[MOVE] [SHOOT] [MELEE] [WEAPONS] [+1 TO HIT]\n[DEFAULT OFF]\n[UNIT]"},{"file":"data/orks/Stratagems.csv","id_column":"Stratagem_ID","row_id":"orks_wreckas_stratagem_grab_it_1cp","column":"Tags","mode":"replace_regex_in_row","pattern":"\\A(?![\\s\\S]*\\[SHOOT\\])([\\s\\S]*)\\Z","to":"\\g<1> [SHOOT]"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Enhancements.csv","id_column":"Enhancement_ID","row_id":"orks_green_tide_enhancement_ferocious_show_off","sets":{"Enhancement_Name":"FEROCIOUS SHOW-OFF (Less than 11)","Effect_IDs":"orks_green_tide_enhancement_ferocious_show_off_11_plus_bonus","Short_Description":"Melee [+1 A] if fewer than 11 models.","Tags":"MELEE, WEAPONS, ACTIVE, +1 A"}},{"file":"data/orks/Enhancements.csv","id_column":"Enhancement_ID","row_id":"orks_green_tide_enhancement_ferocious_show_off_11_plus_bonus","sets":{"Enhancement_Name":"FEROCIOUS SHOW-OFF (11 or more)","Short_Description":"Melee [+2 A] if 11+ models.","Long_Description":"ORKS INFANTRY model only. This model''s melee attacks have:\n- +1 A\n- Or, if this unit has 11+ models, +2 A.","Tags":"MELEE, WEAPONS, ACTIVE, +2 A, DEFAULT OFF"}},{"file":"data/orks/Enhancements.csv","id_column":"Enhancement_ID","row_id":"orks_green_tide_enhancement_ferocious_show_off_plus_1_a","mode":"delete"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
