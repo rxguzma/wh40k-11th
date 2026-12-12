@@ -136,14 +136,14 @@ RILED UP on 3+","WHEN: Fight phase, when an enemy unit targets a friendly MEGANO
 TARGET: That MEGANOBZ / NOBZ unit.
 
 EFFECT: When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if your unit is RILED UP:
-- On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",MELEE
+- On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",MELEE [TARGET: MEGANOBZ] [TARGET: NOBZ] [UNIT]
 orks_bully_boyz_stratagem_too_arrogant_to_die_1cp_normal,orks_bully_boyz,TOO ARROGANT TO DIE,,1,"MEGANOBZ / NOBZ
 MELEE: Fight-on-death on 4+","WHEN: Fight phase, when an enemy unit targets a friendly MEGANOBZ / NOBZ unit.
 
 TARGET: That MEGANOBZ / NOBZ unit.
 
 EFFECT: When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if your unit is RILED UP:
-- On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",[MELEE] [NO RILED UP]
+- On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",[MELEE] [NO RILED UP] [TARGET: MEGANOBZ] [TARGET: NOBZ] [UNIT]
 orks_bully_boyz_stratagem_too_arrogant_to_die_1cp_riled_up,orks_bully_boyz,"TOO ARROGANT TO DIE
 (Riled Up)",,1,"MEGANOBZ / NOBZ
 MELEE: Fight-on-death on 3+ while RILED UP","WHEN: Fight phase, when an enemy unit targets a friendly MEGANOBZ / NOBZ unit.
@@ -151,7 +151,7 @@ MELEE: Fight-on-death on 3+ while RILED UP","WHEN: Fight phase, when an enemy un
 TARGET: That MEGANOBZ / NOBZ unit.
 
 EFFECT: When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if your unit is RILED UP:
-- On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",[MELEE] [RILED UP]
+- On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",[MELEE] [RILED UP] [TARGET: MEGANOBZ] [TARGET: NOBZ] [UNIT]
 orks_bully_boyz_stratagem_armed_to_da_teef_1cp,orks_bully_boyz,ARMED TO DA TEEF,"orks_bully_boyz_stratagem_armed_to_da_teef_1cp_normal, orks_bully_boyz_stratagem_armed_to_da_teef_1cp_riled_up",1,"MEGANOBZ / NOBZ
 SHOOT or MELEE: [RE-ROLL 1S TO HIT]
 If RILED UP: [RE-ROLL ALL HITS]","WHEN: Your Shooting phase or the Fight phase, when a friendly MEGANOBZ / NOBZ unit is selected to attack.
@@ -160,7 +160,7 @@ TARGET: That MEGANOBZ / NOBZ unit.
 
 EFFECT: Your unit's attacks can:
 - Re-roll hit rolls of 1.
-- If your unit is RILED UP, re-roll hit rolls.","SHOOT, MELEE"
+- If your unit is RILED UP, re-roll hit rolls.","SHOOT, MELEE [TARGET: MEGANOBZ] [TARGET: NOBZ] [UNIT]"
 orks_bully_boyz_stratagem_armed_to_da_teef_1cp_normal,orks_bully_boyz,ARMED TO DA TEEF,,1,"MEGANOBZ / NOBZ
 SHOOT or MELEE: [RE-ROLL 1S TO HIT]","WHEN: Your Shooting phase or the Fight phase, when a friendly MEGANOBZ / NOBZ unit is selected to attack.
 
@@ -168,7 +168,7 @@ TARGET: That MEGANOBZ / NOBZ unit.
 
 EFFECT: Your unit's attacks can:
 - Re-roll hit rolls of 1.
-- If your unit is RILED UP, re-roll hit rolls.","SHOOT, MELEE, WEAPONS, ACTIVE, [RE-ROLL 1S TO HIT] [NO RILED UP]"
+- If your unit is RILED UP, re-roll hit rolls.","SHOOT, MELEE, WEAPONS, ACTIVE, [RE-ROLL 1S TO HIT] [NO RILED UP] [TARGET: MEGANOBZ] [TARGET: NOBZ] [UNIT]"
 orks_bully_boyz_stratagem_armed_to_da_teef_1cp_riled_up,orks_bully_boyz,"ARMED TO DA TEEF
 (Riled Up)",,1,"MEGANOBZ / NOBZ RILED UP
 SHOOT or MELEE: [RE-ROLL ALL HITS]","WHEN: Your Shooting phase or the Fight phase, when a friendly MEGANOBZ / NOBZ unit is selected to attack.
@@ -177,7 +177,7 @@ TARGET: That MEGANOBZ / NOBZ unit.
 
 EFFECT: Your unit's attacks can:
 - Re-roll hit rolls of 1.
-- If your unit is RILED UP, re-roll hit rolls.","SHOOT, MELEE, WEAPONS, ACTIVE, [RE-ROLL ALL HITS] [RILED UP]"
+- If your unit is RILED UP, re-roll hit rolls.","SHOOT, MELEE, WEAPONS, ACTIVE, [RE-ROLL ALL HITS] [RILED UP] [TARGET: MEGANOBZ] [TARGET: NOBZ] [UNIT]"
 orks_bully_boyz_stratagem_hulking_brutes_1cp,orks_bully_boyz,HULKING BRUTES,,1,"Enemy SHOOTING
 MEGANOBZ / NOBZ
 1 CP: -1 To Wound for higher Strength
@@ -187,7 +187,7 @@ TARGET: That MEGANOBZ / NOBZ unit.
 
 EFFECT: Ranged attacks that target your unit with a S greater than your unit's T have -1 to wound rolls.
 
-Or +1CP: Ranged attacks that target your unit have -1 to wound rolls.","SHOOT, [INCOMING RANGE -1 TO WOUND]"
+Or +1CP: Ranged attacks that target your unit have -1 to wound rolls.","SHOOT, [INCOMING RANGE -1 TO WOUND] [TARGET: MEGANOBZ] [TARGET: NOBZ] [UNIT]"
 orks_taktikal_brigade_stratagem_dubious_restraint_1cp,orks_taktikal_brigade,DUBIOUS RESTRAINT,,1,Start/end of your Movement: BOYZ / KOMMANDOS / STORMBOYZ controlling an objective secures it.,"WHEN: Start/end of your Movement phase.
 
 TARGET: One friendly BOYZ / KOMMANDOS / STORMBOYZ unit.
