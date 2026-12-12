@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Enhancements.csv","id_column":"Enhancement_ID","row_id":"orks_green_tide_enhancement_ferocious_show_off","column":"Enhancement_Name","value":"FEROCIOUS SHOW-OFF (less than 11)"},{"file":"data/orks/Enhancements.csv","id_column":"Enhancement_ID","row_id":"orks_green_tide_enhancement_ferocious_show_off_11_plus_bonus","column":"Enhancement_Name","value":"FEROCIOUS SHOW-OFF (more than 11)"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Enhancements.csv","id_column":"Enhancement_ID","row_id":"orks_green_tide_enhancement_ferocious_show_off","sets":{"Enhancement_Name":"FEROCIOUS SHOW-OFF\n(less than 11)"}},{"file":"data/orks/Enhancements.csv","id_column":"Enhancement_ID","row_id":"orks_green_tide_enhancement_ferocious_show_off_11_plus_bonus","sets":{"Enhancement_Name":"FEROCIOUS SHOW-OFF\n(more than 11)","Short_Description":"Melee +1 A (for a total of +2 A) if 11+ models","Tags":"MELEE, WEAPONS, ACTIVE, +1 A, DEFAULT OFF"}}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
