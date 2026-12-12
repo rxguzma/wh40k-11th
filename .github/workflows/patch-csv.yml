@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Stratagems.csv","id_column":"Stratagem_ID","row_id":"orks_war_horde_stratagem_breakin_heads_1cp","column":"Tags","value":"COMMAND, MOVE, SHOOT, MELEE [TARGET\u003a INFANTRY] [UNIT]"},{"file":"data/orks/Stratagems.csv","id_column":"Stratagem_ID","row_id":"orks_war_horde_stratagem_mow_em_down_1cp","column":"Tags","value":"MELEE, [CLEAVE 1] [TARGET\u003a VEHICLE] [UNIT]"},{"file":"data/orks/Stratagems.csv","id_column":"Stratagem_ID","row_id":"orks_war_horde_stratagem_fungus_fuel_injection_1cp","column":"Tags","value":"MOVE, [+2 M”] [TARGET\u003a MOUNTED] [TARGET\u003a VEHICLE] [UNIT]"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"PROPHET_OF_DA_GREAT_WAAAGH","column":"Tags","value":"[ROSTER_ALL]\n[ACTIVE]\n[WEAPONS]\n[MELEE]\n[+1 TO HIT]\n[+1 TO WOUND]\n[DEFAULT OFF]"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
