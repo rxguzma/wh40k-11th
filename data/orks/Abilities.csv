@@ -33,7 +33,7 @@ MELEE: [+3 A] and [+2 S]","If this model made a charge move this turn, this mode
 MORE_DAKKA,More Dakka,"MORE_DAKKA_normal, MORE_DAKKA_riled_up","[UNIT] RANGE [IGNORES COVER]
 If RILED UP: [SUSTAINED HITS 1]","This unit's ranged attacks have:
 - [IGNORES COVER]
-- If this unit is RILED UP, [SUSTAINED HITS 1]",[UNIT],0
+- If this unit is RILED UP, [SUSTAINED HITS 1]",[UNIT] [SHOOT],0
 MORE_DAKKA_normal,More Dakka,,[UNIT] RANGE [IGNORES COVER],"This unit's ranged attacks have:
 - [IGNORES COVER]
 - If this unit is RILED UP, [SUSTAINED HITS 1]",[UNIT] [ACTIVE] [SHOOT] [WEAPONS] [IGNORES COVER],0
