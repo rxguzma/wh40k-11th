@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"INFESTED_WAR_ZONE","column":"Tags","mode":"replace_regex_in_row","pattern":"(?i)(?:[ \\t]*,[ \\t]*(?:\\[\\s*COMMAND\\s*\\]|COMMAND)[ \\t]*(?=,|$)|\\[\\s*COMMAND\\s*\\][ \\t]*(?:,[ \\t]*)?|^[ \\t]*COMMAND[ \\t]*(?:,[ \\t]*|$))","to":""}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Stratagems.csv","id_column":"Stratagem_ID","row_id":"orks_runt_swarm_stratagem_infested_war_zone_2cp","column":"Tags","value":"MOVE, SHOOT, MELEE [TARGET: GRETCHIN] [UNIT]"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
