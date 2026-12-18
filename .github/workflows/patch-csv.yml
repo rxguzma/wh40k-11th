@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"MOBILE_FORTRESS","column":"Short_Description","value":"Against Range - Incoming -1D."}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"INFESTED_WAR_ZONE","column":"Tags","mode":"replace_regex_in_row","pattern":"(?i)(?:[ \\t]*,[ \\t]*(?:\\[\\s*COMMAND\\s*\\]|COMMAND)[ \\t]*(?=,|$)|\\[\\s*COMMAND\\s*\\][ \\t]*(?:,[ \\t]*)?|^[ \\t]*COMMAND[ \\t]*(?:,[ \\t]*|$))","to":""}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
