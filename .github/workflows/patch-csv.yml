@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"TIDE_OF_MUSCLE","column":"Tags","mode":"replace_regex_in_row","pattern":"\\[Lethal Hits \\(Boyz\\)\\]","to":"[LETHAL HITS]"},{"file":"data/universal/Tag_Definitions.csv","id_column":"Tag_ID","row_id":"BOYZ_LETHAL_HITS","mode":"delete"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"SUPER_RUNTS","column":"Short_Description","value":"RILED UP. SHIVS +1 A/WS/S."}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
