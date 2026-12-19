@@ -1,5 +1,5 @@
 Ability_ID,Ability Name,Effect_IDs,Short_Description,Long_Description,Tags,Default_Active
-ADAPTABLE_PREDATORS,Adaptable Predators,,[FALL BACK & SHOOT] May also charge,This unit is eligible to shoot and declare a charge in a turn in which it Fell Back.,[FALL BACK AND SHOOT] [FALL BACK AND CHARGE] [MOVE] [SHOOT],
+ADAPTABLE_PREDATORS,Adaptable Predators,,[FALL BACK & SHOOT] & [CHARGE],This unit is eligible to shoot and declare a charge in a turn in which it Fell Back.,[FALL BACK AND SHOOT] [FALL BACK AND CHARGE] [MOVE] [SHOOT],
 ADAPTIVE_INSTINCTS,Adaptive Instincts,,"[+1 MELEE S OR +1 T] Fight or targeted, once/turn","Once per turn, per unit: In the Fight phase, when this unit is selected to fight or when an enemy unit targets this unit, you can select one of the following:
 - This unit’s melee attacks have +1 S.
 - This unit has +1 T.","MELEE, [+1 S] [+1 T]",
@@ -21,7 +21,7 @@ DOMINATION_OF_THE_HIVE_MIND_AURA,"Domination of the Hive Mind
 ENCEPHALIC_DIFFUSION_AURA_AND_PSYCHIC,"Encephalic Diffusion
 (Aura and Psychic)",,"[ENEMY -1 TO HIT] Within 6"", also -1 to wound below half","While an enemy unit is within 6"" of this model, each time a model in that unit makes an attack, subtract 1 from the Hit roll, and, if that enemy unit is Below Half-strength, subtract 1 from the Wound roll as well.","SHOOT, MELEE, [ENEMY -1 TO HIT]",
 FEAR_OF_THE_UNSEEN_AURA,"Fear of the Unseen
-(Aura)",,"[ENEMY -1 LD] 6"" aura, damaged enemies test shock","While an enemy unit is within 6"" of this model, worsen the Leadership characteristic of models in that unit by 1.
+(Aura)",,"[ENEMY -1 LD] within 6"", damaged enemies test Battle-shock","While an enemy unit is within 6"" of this model, worsen the Leadership characteristic of models in that unit by 1.
 
 In addition, in the Battle-shock step of your opponent’s Command phase, if such an enemy unit is below its Starting Strength, it must take a Battle-shock test.",[COMMAND] [MOVE] [SHOOT] [MELEE],
 FEEDER_TENDRILS,Feeder Tendrils,,[+1 CP] Destroy a Character,"Each time this model destroys an enemy Character model, you gain 1CP.","SHOOT, MELEE, [GAIN 1 CP]",
@@ -43,7 +43,7 @@ NEURAL_DISRUPTION,Neural Disruption,,"[BATTLE-SHOCK TEST] One enemy within 12"" 
 NEUROCYTES,Neurocytes,,[SYNAPSE] In Synapse range of non-Neurogaunts,"While this unit is within Synapse Range of a friendly TYRANIDS unit (excluding NEUROGAUNT units), it has the SYNAPSE keyword.",[COMMAND] [MOVE] [SHOOT] [MELEE],
 NEUROLOIDS,Neuroloids,,"[EXTEND SYNAPSE] Pick 2 units within 18"" in Command","In your Command phase, you can select up to two friendly TYRANIDS units within 18"" of this model’s unit. Until the start of your next Command phase, the selected units are always considered to be within Synapse Range of your army.",[COMMAND],
 NODE_LASH_PSYCHIC,"Node Lash
-(Psychic)",,"[+1 TO HIT] While leading, +1 to wound vs Battle-shocked","While this model is leading a unit, each time a model in that unit makes an attack, add 1 to the Hit roll. If the target is Battle-shocked, add 1 to the Wound roll as well.","SHOOT, MELEE, [+1 TO HIT] [+1 TO HIT] [+1 TO WOUND] [+1 TO WOUND]",
+(Psychic)",,[+1 TO HIT] & [+1 TO WOUND] vs Battle-shocked,"While this model is leading a unit, each time a model in that unit makes an attack, add 1 to the Hit roll. If the target is Battle-shocked, add 1 to the Wound roll as well.","SHOOT, MELEE, [+1 TO HIT] [+1 TO HIT] [+1 TO WOUND] [+1 TO WOUND]",
 ONSLAUGHT_AURA_PSYCHIC,"Onslaught
 (Aura + Psychic)",,"[ASSAULT & LETHAL HITS] Friendly ranged within 6""","While a friendly TYRANIDS unit is within 6"" of this model, ranged weapons equipped by models in that unit have the [ASSAULT] and [LETHAL HITS] abilities.",[SHOOT] [WEAPONS] [ASSAULT] [LETHAL HITS],
 PAROXYSM_PSYCHIC,"Paroxysm
@@ -88,13 +88,13 @@ LEADER_OLD_ONE_EYE,Leader: Old One Eye,,LEADER: CARNIFEXES,LEADER: CARNIFEXES,[H
 LEADER_THE_SWARMLORD,Leader: The Swarmlord,,LEADER: TYRANT GUARD,LEADER: TYRANT GUARD,[HIDDEN],
 LEADER_WINGED_TYRANID_PRIME,Leader: Winged Tyranid Prime,,"LEADER: GARGOYLES, TYRANID WARRIORS WITH MELEE BIO-WEAPONS, TYRANID WARRIORS WITH RANGED BIO-WEAPONS","LEADER: GARGOYLES, TYRANID WARRIORS WITH MELEE BIO-WEAPONS, TYRANID WARRIORS WITH RANGED BIO-WEAPONS",[HIDDEN],
 SWALLOW_WHOLE,Swallow Whole,,[HEAL D3+2] Maw crit wound vs Inf/Mounted/Beasts,"Each time an attack with this model’s gaping maw targets an INFANTRY, MOUNTED or BEASTS unit, each successful unmodified Wound roll is a Critical Wound. Each time an INFANTRY, MOUNTED or BEASTS model is destroyed as a result of an attack made by this model’s gaping maw, this model regains up to D3+2 lost wounds.",MELEE,
-SYMBIOTIC_TARGETING,Symbiotic Targeting,,[RE-ROLL 1S TO HIT] Tyranids vs enemy this model shot,"In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time a friendly TYRANIDS model makes an attack that targets that unit, re-roll a Hit roll of 1.","SHOOT, [RE-ROLL 1S TO HIT]",
+SYMBIOTIC_TARGETING,Symbiotic Targeting,,[RE-ROLL 1S TO HIT] vs one enemy hit by this model,"In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time a friendly TYRANIDS model makes an attack that targets that unit, re-roll a Hit roll of 1.","SHOOT, [RE-ROLL 1S TO HIT]",
 TERROR_FROM_THE_DEEP,Terror From The Deep,,"[DEEP STRIKE] 12"" aura. 2–4 D3 MW, 5+ 3 MW & shock test","Each time this model is set up on the battlefield using the Deep Strike ability, roll one D6 for each enemy unit within 12"" of this model: on a 2-4, that unit suffers D3 mortal wounds; on a 5+, that unit suffers 3 mortal wounds and must take a Battle-shock test.",[DEEP STRIKE] [MOVE],
 TRYGON_PRIME,Trygon Prime,,[PROFILE INCLUDED] Trygon Prime points and weapons,"Trygon Prime  Enhancement included in points and weapon profiles. Including the CHARACTER, SYNAPSE +1 WS and +1 Strength.",[COMMAND] [MOVE] [SHOOT] [MELEE],
 UNNATURAL_RESILIENCE,Unnatural Resilience,,[FNP 4+] Vs mortal wounds,This model has the FNP 4+ ability against mortal wounds.,"SHOOT, MELEE, [FNP 4+]",
 UNSTOPPABLE_MONSTER,Unstoppable Monster,,[HEAL D3] Each Command,"At the start of each player’s Command phase, this model regains up to D3 lost wounds.",[COMMAND],
 VANGUARD_PREDATOR,Vanguard Predator,,[RE-ROLL 1S TO HIT] Also wound 1s vs targets on objectives,"Each time a model in this unit makes an attack, re-roll a Hit roll of 1. If the target is within range of one or more objective markers, re-roll a Wound roll of 1 as well.","SHOOT, MELEE, [RE-ROLL 1S TO HIT] [RE-ROLL 1S TO HIT] [RE-ROLL 1S TO WOUND] [RE-ROLL 1S TO WOUND]",
-VICIOUS_INSIGHT,Vicious Insight,,[DEV WOUNDS] While leading,"While this model is leading a unit, weapons equipped by models in that unit have the [DEVASTATING WOUNDS] ability.",[UNIT] [SHOOT] [MELEE] [WEAPONS] [DEVASTATING WOUNDS],
+VICIOUS_INSIGHT,Vicious Insight,,[DEVASTATING WOUNDS] While leading,"While this model is leading a unit, weapons equipped by models in that unit have the [DEVASTATING WOUNDS] ability.",[UNIT] [SHOOT] [MELEE] [WEAPONS] [DEVASTATING WOUNDS],
 WARP_FIELD_AURA_AND_PSYCHIC,"Warp Field
 (Aura & Psychic)",,"[6++ AURA] within 6""","While a friendly TYRANIDS unit is within 6"" of this unit, models in that unit have a 6+ invulnerable save.","SHOOT, MELEE, [INVULNERABLE SAVE 6+]",
 WILL_OF_THE_HIVE_MIND,Will of the Hive Mind,,"[-1 CP] Unit within 12"", once/round","Once per battle round, one model from your army with this ability can use it when a friendly Tyranids unit within 12"" of that model is targeted with a Stratagem. If it does, reduce the CP cost of that usage of that Stratagem by 1CP",[COMMAND] [MOVE] [SHOOT] [MELEE],

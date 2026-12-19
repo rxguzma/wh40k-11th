@@ -41,7 +41,7 @@ TARGET: Up to two TYRANIDS units from your army that are within Synapse Range of
 EFFECT: Select one Hyper-adaptation. Until the start of your next Command phase, that Hyper-adaptation is active for those selected units in addition to any other that may be active for your army.
 
 RESTRICTIONS: You cannot select the same Hyper-adaptation you selected at the start of the first battle round.",COMMAND
-tyranids_invasion_fleet_stratagem_rapid_regeneration,tyranids_invasion_fleet,Rapid Regeneration,1,[FNP 6+] 5+ in Synapse this phase,"WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.
+tyranids_invasion_fleet_stratagem_rapid_regeneration,tyranids_invasion_fleet,Rapid Regeneration,1,[FNP 6+] or [FNP 5+] in Synapse,"WHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.
 
 TARGET: One Tyranids unit from your army that was selected as the target of one or more of the attacking unit’s attacks.
 
@@ -93,7 +93,7 @@ tyranids_talons_of_the_norn_queen_stratagem_tanglestrike_rounds_1cp,tyranids_tal
 TARGET: That NORN ASSIMILATOR unit.
 
 EFFECT: Select one enemy unit hit by those attacks. That enemy unit is tethered until the start of your next Command phase. While a unit is tethered, that unit has –2″ M.",SHOOT [TARGET: NORN ASSIMILATOR] [UNIT]
-tyranids_vanguard_onslaught_stratagem_surprise_assault,tyranids_vanguard_onslaught,Surprise Assault,1,"[+1 TO HIT] Target tests shock, +1 to wound if failed","WHEN: Your Shooting phase or the Fight phase, just after a VANGUARD INVADER unit from your army has selected its targets.
+tyranids_vanguard_onslaught_stratagem_surprise_assault,tyranids_vanguard_onslaught,Surprise Assault,1,"[+1 TO HIT] Target tests Battle-shock, [+1 TO WOUND] if failed","WHEN: Your Shooting phase or the Fight phase, just after a VANGUARD INVADER unit from your army has selected its targets.
 
 TARGET: That VANGUARD INVADER unit.
 
@@ -116,7 +116,7 @@ tyranids_vanguard_onslaught_stratagem_unseen_lurkers,tyranids_vanguard_onslaught
 TARGET: One VANGUARD INVADER unit from your army that was selected as the target of one or more of the attacking unit’s attacks.
 
 EFFECT: Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18"" or, if your unit has the Lone Operative ability, if the attacking model is within 6"". Your opponent can select new targets for the attacking unit’s attacks.","SHOOT, [LONE OP] [TARGET: VANGUARD INVADER] [UNIT]"
-tyranids_vanguard_onslaught_stratagem_invisible_hunter,tyranids_vanguard_onslaught,Invisible Hunter,1,"[STRATEGIC RESERVES] 1 Inf or 2 Vanguard, beyond 3"" away","WHEN: End of your opponent’s Fight phase.
+tyranids_vanguard_onslaught_stratagem_invisible_hunter,tyranids_vanguard_onslaught,Invisible Hunter,1,"[STRATEGIC RESERVES] 1 INFANTRY or 2 VANGUARD beyond 3"" from enemies","WHEN: End of your opponent’s Fight phase.
 
 TARGET: Up to two VANGUARD INVADER units from your army, or one TYRANIDS INFANTRY unit from your army.
 
