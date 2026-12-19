@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Stratagems.csv","id_column":"Stratagem_ID","row_id":"INFESTED_WAR_ZONE","mode":"replace_regex_in_row","column":"Tags","pattern":"(?is)^(.*?)(?:\\s*\\[COMMAND\\]\\s*|$)(.*)$","to":"\\1 \\2"},{"file":"data/orks/Stratagems.csv","id_column":"Stratagem_ID","row_id":"INFESTED_WAR_ZONE","mode":"replace_regex_in_row","column":"Tags","pattern":"(?is)^(.*?)(?:\\s*\\[MOVE\\]\\s*|$)(.*)$","to":"\\1 \\2 [MOVE]"},{"file":"data/orks/Stratagems.csv","id_column":"Stratagem_ID","row_id":"INFESTED_WAR_ZONE","mode":"replace_regex_in_row","column":"Tags","pattern":"(?is)^(.*?)(?:\\s*\\[SHOOT\\]\\s*|$)(.*)$","to":"\\1 \\2 [SHOOT]"},{"file":"data/orks/Stratagems.csv","id_column":"Stratagem_ID","row_id":"INFESTED_WAR_ZONE","mode":"replace_regex_in_row","column":"Tags","pattern":"(?is)^(.*?)(?:\\s*\\[FIGHT\\]\\s*|$)(.*)$","to":"\\1 \\2 [FIGHT]"},{"file":"data/orks/Stratagems.csv","id_column":"Stratagem_ID","row_id":"INFESTED_WAR_ZONE","mode":"replace_regex_in_row","column":"Tags","pattern":"(?s)^\\s*(.*?)\\s*$","to":"\\1"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Stratagems.csv","id_column":"Stratagem_ID","row_id":"orks_runt_swarm_stratagem_infested_war_zone_2cp","mode":"replace_regex_in_row","column":"Tags","pattern":"(?i)^MOVE,\\s*SHOOT,\\s*MELEE\\s*","to":"[MOVE] [SHOOT] [FIGHT] "}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
