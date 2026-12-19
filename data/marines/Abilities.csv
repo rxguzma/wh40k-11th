@@ -121,20 +121,18 @@ While a friendly ADEPTUS ASTARTES unit is within 6"" of this unit, that unit has
 PRIORITY_OBJECTIVE_IDENTIFIED,Priority Target Identified,,"[+3"" DETECTION] Enemies in chosen visible terrain this turn","Once per battle, per unit — In your Command phase, you can use this ability. If you do, select one visible terrain feature. That terrain feature is Identified until the end of the turn. While an enemy unit is within an identified terrain feature, that enemy unit has +3"" detection range.",[DEFAULT OFF] [COMMAND],
 PSYCHIC_HOOD,Psychic Hood,,[FNP 4+] Vs psychic attacks,This unit has Feel No Pain 4+ against psychic attacks.,"SHOOT, MELEE [FNP 4+]",
 PURGATION_RUN,Purgation Run,,"[MOVE D6""] After shooting, no charge","In your Shooting phase, after this unit has shot, it can make a Normal move of up to D6"". If it does, until the end of the turn, this unit is not eligible to declare a charge.",[DEFAULT OFF] [SHOOT],
-RAVENWING_COMMAND_SQUAD_WARGEAR,Ravenwing Command Squad - Wargear,,"Champion, Apothecary & Ancient x3 Plasma Talons. 
-Enhancements, if any, added to Champion.","UNIT COMPOSITION
+RAVENWING_COMMAND_SQUAD_WARGEAR,Ravenwing Command Squad - Wargear,,[WARGEAR] 3 Plasma Talons. Champion takes enhancements,"UNIT COMPOSITION
 1 Ravenwing Champion, 1 Ravenwing Apothecary, 1 Ravenwing Ancient. 
 
 The Ravenwing Champion is equipped with: bolt pistol; plasma talon; master-crafted power weapon.
 
 Every other model is equipped with: bolt pistol; plasma talon; Black Knight combat weapon.",[COMMAND] [MOVE] [SHOOT] [MELEE],
-REFUSE_TO_YIELD,Refuse to Yield,,Model only [INCOMING -1 D],"Each time an attack is allocated to this model, subtract 1 from the Damage characteristic of that attack.","SHOOT, MELEE, [INCOMING -1 D] [UNIT]",1
+REFUSE_TO_YIELD,Refuse to Yield,,[INCOMING -1 D] Model only,"Each time an attack is allocated to this model, subtract 1 from the Damage characteristic of that attack.","SHOOT, MELEE, [INCOMING -1 D] [UNIT]",1
 RELIC_BANNER,Relic Banner,,[+1 OC],This unit has +1 Objective Control.,[STATS] [+1 OC] [COMMAND] [MOVE] [SHOOT] [MELEE],
 RELIC_SHIELD,Relic Shield,,[+1 W],This model has +1W.,[STATS] [+1 W] [COMMAND] [MOVE] [SHOOT] [MELEE],
-RITES_OF_BATTLE,Rites of Battle,,Once per battle round: reduce a Stratagem cost by 1CP,"Rites of Battle (Once per battle round, per army): When a Stratagem targets this unit, you can reduce its cost by 1CP for that use.",[COMMAND] [MOVE] [SHOOT] [MELEE],
-RITES_OF_TEMPERING,Rites of Tempering,,Attacks S > this unit T: -1 TO WOUND,Attack Strength higher Toughness: -1 to Wound.,"SHOOT, MELEE",1
-SCOUT_WARGEAR,Scout Wargear,,"Range: x2 Astartes shotguns, x5 Bolt pistols, x1 Heavy bolter, x1 Scout sniper rifle.
-x1 Astartes chainsword, x2 Close combat weapon, x2 Combat knife","Range: 
+RITES_OF_BATTLE,Rites of Battle,,[-1 CP] One stratagem per round,"Rites of Battle (Once per battle round, per army): When a Stratagem targets this unit, you can reduce its cost by 1CP for that use.",[COMMAND] [MOVE] [SHOOT] [MELEE],
+RITES_OF_TEMPERING,Rites of Tempering,,[INCOMING -1 TO WOUND] If S > T,Attack Strength higher Toughness: -1 to Wound.,"SHOOT, MELEE",1
+SCOUT_WARGEAR,Scout Wargear,,"[WARGEAR] 2 shotguns, 5 pistols, HB, sniper & melee","Range: 
 x2 Astartes shotguns 
 x5 Bolt pistols 
 x1 Heavy bolter 
@@ -143,78 +141,67 @@ x1 Scout sniper rifle
 x1 Astartes chainsword (Scouts)
 x2 Close combat weapon 
 x2 Combat knife (Scouts)",[COMMAND] [MOVE] [SHOOT] [MELEE],
-SEEKER_OF_THE_UNFOUND,Seeker of the Unfound,,"First setup: select 1 objective
-Within range: OC 10 / LD 5+ / [FNP 4+]","The first time this model is set up on the battlefield, select one objective on the battlefield. While this model is within range of that objective, this model has:
+SEEKER_OF_THE_UNFOUND,Seeker of the Unfound,,[FNP 4+] OC 10 and LD 5+ on objective chosen at setup,"The first time this model is set up on the battlefield, select one objective on the battlefield. While this model is within range of that objective, this model has:
 • 10 OC.
 • 5+ Ld.
 • FNP 4+.","SHOOT, MELEE, [FNP 4+] [DEFAULT OFF]",0
-VEILING_SMOKE,Veiling Smoke,,Once per phase — Smokescreen can target UNIT again; that use costs -1 CP and does not block other uses.,"Once per phase, per unit — You can target this unit with the Smokescreen stratagem, regardless of any other uses of that stratagem this phase. If you do, that use is -1 CP and that use does not prevent any uses of that stratagem on other units this phase.",SHOOT,
-SHADOWMASTER,Trifold Path of Shadow,,"STEALTH / 3"" DETECTION RANGE","This unit has:
+VEILING_SMOKE,Veiling Smoke,,"[-1 CP] Extra Smokescreen, once/phase","Once per phase, per unit — You can target this unit with the Smokescreen stratagem, regardless of any other uses of that stratagem this phase. If you do, that use is -1 CP and that use does not prevent any uses of that stratagem on other units this phase.",SHOOT,
+SHADOWMASTER,Trifold Path of Shadow,,"[STEALTH] 3"" detection range","This unit has:
 • Stealth.
 • 3"" detection range.",SHOOT,1
-SHIELD_DOME,Shield Dome,,UNIT has 5+ InvS. [INVULNERABLE SAVE 5+],This unit has 5+ InvS.,"SHOOT, MELEE, [STATS] [INVULNERABLE SAVE 5+]",
-SKILLED_RIDERS,Skilled Riders,,MOBILE,This unit has MOBILE.,[MOVE],1
-SPEAR_OF_CHOGORIS,Spear of Chogoris,,"RANGED: ASSAULT
-ADVANCE: eligible to CHARGE
-ASSAULT DOCTRINE: +1 ADVANCE / CHARGE","• This unit’s ranged attacks have [ASSAULT].
+SHIELD_DOME,Shield Dome,,[5++] Bearer’s unit,This unit has 5+ InvS.,"SHOOT, MELEE, [STATS] [INVULNERABLE SAVE 5+]",
+SKILLED_RIDERS,Skilled Riders,,[MOBILE],This unit has MOBILE.,[MOVE],1
+SPEAR_OF_CHOGORIS,Spear of Chogoris,,"[ASSAULT] Adv & charge, +1 to both in Assault Doctrine","• This unit’s ranged attacks have [ASSAULT].
 • When this unit is selected to make an advance move, that advance move does not prevent this unit from being eligible to declare a charge.
 • If the assault doctrine is active for this unit, this unit has +1 to advance and charge rolls.",[MOVE] [SHOOT] [MELEE],1
-STEALTH,Stealth,,Model is -1 To Hit with Ranged. [STEALTH],Model is -1 To Hit with Ranged.,"SHOOT, [STEALTH]",
-VETERAN_MARKSMEN,Veteran Marksmen,,RANGE — [RE-ROLL 1S TO HIT].,This unit’s ranged attacks can re-roll hit rolls of 1.,[SHOOT] [WEAPONS] [RE-ROLL 1S TO HIT],
-STORM_OF_VENGEANCE,Storm of Vengeance,,"Shoot back if 6"" destroyed","Once per turn, in your opponent’s Shooting phase, when a friendly Adeptus Astartes unit within 6"" of this model is destroyed, this model can use this ability (it cannot use this ability when it is itself destroyed). 
+STEALTH,Stealth,,[STEALTH] Enemy -1 to hit at range,Model is -1 To Hit with Ranged.,"SHOOT, [STEALTH]",
+VETERAN_MARKSMEN,Veteran Marksmen,,[RE-ROLL 1S TO HIT] Ranged,This unit’s ranged attacks can re-roll hit rolls of 1.,[SHOOT] [WEAPONS] [RE-ROLL 1S TO HIT],
+STORM_OF_VENGEANCE,Storm of Vengeance,,"[SHOOT BACK] Other Astartes destroyed within 6"", once/turn","Once per turn, in your opponent’s Shooting phase, when a friendly Adeptus Astartes unit within 6"" of this model is destroyed, this model can use this ability (it cannot use this ability when it is itself destroyed). 
 
 If it does, after the attacking unit has finished making its attacks, this model can shoot as if it were your Shooting phase, but when resolving those attacks it can only target that enemy unit (and only if it is an eligible target).",SHOOT [DEFAULT OFF],
-STORM_SHIELD,Storm Shield,,4+ Invul (included) [INVULNERABLE SAVE 4+],4+ Invul (included),"SHOOT, MELEE, [STATS] [INVULNERABLE SAVE 4+]",
+STORM_SHIELD,Storm Shield,,[4++] Included,4+ Invul (included),"SHOOT, MELEE, [STATS] [INVULNERABLE SAVE 4+]",
 STORM_SHIELD_TERMINATORS,Storm Shield,,[+1 W] (included),Storm Shield\u003A The bearer has a Wounds characteristic of 4.,"STATS, [+1 W] [HIDDEN] [PERSISTENT]",1
 STRATEGIC_KNOWLEDGE,Strategic Knowledge,,[FALL BACK AND SHOOT],Fallback and Shoot,[FALL BACK AND SHOOT] [MOVE] [SHOOT],
-STRIKES_OF_RETRIBUTION,Strikes of Retribution,,"Every 4+ Save, attacker gets Mortals. 
-Max 6 per attacking unit. Melee only.","Each time a melee attack is allocated to this model, after the attacking model’s unit has finished making its attacks, roll one D6 (to a maximum of six D6 per attacking unit): for each 4+, the attacking unit suffers 1 mortal wound.",MELEE,
-SUPPRESSION_FIRE,Suppression Fire,,Autocannon hit = target suppressed; [ENEMY -1 TO HIT] until your next turn.,"In your Shooting phase, after this unit has shot, choose one enemy unit hit by one or more accelerator autocannon attacks. 
+STRIKES_OF_RETRIBUTION,Strikes of Retribution,,"[1 MW PER 4+ SAVE] Melee, max 6 per attacker unit","Each time a melee attack is allocated to this model, after the attacking model’s unit has finished making its attacks, roll one D6 (to a maximum of six D6 per attacking unit): for each 4+, the attacking unit suffers 1 mortal wound.",MELEE,
+SUPPRESSION_FIRE,Suppression Fire,,[ENEMY -1 TO HIT] Autocannon hit until next turn,"In your Shooting phase, after this unit has shot, choose one enemy unit hit by one or more accelerator autocannon attacks. 
 
 Until your next turn starts, while this unit remains on the battlefield, that enemy unit is suppressed. Suppressed units subtract 1 from Hit rolls when attacking.","SHOOT, [ENEMY -1 TO HIT] [DEFAULT OFF]",
-SUPREME_GRAND_MASTER,Supreme Grand Master,,Unit gains [SUSTAINED HITS 1],"While this model is leading a unit, weapons equipped by models in that unit have the [SUSTAINED HITS 1] ability.",[UNIT] [SHOOT] [MELEE] [WEAPONS] [SUSTAINED HITS 1],
-TACTICAL_PRECISION,Tactical Precision,,UNIT attacks have [LETHAL HITS:non-MONSTER/VEHICLE].,This unit’s attacks have [LETHAL HITS:non-MONSTER/VEHICLE].,[SHOOT] [MELEE] [WEAPONS],
-TARGETER_OPTICS,Targeter Optics,,SHOOTING — visible enemy — RANGE [IGNORES COVER].,This unit’s ranged attacks that target a visible enemy unit have [IGNORES COVER].,[SHOOT] [WEAPONS] [ACTIVE] [IGNORES COVER] [DEFAULT OFF],
-TECHMARINE,Techmarine,,"[LONE OP] if within 3"" of Vehicle.
-
-Cannot be targetted outside of 12"".","While this model is within 3"" of one or more friendly Adeptus Astartes Vehicle units, this model has the Lone Operative ability.
+SUPREME_GRAND_MASTER,Supreme Grand Master,,[SUSTAINED HITS 1],"While this model is leading a unit, weapons equipped by models in that unit have the [SUSTAINED HITS 1] ability.",[UNIT] [SHOOT] [MELEE] [WEAPONS] [SUSTAINED HITS 1],
+TACTICAL_PRECISION,Tactical Precision,,[LETHAL HITS] Except vs Monster/Vehicle,This unit’s attacks have [LETHAL HITS:non-MONSTER/VEHICLE].,[SHOOT] [MELEE] [WEAPONS],
+TARGETER_OPTICS,Targeter Optics,,[IGNORES COVER] Ranged vs visible enemy,This unit’s ranged attacks that target a visible enemy unit have [IGNORES COVER].,[SHOOT] [WEAPONS] [ACTIVE] [IGNORES COVER] [DEFAULT OFF],
+TECHMARINE,Techmarine,,"[LONE OP] Within 3"" of Vehicle, 12"" targeting limit","While this model is within 3"" of one or more friendly Adeptus Astartes Vehicle units, this model has the Lone Operative ability.
 
 Lone Operative: Cannot be targetted outside of 12"".","SHOOT, [LONE OP] [DEFAULT OFF]",
-Teleport_Homer,Teleport Homer,,"Once per battle — [INGRESS] via Teleport Homer costs -1 CP; arrive within 3"" of token and not within 8"" of enemy.","Once per battle, per unit — At the start of the battle, you can set up one Teleport Homer token for this unit on the battlefield. When you target this unit with the Rapid Ingress stratagem, you can use that Teleport Homer token. If you do, that use is -1 CP, but when resolving that stratagem, this unit must be set up within 3"" of that Teleport Homer token and not within 8"" of an enemy unit. That Teleport Homer token is then removed from the battlefield. If an enemy unit ends a move within 1"" of that Teleport Homer token, that Teleport Homer token is removed from the battlefield.",[INGRESS] [MOVE],
-TEMPORMORTIS,Tempormortis,,UNIT has [FIGHTS FIRST].,This unit has Fights First.,"MELEE, [FIGHTS FIRST]",
-TERMINATOR_STORM_SHIELD,Terminator Storm Shield,,6 wounds (included),6 wounds (included),[COMMAND] [MOVE] [SHOOT] [MELEE],
-TERMINATUS_ASSAULT,Terminatus Assault,,"CHARGE this turn
-Claws [SUSTAIN 1 vs non-MONSTER / VEHICLE]
-Hammers [SUSTAIN 1 vs  MONSTER / VEHICLE]","If this unit made a charge move this turn, this unit’s Lightning Claws weapons have [SUSTAINED HITS 1 — non-MONSTER/VEHICLE]. This unit’s Thunder Hammer weapons have [SUSTAINED HITS 1 — MONSTER/VEHICLE].",[MELEE] [WEAPONS] [ACTIVE] [DEFAULT OFF],
+Teleport_Homer,Teleport Homer,,"[INGRESS -1 CP] ≤3"" of Homer, >8"" from foes, once","Once per battle, per unit — At the start of the battle, you can set up one Teleport Homer token for this unit on the battlefield. When you target this unit with the Rapid Ingress stratagem, you can use that Teleport Homer token. If you do, that use is -1 CP, but when resolving that stratagem, this unit must be set up within 3"" of that Teleport Homer token and not within 8"" of an enemy unit. That Teleport Homer token is then removed from the battlefield. If an enemy unit ends a move within 1"" of that Teleport Homer token, that Teleport Homer token is removed from the battlefield.",[INGRESS] [MOVE],
+TEMPORMORTIS,Tempormortis,,[FIGHTS FIRST],This unit has Fights First.,"MELEE, [FIGHTS FIRST]",
+TERMINATOR_STORM_SHIELD,Terminator Storm Shield,,[6 WOUNDS] Included,6 wounds (included),[COMMAND] [MOVE] [SHOOT] [MELEE],
+TERMINATUS_ASSAULT,Terminatus Assault,,"[SUSTAINED HITS 1] Charge, hammer M/V, claws others","If this unit made a charge move this turn, this unit’s Lightning Claws weapons have [SUSTAINED HITS 1 — non-MONSTER/VEHICLE]. This unit’s Thunder Hammer weapons have [SUSTAINED HITS 1 — MONSTER/VEHICLE].",[MELEE] [WEAPONS] [ACTIVE] [DEFAULT OFF],
 TERROR_TROOPS_AURA,"Terror Troops
-(Aura)",,"Enemy model within 3"" of UNIT — -1 OC.","While an enemy model is within 3"" of this unit, that enemy model has -1 OC.",[DEFAULT OFF] [COMMAND] [MOVE] [SHOOT] [MELEE],
-THE_EMPERORS_SHIELD,The Emperor’s Shield,,Incoming S > T [-1 TO WOUND]. Once per battle: 3+ InSv.,"Attacks that target this unit with a S greater than this unit's T have -1 to wound rolls.
+(Aura)",,"[ENEMY -1 OC] Within 3""","While an enemy model is within 3"" of this unit, that enemy model has -1 OC.",[DEFAULT OFF] [COMMAND] [MOVE] [SHOOT] [MELEE],
+THE_EMPERORS_SHIELD,The Emperor’s Shield,,[INCOMING -1 TO WOUND] S > T. 3++ once/battle,"Attacks that target this unit with a S greater than this unit's T have -1 to wound rolls.
 (Once per battle, per army) When attacks are allocated to this model, you can use this ability. If you do, this model has 3+ InSv.",[INCOMING -1 TO WOUND] [OTHER] [SHOOT] [MELEE],
-THE_LION_HELM,The Lion Helm,,"Unit has 4++. Once per battle, 4+++ vs. Mortal Wounds. [INVULNERABLE SAVE 4+] [FNP 4+]","Models in the bearer’s unit have a 4+ invulnerable save. In addition, once per battle, at any time, the bearer can summon a Watcher in the Dark. When it does, until the end of the phase, models in the bearer’s unit have the FNP 4+ ability against mortal wounds.","SHOOT, MELEE, [INVULNERABLE SAVE 4+] [FNP 4+]",
+THE_LION_HELM,The Lion Helm,,"[4++] Unit, FNP 4+ vs MW once/battle","Models in the bearer’s unit have a 4+ invulnerable save. In addition, once per battle, at any time, the bearer can summon a Watcher in the Dark. When it does, until the end of the phase, models in the bearer’s unit have the FNP 4+ ability against mortal wounds.","SHOOT, MELEE, [INVULNERABLE SAVE 4+] [FNP 4+]",
 FULL_THROTTLE_ASSAULT,Full-throttle Assault,"FULL_THROTTLE_ASSAULT_THUNDER_HAMMER, FULL_THROTTLE_ASSAULT_OTHER_MELEE","CHARGE. MELEE [SUSTAIN 1]
 MELEE +1 D and Hammer +1 To Hit","If this unit made a charge move this turn, this unit’s Thunder Hammer weapons have +1 to hit rolls and [SUSTAINED HITS 1]. Other melee weapons have +1 D and [SUSTAINED HITS 1].",[MELEE] [WEAPONS] [ACTIVE] [SUSTAINED HITS 1],
-FULL_THROTTLE_ASSAULT_THUNDER_HAMMER,Full-throttle Assault — Thunder Hammer,,"CHARGE.
-Thunder Hammer [SUSTAIN 1] [+1 TO HIT]","If this unit made a charge move this turn, this unit’s Thunder Hammer weapons have +1 to hit rolls and [SUSTAINED HITS 1]. Other melee weapons have +1 D and [SUSTAINED HITS 1].",[MELEE] [WEAPONS] [ACTIVE] [SUSTAINED HITS 1] [+1 TO HIT] [DEFAULT OFF],
-FULL_THROTTLE_ASSAULT_OTHER_MELEE,Full-throttle Assault — Other Melee Weapons,,"CHARGE.
-Other melee weapons [SUSTAIN 1] [+1 D]","If this unit made a charge move this turn, this unit’s Melee weapons (excluding Thunder Hammers) have +1 D and [SUSTAINED HITS 1].",[MELEE] [WEAPONS] [ACTIVE] [SUSTAINED HITS 1] [+1 D] [DEFAULT OFF],
-THUNDERSTRIKE,Thunderstrike,,Units get [+1 TO WOUND] vs MONSTERS and VEHICLES,This unit’s ranged attacks that target a MONSTER or VEHICLE unit have +1 to wound rolls.,[SHOOT] [WEAPONS] [+1 TO WOUND] [DEFAULT OFF],
-TOTAL_OBLITERATION,Total Obliteration,,RANGE  [Re-roll Damage],This unit’s ranged attacks can re-roll damage rolls.,"SHOOT, WEAPONS, RE-ROLL DAMAGE",0
-TRANSPORT_DROP_POD,Transport 12,,Transport 12 ADEPTUS ASTARTES INFANTRY; no GRAVIS/JUMP PACK/TERMINATOR.,"This model has a transport capacity of 12 ADEPTUS ASTARTES INFANTRY models. It cannot transport GRAVIS, JUMP PACK or TERMINATOR models.",,
-TRANSPORT_IMPULSOR,Transport 7,,Transport 7 ADEPTUS ASTARTES INFANTRY; no TERMINATOR/JUMP PACK; GRAVIS counts as 2.,This model has a transport capacity of 7 ADEPTUS ASTARTES INFANTRY models. It cannot transport TERMINATOR or JUMP PACK models. Each GRAVIS model takes up the space of 2 models.,,
-TRANSPORT_LAND_RAIDER_REDEEMER,Transport 14,,Transport 14 ADEPTUS ASTARTES INFANTRY; no JUMP PACK; GRAVIS/TERMINATOR count as 2.,This model has a transport capacity of 14 ADEPTUS ASTARTES INFANTRY models. It cannot transport JUMP PACK models. Each GRAVIS or TERMINATOR model takes up the space of 2 models.,,
-TRANSPORT_REPULSOR_EXECUTIONER,Transport 7,,Transport 7 ADEPTUS ASTARTES INFANTRY; no JUMP PACK; GRAVIS/TERMINATOR count as 2.,This model has a transport capacity of 7 ADEPTUS ASTARTES INFANTRY models. It cannot transport JUMP PACK models. Each GRAVIS or TERMINATOR model takes up the space of 2 models.,,
-TRANSPORT_REPULSOR,Transport 14,,Transport 14 ADEPTUS ASTARTES INFANTRY; no JUMP PACK; GRAVIS/TERMINATOR count as 2.,This model has a transport capacity of 14 ADEPTUS ASTARTES INFANTRY models. It cannot transport JUMP PACK models. Each GRAVIS or TERMINATOR model takes up the space of 2 models.,,
+FULL_THROTTLE_ASSAULT_THUNDER_HAMMER,Full-throttle Assault — Thunder Hammer,,[SUSTAINED HITS 1] Hammer +1 to hit after charge,"If this unit made a charge move this turn, this unit’s Thunder Hammer weapons have +1 to hit rolls and [SUSTAINED HITS 1]. Other melee weapons have +1 D and [SUSTAINED HITS 1].",[MELEE] [WEAPONS] [ACTIVE] [SUSTAINED HITS 1] [+1 TO HIT] [DEFAULT OFF],
+FULL_THROTTLE_ASSAULT_OTHER_MELEE,Full-throttle Assault — Other Melee Weapons,,[SUSTAINED HITS 1] Other melee +1 D after charge,"If this unit made a charge move this turn, this unit’s Melee weapons (excluding Thunder Hammers) have +1 D and [SUSTAINED HITS 1].",[MELEE] [WEAPONS] [ACTIVE] [SUSTAINED HITS 1] [+1 D] [DEFAULT OFF],
+THUNDERSTRIKE,Thunderstrike,,[+1 TO WOUND] Vs Monster/Vehicle,This unit’s ranged attacks that target a MONSTER or VEHICLE unit have +1 to wound rolls.,[SHOOT] [WEAPONS] [+1 TO WOUND] [DEFAULT OFF],
+TOTAL_OBLITERATION,Total Obliteration,,[RE-ROLL DAMAGE] Ranged,This unit’s ranged attacks can re-roll damage rolls.,"SHOOT, WEAPONS, RE-ROLL DAMAGE",0
+TRANSPORT_DROP_POD,Transport 12,,[TRANSPORT 12] Inf except Gravis/Jump/Terminator,"This model has a transport capacity of 12 ADEPTUS ASTARTES INFANTRY models. It cannot transport GRAVIS, JUMP PACK or TERMINATOR models.",,
+TRANSPORT_IMPULSOR,Transport 7,,"[TRANSPORT 7] No Jump/Terminator, Gravis = 2",This model has a transport capacity of 7 ADEPTUS ASTARTES INFANTRY models. It cannot transport TERMINATOR or JUMP PACK models. Each GRAVIS model takes up the space of 2 models.,,
+TRANSPORT_LAND_RAIDER_REDEEMER,Transport 14,,"[TRANSPORT 14] No Jump, Gravis/Terminator = 2",This model has a transport capacity of 14 ADEPTUS ASTARTES INFANTRY models. It cannot transport JUMP PACK models. Each GRAVIS or TERMINATOR model takes up the space of 2 models.,,
+TRANSPORT_REPULSOR_EXECUTIONER,Transport 7,,"[TRANSPORT 7] No Jump, Gravis/Terminator = 2",This model has a transport capacity of 7 ADEPTUS ASTARTES INFANTRY models. It cannot transport JUMP PACK models. Each GRAVIS or TERMINATOR model takes up the space of 2 models.,,
+TRANSPORT_REPULSOR,Transport 14,,"[TRANSPORT 14] No Jump, Gravis/Terminator = 2",This model has a transport capacity of 14 ADEPTUS ASTARTES INFANTRY models. It cannot transport JUMP PACK models. Each GRAVIS or TERMINATOR model takes up the space of 2 models.,,
 UNBREAKABLE_RESOLVE,Unbreakable Resolve,,[FNP 4+] near an objective or battlefield centre,"While this model is within range of an objective or within 6"" of the centre of the battlefield, it has FNP 4+.","SHOOT, MELEE, [FNP 4+] [DEFAULT OFF]",
 UNORTHODOX_STRATEGIST,Unorthodox Strategist,,"[ENEMY +1 CP] Within 12""","Unorthodox Strategist (Aura): Each time your opponent targets a unit from their army with a Stratagem, if that unit is within 12"" of this model, increase the cost of that use of that Stratagem by 1CP (this is not cumulative with any other rules that would increase the CP cost of that Stratagem).",[DEFAULT OFF] [COMMAND] [MOVE] [SHOOT] [MELEE],
-UNTO_THE_ANVIL,Unto the Anvil,,"MELEE: RE-ROLL WOUND 1S
-ASSAULT DOCTRINE: RE-ROLL ALL WOUNDS","This unit’s melee attacks can:
+UNTO_THE_ANVIL,Unto the Anvil,,"[RE-ROLL 1S TO WOUND] Melee, all wounds in Assault Doctrine","This unit’s melee attacks can:
 • Re-roll wound rolls of 1.
 • Or, if the assault doctrine is active for this unit, re-roll wound rolls.",MELEE,1
-UNYIELDING_IN_THE_FACE_OF_THE_FOE,Unyielding in the Face of the Foe,,While controlling an objective — [+1 SAVE].,"While this unit is controlling an objective, this unit has +1 to save rolls.",[DEFAULT OFF] [STATS] [SHOOT] [MELEE],
-VANGUARD_ASSAULT,Vanguard Assault,,CHARGE this turn — MELEE [+1 A].,"If this unit made a charge move this turn, this unit’s melee attacks have +1 A.",[MELEE] [WEAPONS] [ACTIVE] [+1 A] [DEFAULT OFF],
-VEIL_OF_TIME_PSYCHIC,Veil of Time,,ADVANCE psychic roll — on 1 battle-shocked; otherwise change Advance roll to 6.,"Psychic level 1 — When this unit is selected to make an Advance move, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. On a 1, this unit is battle-shocked. Otherwise, this unit can change that Advance roll to a 6.",[DEFAULT OFF] [MOVE],
-VENGEANCE_OF_THE_OMNISSIAH,Vengeance of the Omnissiah,,"If Vehicle destroyed within 12"", until the end of the battle, Omnissian power axe Attacks = 7.","If a friendly Adeptus Astartes Vehicle model is destroyed within 12"" of this model, until the end of the battle, this model’s Omnissian power axe has an Attacks characteristic of 7.",MELEE [DEFAULT OFF],
-WATCHER_IN_THE_DARK,Watcher in the Dark,,Once: 4+ FNP vs. Mortal Wounds [FNP 4+],"Once per battle, in any phase, just after a mortal wound is allocated to an ADEPTUS ASTARTES model in this unit, this unit can summon a Watcher in the Dark. When it does, until the end of the phase, models in this unit have the FNP 4+ ability against mortal wounds.",[FNP 4+] [SHOOT] [MELEE],
+UNYIELDING_IN_THE_FACE_OF_THE_FOE,Unyielding in the Face of the Foe,,[+1 SAVE] Controlling objective,"While this unit is controlling an objective, this unit has +1 to save rolls.",[DEFAULT OFF] [STATS] [SHOOT] [MELEE],
+VANGUARD_ASSAULT,Vanguard Assault,,[+1 A] Melee after charge,"If this unit made a charge move this turn, this unit’s melee attacks have +1 A.",[MELEE] [WEAPONS] [ACTIVE] [+1 A] [DEFAULT OFF],
+VEIL_OF_TIME_PSYCHIC,Veil of Time,,"[ADVANCE 6] Psychic, on 1 Battle-shocked instead","Psychic level 1 — When this unit is selected to make an Advance move, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. On a 1, this unit is battle-shocked. Otherwise, this unit can change that Advance roll to a 6.",[DEFAULT OFF] [MOVE],
+VENGEANCE_OF_THE_OMNISSIAH,Vengeance of the Omnissiah,,"[7 A] Power axe after Vehicle destroyed within 12""","If a friendly Adeptus Astartes Vehicle model is destroyed within 12"" of this model, until the end of the battle, this model’s Omnissian power axe has an Attacks characteristic of 7.",MELEE [DEFAULT OFF],
+WATCHER_IN_THE_DARK,Watcher in the Dark,,"[FNP 4+] Vs MW, once/battle","Once per battle, in any phase, just after a mortal wound is allocated to an ADEPTUS ASTARTES model in this unit, this unit can summon a Watcher in the Dark. When it does, until the end of the phase, models in this unit have the FNP 4+ ability against mortal wounds.",[FNP 4+] [SHOOT] [MELEE],
 HAIL_OF_BOLTS,Hail of Bolts,,[+2 A] to bolt rifles against one selected visible enemy unit,"In your Shooting phase, when this unit is selected to shoot, select one enemy unit visible to it. While making attacks, this unit’s bolt rifles that target that selected unit have +2 Attacks.","SHOOT, [+2 A] [DEFAULT OFF]",
 INTERCESSOR_SQUAD_LOADOUT,Unit Composition: Intercessor Squad,,"1 Sergeant
 4-9 Intercessors","1 Intercessor Sergeant model
@@ -233,64 +220,59 @@ Outriders, Black Knights","LEADER: OUTRIDER SQUAD, RAVENWING BLACK KNIGHTS",[HID
 LEADER_CAPTAIN_WITH_JUMP_PACK,Leader: Captain with Jump Pack,,"Can Lead: JUMP PACK
 Jump Intercessors, Vanguard Vets
 Sanguinary Guard","LEADER: ASSAULT INTERCESSORS WITH JUMP PACKS, SANGUINARY GUARD, TALONSTRIKE KILL TEAM, VANGUARD VETERAN SQUAD WITH JUMP PACKS",[HIDDEN],
-MELEE_INVULNERABLE_SAVE_4,Psychic Ward,,PSYCHIC attacks — 4+ InvS.,This model has a 4+ invulnerable save against psychic attacks.,"SHOOT, MELEE",
-MASTERFUL_TACTICIAN,Masterful Tactician,,"If on the battlefield at the start of your Command phase, [GAIN 1 CP]","At the start of your Command phase, if this model is on the battlefield, you gain 1CP.",[GAIN 1 CP] [COMMAND],
-ANGELS_WRATH,Angel’s Wrath,,"After a Charge while leading, [+1 S] to the unit’s melee weapons this turn.","While this model is leading a unit, each time that unit ends a Charge move, until the end of the turn, add 1 to the Strength characteristic of melee weapons equipped by models in that unit.",[UNIT] [ACTIVE] [MELEE] [WEAPONS] [+1 S] [DEFAULT OFF],0
-SPECIAL_ISSUE_OPTICS_AND_AMMUNITION,Special-issue Optics and Ammunition,,"SHOOTING — select one — RANGE [IGNORES COVER] or enemy within 24"" gets +6"" detection range until UNIT has shot.","In your Shooting phase, when this unit is selected to shoot, you can select one of the following — this unit’s ranged attacks have [IGNORES COVER]; or select one enemy unit within 24"" of this unit. That enemy unit has +6"" detection range until this unit has shot.",[SHOOT] [WEAPONS] [ACTIVE] [IGNORES COVER] [DEFAULT OFF],
-SHROUDING,Shrouding,,ENEMY targets UNIT — psychic roll; on 1 battle-shocked; otherwise attacks [-1 TO HIT] this phase.,"Psychic level 1 — When an enemy unit targets this unit, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. On a 1, this unit is battle-shocked. Otherwise, attacks that target this unit have -1 to hit rolls until the end of the phase.","SHOOT, MELEE, [ACTIVE] [-1 TO HIT] [DEFAULT OFF]",
-APOTHECARY_NARTHECIUM,Narthecium,,COMMAND — UNIT heals D3+1 wounds.,"In your Command phase, this unit heals D3+1 wounds.",[COMMAND],
-DEPLOYMENT_COMPLETE,Deployment Complete,,After setup and disembarkation — units cannot embark within UNIT.,"When this unit is set up and all units embarked within it have disembarked, units cannot embark within this unit.",[MOVE],
-SURGICAL_PRECISION,Vivispectral Analysis Targeting,,UNIT attacks have [LETHAL HITS:non-VEHICLE].,This unit’s attacks have [LETHAL HITS:non-VEHICLE].,[SHOOT] [MELEE] [WEAPONS],
+MELEE_INVULNERABLE_SAVE_4,Psychic Ward,,[4++] Vs psychic attacks,This model has a 4+ invulnerable save against psychic attacks.,"SHOOT, MELEE",
+MASTERFUL_TACTICIAN,Masterful Tactician,,[+1 CP] On battlefield at Command start,"At the start of your Command phase, if this model is on the battlefield, you gain 1CP.",[GAIN 1 CP] [COMMAND],
+ANGELS_WRATH,Angel’s Wrath,,[+1 S] Melee after charge while leading,"While this model is leading a unit, each time that unit ends a Charge move, until the end of the turn, add 1 to the Strength characteristic of melee weapons equipped by models in that unit.",[UNIT] [ACTIVE] [MELEE] [WEAPONS] [+1 S] [DEFAULT OFF],0
+SPECIAL_ISSUE_OPTICS_AND_AMMUNITION,Special-issue Optics and Ammunition,,"[IGNORES COVER] Ranged or +6"" detection vs foe ≤24""","In your Shooting phase, when this unit is selected to shoot, you can select one of the following — this unit’s ranged attacks have [IGNORES COVER]; or select one enemy unit within 24"" of this unit. That enemy unit has +6"" detection range until this unit has shot.",[SHOOT] [WEAPONS] [ACTIVE] [IGNORES COVER] [DEFAULT OFF],
+SHROUDING,Shrouding,,"[ENEMY -1 TO HIT] This phase, psychic 1 shocks self","Psychic level 1 — When an enemy unit targets this unit, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. On a 1, this unit is battle-shocked. Otherwise, attacks that target this unit have -1 to hit rolls until the end of the phase.","SHOOT, MELEE, [ACTIVE] [-1 TO HIT] [DEFAULT OFF]",
+APOTHECARY_NARTHECIUM,Narthecium,,[HEAL D3+1] In Command,"In your Command phase, this unit heals D3+1 wounds.",[COMMAND],
+DEPLOYMENT_COMPLETE,Deployment Complete,,[NO EMBARKING] After setup and disembarkation,"When this unit is set up and all units embarked within it have disembarked, units cannot embark within this unit.",[MOVE],
+SURGICAL_PRECISION,Vivispectral Analysis Targeting,,[LETHAL HITS] Except vs Vehicles,This unit’s attacks have [LETHAL HITS:non-VEHICLE].,[SHOOT] [MELEE] [WEAPONS],
 ASSAULT_TERMINATORS_THUNDER_HAMMER_POINTS,Storm Shield,,Storm Shield [+1 W] each,Each model equipped with a Storm Shield has +1 Wound.,[STATS] [+1 W] [HIDDEN] [PERSISTENT],
 ANCIENT_TERMINATOR_STORM_SHIELD,Storm Shield,,Storm Shield [+1 W],Add 1 to the Wounds characteristic of the bearer.,[STATS] [+1 W] [HIDDEN] [PERSISTENT],
-BOLTER_DISCIPLINE_INTERCESSORS,Bolter Discipline,,SHOOTING [UNIT] [+1 To Hit] if unit or target is within an objective,"In your Shooting phase, if any of the following apply, ranged attacks made by this unit have +1 to hit rolls.
+BOLTER_DISCIPLINE_INTERCESSORS,Bolter Discipline,,[+1 TO HIT] Ranged if shooter or target on objective,"In your Shooting phase, if any of the following apply, ranged attacks made by this unit have +1 to hit rolls.
 This unit is within range of an objective.
 The target of that attack is within range of an objective.","UNIT, ACTIVE, SHOOT, WEAPONS, +1 TO HIT [DEFAULT OFF]",0
-TACTICAL_MAINSTAY_INTERCESSORS,Tactical Mainstay,,"Can start Actions while Engaged / Battle-shocked
-Actions do not prevent SHOOTING","Being engaged / Battle-shocked does not prevent this unit from being eligible to start an action.
+TACTICAL_MAINSTAY_INTERCESSORS,Tactical Mainstay,,[ACTION WHILE ENGAGED] Or Battle-shocked. May still shoot,"Being engaged / Battle-shocked does not prevent this unit from being eligible to start an action.
 When this unit starts an action, that action does not prevent this unit from being eligible to shoot.",[MOVE] [SHOOT],
-ROBOUTE_GUILLIMAN_SUPREME_COMMANDER,Supreme Commander,,Must be your WARLORD.,"If this model is in your army, it must be your WARLORD.",[COMMAND],1
-ROBOUTE_GUILLIMAN_CODEX_ADEPT,Codex Adept,,ASSAULT / DEVASTATOR / TACTICAL doctrines active for this unit,"The assault doctrine, devastator doctrine and tactical doctrine are active for this unit.",[COMMAND] [MOVE] [SHOOT] [MELEE],1
+ROBOUTE_GUILLIMAN_SUPREME_COMMANDER,Supreme Commander,,[MUST BE WARLORD],"If this model is in your army, it must be your WARLORD.",[COMMAND],1
+ROBOUTE_GUILLIMAN_CODEX_ADEPT,Codex Adept,,"[ALL DOCTRINES] Assault, Devastator and Tactical","The assault doctrine, devastator doctrine and tactical doctrine are active for this unit.",[COMMAND] [MOVE] [SHOOT] [MELEE],1
 ROBOUTE_GUILLIMAN_PRIMARCH_OF_THE_XIII,"Primarch of the XIII
-(Aura)",,"MELEE or SHOOT.
-[UNITS] within 6"" [RE-ROLL 1S TO HIT] and [RE-ROLL 1S TO WOUND]","While a friendly ADEPTUS ASTARTES unit is within 6"" of this unit, that unit’s attacks can:
+(Aura)",,"[RE-ROLL HIT/WOUND 1S] Within 6"", melee and ranged","While a friendly ADEPTUS ASTARTES unit is within 6"" of this unit, that unit’s attacks can:
 • Re-roll hit rolls of 1.
 • Re-roll wound rolls of 1.","SHOOT, MELEE, [RE-ROLL 1S TO HIT] [RE-ROLL 1S TO WOUND] [DEFAULT OFF]",1
-ROBOUTE_GUILLIMAN_AUTHOR_OF_THE_CODEX,Author of the Codex,,"MOVE. UNIT within 12"".
-Get a COMBAT DOCTRINE","In your Movement phase, you can select one visible friendly ADEPTUS ASTARTES unit within 12"" of this model and select one combat doctrine. That combat doctrine is active for that unit in addition to any other combat doctrines that are active for that unit until the start of your next Command phase.",[DEFAULT OFF] [MOVE],1
-ROBOUTE_GUILLIMAN_LEADER_OF_ASTARTES,Leader of Astartes,,"Within 3"" of INFANTRY get [LONE OP]","While this unit is within 3"" of a friendly ADEPTUS ASTARTES INFANTRY unit, this unit has Lone Operative.","SHOOT, [LONE OP] [DEFAULT OFF]",1
+ROBOUTE_GUILLIMAN_AUTHOR_OF_THE_CODEX,Author of the Codex,,"[COMBAT DOCTRINE] One unit within 12"" in Movement","In your Movement phase, you can select one visible friendly ADEPTUS ASTARTES unit within 12"" of this model and select one combat doctrine. That combat doctrine is active for that unit in addition to any other combat doctrines that are active for that unit until the start of your next Command phase.",[DEFAULT OFF] [MOVE],1
+ROBOUTE_GUILLIMAN_LEADER_OF_ASTARTES,Leader of Astartes,,"[LONE OP] Within 3"" of Infantry","While this unit is within 3"" of a friendly ADEPTUS ASTARTES INFANTRY unit, this unit has Lone Operative.","SHOOT, [LONE OP] [DEFAULT OFF]",1
 ROBOUTE_GUILLIMAN_UNIT_COMPOSITION,Unit Composition,,"1 Roboute Guilliman model
 Equipped: 1 Emperor’s Sword; 1 Hand of Dominion","1 Roboute Guilliman model.
 
 This model is equipped with: 1 Emperor’s Sword; 1 Hand of Dominion.",[HIDDEN],0
-MARNEUS_CALGAR_CODEX_ADEPT,Codex Adept,,"Assault, Devastator and Tactical Doctrines active for this unit","The assault doctrine, devastator doctrine and tactical doctrine are active for this unit.",[COMMAND] [MOVE] [SHOOT] [MELEE],
-MARNEUS_CALGAR_MASTER_TACTICIAN,Master Tactician,,"MOVEMENT: visible unit within 9"" — 1 COMBAT DOCTRINE until next COMMAND","In your Movement phase, you can select one visible friendly ADEPTUS ASTARTES unit within 9"" of this model and select one combat doctrine. That combat doctrine is active for that unit until the start of your next Command phase.",[DEFAULT OFF] [MOVE],
-MARNEUS_CALGAR_THUNDERHAWK_INSERTION,Thunderhawk Insertion,,Declare Battle Formations: 1 friendly GRAVIS/PHOBOS/TACTICUS unit gains Deep Strike,"In the Declare Battle Formations step, you can select one friendly GRAVIS/PHOBOS/TACTICUS unit. That unit has Deep Strike.",[COMMAND],
+MARNEUS_CALGAR_CODEX_ADEPT,Codex Adept,,"[ALL DOCTRINES] Assault, Devastator and Tactical","The assault doctrine, devastator doctrine and tactical doctrine are active for this unit.",[COMMAND] [MOVE] [SHOOT] [MELEE],
+MARNEUS_CALGAR_MASTER_TACTICIAN,Master Tactician,,"[COMBAT DOCTRINE] Visible unit within 9"" until next Command","In your Movement phase, you can select one visible friendly ADEPTUS ASTARTES unit within 9"" of this model and select one combat doctrine. That combat doctrine is active for that unit until the start of your next Command phase.",[DEFAULT OFF] [MOVE],
+MARNEUS_CALGAR_THUNDERHAWK_INSERTION,Thunderhawk Insertion,,"[DEEP STRIKE] 1 Gravis, Phobos or Tacticus unit","In the Declare Battle Formations step, you can select one friendly GRAVIS/PHOBOS/TACTICUS unit. That unit has Deep Strike.",[COMMAND],
 MARNEUS_CALGAR_UNIT_COMPOSITION,Unit Composition,,1 Marneus Calgar model,"1 Marneus Calgar model
 This model is equipped with: 1 Gauntlets of Ultramar.",[HIDDEN],
-CAPTAIN_TITUS_PRESS_THE_ATTACK,Press the Attack,,"MELEE: SUSTAINED HITS 1: non-MONSTER/VEHICLE
-ASSAULT DOCTRINE: SUSTAINED HITS 1","This unit’s melee attacks have:
+CAPTAIN_TITUS_PRESS_THE_ATTACK,Press the Attack,,"[SUSTAINED HITS 1] Melee, vs M/V only in Assault","This unit’s melee attacks have:
 • [SUSTAINED HITS 1: non-MONSTER/VEHICLE].
 • Or: If the assault doctrine is active for this unit, [SUSTAINED HITS 1].",MELEE,1
 CAPTAIN_TITUS_RIGHTEOUS_FURY,"Righteous Fury
-(Once per battle, per army)",,"FIGHT: melee +1 S
-After fighting: heal D3 / 2D3 if enemy model destroyed this phase","In the Fight phase, you can use this ability. If you do, this unit’s melee attacks have +1 S, and when this unit has fought:
+(Once per battle, per army)",,"[+1 S] Melee, heal D3 after or 2D3 on kill, once","In the Fight phase, you can use this ability. If you do, this unit’s melee attacks have +1 S, and when this unit has fought:
 • This unit heals D3 wounds.
 • Or: If this unit destroyed an enemy model this phase, this unit heals 2D3 wounds.",MELEE,1
-CAPTAIN_TITUS_HONOUR_OF_ULTRAMAR,Honour of Ultramar,,FIGHT: destroyed before selected to fight → 2+ fight before removal,"In the Fight phase, when this model is destroyed, if this unit has not been selected to fight this phase, roll one D6:
+CAPTAIN_TITUS_HONOUR_OF_ULTRAMAR,Honour of Ultramar,,[FIGHT ON DEATH 2+] If yet to fight,"In the Fight phase, when this model is destroyed, if this unit has not been selected to fight this phase, roll one D6:
 • On a 2+, do not remove this model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), this model is removed from the battlefield.",MELEE [DEFAULT OFF],1
 CAPTAIN_TITUS_UNIT_COMPOSITION,Unit Composition,,"1 Captain Titus model
 Equipped: 1 Bolt Pistol; 1 Master-crafted Bolter; 1 Master-crafted Chainsword","1 Captain Titus model.
 
 This model is equipped with: 1 Bolt Pistol; 1 Master-crafted Bolter; 1 Master-crafted Chainsword.",[HIDDEN],0
 CHIEF_LIBRARIAN_TIGURIUS_CHIEF_LIBRARIAN,"Chief Librarian
-(psyker level 3)",,Psychic level 3; has the Psychic abilities listed for this unit.,This model has the psychic abilities listed in the Psychic Abilities section (see left).,[COMMAND] [MOVE] [SHOOT] [MELEE],
+(psyker level 3)",,[PSYKER 3] Use listed powers,This model has the psychic abilities listed in the Psychic Abilities section (see left).,[COMMAND] [MOVE] [SHOOT] [MELEE],
 CHIEF_LIBRARIAN_TIGURIUS_PRESCIENCE,"Prescience
-(psychic level 2)",,MOVEMENT: Psychic roll; on a 1 Battle-shocked; +1 SV until start of next turn.,"In your Movement phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:
+(psychic level 2)",,"[+1 SAVE] Until next turn, psychic 1 Battle-shocked","In your Movement phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:
 • On a 1, this unit is battle-shocked.
 • This unit has +1 Sv until the start of your next turn.",[DEFAULT OFF] [OTHER] [MOVE] [SHOOT] [MELEE],
 CHIEF_LIBRARIAN_TIGURIUS_TELEPATHIC_ASSAULT,"Telepathic Assault
-(psychic level 1)",,"SHOOTING: Psychic roll; on a 1 Battle-shocked; visible enemy within 24"" suffers 2D3 mortal wounds.","In your Shooting phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:
+(psychic level 1)",,"[2D3 MW] Visible enemy within 24"", psychic 1 Battle-shocked","In your Shooting phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:
 • On a 1, this unit is battle-shocked.
 • Select one visible enemy unit within 24"" of this unit. That enemy unit suffers 2D3 mortal wounds.",[DEFAULT OFF] [SHOOT],
 CHIEF_LIBRARIAN_TIGURIUS_HOOD_OF_HELLFIRE,"Hood of Hellfire
@@ -299,15 +281,15 @@ CHIEF_LIBRARIAN_TIGURIUS_UNIT_COMPOSITION,Unit Composition,,"1 Chief Librarian T
 Equipped: 1 Bolt Pistol; 1 Rod of Tigurius; 1 Storm of the Emperor’s Wrath","1 Chief Librarian Tigurius model
 This model is equipped with: 1 Bolt Pistol; 1 Rod of Tigurius; 1 Storm of the Emperor’s Wrath.",[HIDDEN],0
 CATO_SICARIUS_KNIGHT_CHAMPION_OF_MACRAGGE,"Knight Champion of Macragge
-(Once per phase, per army)",,"OPPONENT MOVEMENT: enemy ends a move within 8""; if unengaged, move up to 6"".","In your opponent’s Movement phase, when an enemy unit ends a move within 8"" of this unit, if this unit is unengaged, this unit can make a normal move of up to 6"".",[DEFAULT OFF] [MOVE],
-CATO_SICARIUS_HONOUR_OR_DEATH,Honour or Death,,Heroic Intervention targeting this unit costs -1CP.,"When you target this unit with the Heroic Intervention Stratagem, that use is -1CP.",[MOVE],
+(Once per phase, per army)",,"[REACTIVE MOVE 6""] Unengaged, foe ≤8"", 1/phase","In your opponent’s Movement phase, when an enemy unit ends a move within 8"" of this unit, if this unit is unengaged, this unit can make a normal move of up to 6"".",[DEFAULT OFF] [MOVE],
+CATO_SICARIUS_HONOUR_OR_DEATH,Honour or Death,,[HEROIC INTERVENTION -1 CP],"When you target this unit with the Heroic Intervention Stratagem, that use is -1CP.",[MOVE],
 CATO_SICARIUS_CAPTAIN_OF_THE_HONOUR_GUARD,Captain of the Honour Guard,,"If MARNEUS CALGAR is in the army, replace Leader with Support; both can still attach to the same unit.","If your army includes a MARNEUS CALGAR unit, replace this unit’s Leader ability with the Support ability (this unit can still be attached to the same units).",[HIDDEN],
 CATO_SICARIUS_UNIT_COMPOSITION,Unit Composition,,"1 Cato Sicarius model
 Equipped: 1 Artisan Plasma Pistol; 1 Talassarian Tempest Blade","1 Cato Sicarius model
 This model is equipped with: 1 Artisan Plasma Pistol; 1 Talassarian Tempest Blade.",[HIDDEN],0
-WARDENS_OF_ULTRAMAR_SUPPORT,Support,,Support,Support.,[COMMAND] [MOVE] [SHOOT] [MELEE],1
-WARDENS_OF_ULTRAMAR_RAISE_THE_BANNER,Raise the Banner,,"END OF MOVEMENT: If controlling an objective, that objective is SECURED.","At the end of your Movement phase, if this unit is controlling an objective, that objective is secured.",[DEFAULT OFF] [MOVE],1
-WARDENS_OF_ULTRAMAR_STRATEGIUM_COMMAND,Strategium Command,,Redeploy 3 units; may enter RESERVES.,"When both players have deployed their armies, you can redeploy up to three friendly ADEPTUS ASTARTES units. When doing so, you can set those units up in strategic reserves, regardless of how many units are already in strategic reserves.",[COMMAND],1
+WARDENS_OF_ULTRAMAR_SUPPORT,Support,,[SUPPORT],Support.,[COMMAND] [MOVE] [SHOOT] [MELEE],1
+WARDENS_OF_ULTRAMAR_RAISE_THE_BANNER,Raise the Banner,,[SECURE OBJECTIVE] Control it at end of Movement,"At the end of your Movement phase, if this unit is controlling an objective, that objective is secured.",[DEFAULT OFF] [MOVE],1
+WARDENS_OF_ULTRAMAR_STRATEGIUM_COMMAND,Strategium Command,,[REDEPLOY 3] May enter Reserves,"When both players have deployed their armies, you can redeploy up to three friendly ADEPTUS ASTARTES units. When doing so, you can set those units up in strategic reserves, regardless of how many units are already in strategic reserves.",[COMMAND],1
 WARDENS_OF_ULTRAMAR_MODEL_PROFILES,Model Profiles,,"Gaius Silva / Aemelia Minervas / Dainal Kornelius / Lucia Vestha: M6 T3 SV4+/5++ W3 LD6+ OC1
 Veteran Sergeant Metaurus: M6 T5 SV3+/4++ W4 LD6+ OC1
 Ancient Gadriel: M6 T5 SV3+/4++ W4 LD6+ OC2","Gaius Silva, Aemelia Minervas, Dainal Kornelius and Lucia Vestha: M 6"", T 3, SV 4+, INSV 5+, W 3, LD 6+, OC 1.
@@ -328,8 +310,8 @@ Dainal Kornelius is equipped with: 1 Astropathic Blast; 1 Force Stave.
 Gaius Silva is equipped with: 1 Archeotech Laspistol; 1 Power Weapon.
 Lucia Vestha is equipped with: 1 Archeotech Laspistol; 1 Ultramarian Combat Weapons.
 Veteran Sergeant Metaurus is equipped with: 1 Heavy Bolt Pistol; 1 Master-crafted Power Weapon.",[HIDDEN],0
-VICTRIX_HONOUR_GUARD_GLORY_OF_ULTRAMAR,Glory of Ultramar,,"OPP SHOOTING: Model destroyed → SURGE D6""","In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit was destroyed by those attacks, this unit can make a surge move of up to D6"".",[DEFAULT OFF] [SHOOT],1
-VICTRIX_HONOUR_GUARD_HONOUR_GUARD_OF_MACRAGGE,Honour Guard of Macragge,,Enemy attacks: -1 TO WOUND,Attacks that target this unit have -1 to wound rolls.,"SHOOT, MELEE",1
+VICTRIX_HONOUR_GUARD_GLORY_OF_ULTRAMAR,Glory of Ultramar,,"[SURGE D6""] Enemy shooting destroys a model","In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit was destroyed by those attacks, this unit can make a surge move of up to D6"".",[DEFAULT OFF] [SHOOT],1
+VICTRIX_HONOUR_GUARD_HONOUR_GUARD_OF_MACRAGGE,Honour Guard of Macragge,,[INCOMING -1 TO WOUND],Attacks that target this unit have -1 to wound rolls.,"SHOOT, MELEE",1
 VICTRIX_HONOUR_GUARD_BANNER_OF_MACRAGGE,Banner of Macragge,,"CONTROL objective → SECURED
 1/BATTLE when selected to FIGHT: melee [+1 A] / [+1 S]","At the end of your Movement phase, if this unit is controlling an objective, that objective is secured.
 
@@ -347,7 +329,7 @@ The Chapter Champion is equipped with: 1 Blades of Honour.
 Every Victrix Honour Guard is equipped with: 1 Master-crafted Bolt Carbine; 1 Master-crafted Power Weapon.
 
 Keywords — All Models: INFANTRY; IMPERIUM; TACTICUS. Chapter Ancient: ANCIENT; EPIC HERO. Chapter Champion: CHAMPION; EPIC HERO. Faction Keywords: ADEPTUS ASTARTES; ULTRAMARINES.",[HIDDEN],0
-KAIUS_KONORIUS_SUPPORT,Support,,Support,,[COMMAND] [MOVE] [SHOOT] [MELEE],1
+KAIUS_KONORIUS_SUPPORT,Support,,[SUPPORT],,[COMMAND] [MOVE] [SHOOT] [MELEE],1
 KAIUS_KONORIUS_VETERAN_BODYGUARD,Veteran Bodyguard,,ATTACHED: Other CHARACTER models gain FNP 4+,"While this model is attached to a unit, other CHARACTER models in this unit have FNP 4+.","SHOOT, MELEE [DEFAULT OFF] [FNP 4+]",1
 KAIUS_KONORIUS_CALGARS_CHAMPION,Calgar’s Champion,,Vs CHARACTER: RE-ROLL HIT 1S / WOUND 1S [RE-ROLL 1S TO HIT] [RE-ROLL 1S TO WOUND] [RE-ROLL 1S TO HIT] [RE-ROLL 1S TO WOUND],"This model’s attacks that target a CHARACTER unit can:
 • Re-roll hit rolls of 1.
@@ -425,7 +407,7 @@ FORCE_DOME_PSYCHIC,Force Dome,,MOVEMENT psychic roll — on 1 battle-shocked; ot
 SOUL_SIGHT_PSYCHIC,Soul Sight,,SHOOTING psychic roll — on 1 battle-shocked; otherwise select visible enemy; RANGE attacks vs it [IGNORES COVER].,"Psychic level 1 — In your Shooting phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. On a 1, this unit is battle-shocked. Otherwise, select one visible enemy unit. Ranged attacks that target that enemy unit have Ignores Cover.",[SHOOT] [WEAPONS] [ACTIVE] [IGNORES COVER] [DEFAULT OFF],
 MIGHT_OF_HEROES_PSYCHIC,Might of Heroes,,FIGHT psychic roll — on 1 battle-shocked; otherwise MELEE [+2 S] this phase.,"Psychic level 1 — In the Fight phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. On a 1, this unit is battle-shocked. Otherwise, this unit’s melee attacks have +2 Strength until the end of the phase.",[MELEE] [WEAPONS] [ACTIVE] [+2 S] [DEFAULT OFF],
 THUNDEROUS_FORCE_PSYCHIC,Thunderous Force,,SHOOTING psychic roll — on 1 battle-shocked; otherwise RANGE [+6 R”] this phase.,"Psychic level 1 — In your Shooting phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. On a 1, this unit is battle-shocked. Otherwise, this unit’s ranged attacks have +6"" Range until the end of the phase.",[SHOOT] [WEAPONS] [ACTIVE] [+6 R”] [DEFAULT OFF],
-RAISE_THE_BANNER,Raise the Banner,,MOVEMENT end → objective is secured.,"At the end of your Movement phase, if this unit is controlling an objective, that objective is secured.",[DEFAULT OFF] [MOVE],
+RAISE_THE_BANNER,Raise the Banner,,[SECURE OBJECTIVE] Control it at end of Movement,"At the end of your Movement phase, if this unit is controlling an objective, that objective is secured.",[DEFAULT OFF] [MOVE],
 HONOUR_OF_THE_COMPANY,Honour of the Company,,UNIT [+1 OC].,This unit has +1 OC.,[STATS] [+1 OC] [COMMAND] [MOVE] [SHOOT] [MELEE],
 DEEDS_OF_LEGEND,Deeds of Legend,,Within range of objective — MELEE [+1 A].,"While this unit is within range of an objective, this unit’s melee attacks have +1 A.",[MELEE] [WEAPONS] [ACTIVE] [+1 A] [DEFAULT OFF],
 NEVER_SHALL_THE_STANDARD_FALL,Never Shall the Standard Fall!,,Within range of objective — attacks with S greater than UNIT T have [-1 TO WOUND].,"While this unit is within range of an objective, attacks that target this unit with a Strength greater than this unit’s Toughness have -1 to wound rolls.",[DEFAULT OFF] [UNIT] [ACTIVE] [-1 TO WOUND] [SHOOT] [MELEE],1
@@ -436,14 +418,14 @@ RITES_OF_THERMAL_APPEASEMENT,Rites of Thermal Appeasement,,Plasma Incinerator an
 COMBAT_SHIELD_VANGUARD,Combat Shield,,Bearer has 5+ InvS. [INVULNERABLE SAVE 5+],This model has 5+ InvS.,[SHOOT] [MELEE],
 GRAV_CHUTES,Grav-chutes,,UNIT has [DEEP STRIKE].,This unit has Deep Strike.,[DEEP STRIKE] [COMMAND] [MOVE],
 PARABOLIC_JETLEAP,Parabolic Jetleap,,"[STRATEGIC RESERVES] Unengaged, foe Fight end","At the end of your opponent’s Fight phase, if this unit is unengaged, you can place this unit in Strategic Reserves.",[DEFAULT OFF] [MELEE],
-TRANSPORT_RHINO,Transport 12,,"12 ADEPTUS ASTARTES INFANTRY; cannot transport GRAVIS, JUMP PACK or TERMINATOR.","This model has a transport capacity of 12 ADEPTUS ASTARTES INFANTRY models. It cannot transport GRAVIS, JUMP PACK or TERMINATOR models.",,
+TRANSPORT_RHINO,Transport 12,,[TRANSPORT 12] Inf except Gravis/Jump/Terminator,"This model has a transport capacity of 12 ADEPTUS ASTARTES INFANTRY models. It cannot transport GRAVIS, JUMP PACK or TERMINATOR models.",,
 ORBITAL_COMMS_ARRAY,Orbital Comms Array,,"UNIT has Scouts 6"".","This unit has Scouts 6"".",[COMMAND] [MOVE],
 SENTINEL_PROTOCOLS,Sentinel Protocols,,Once per phase — Fire Overwatch can target UNIT again; unmodified Hit rolls of 4+ hit until resolved.,"Once per phase, per unit — You can target this unit with the Fire Overwatch stratagem, regardless of any other uses of that stratagem this phase. If you do, this unit’s snap shooting attacks hit on unmodified hit rolls of 4+ until that stratagem is resolved. That use does not prevent any uses of that stratagem on other units this phase.",[SHOOT] [WEAPONS] [ACTIVE],
 LAND_RAIDER_POWER_OF_MACHINE_SPIRIT,Power of the Machine Spirit,,RANGE — re-roll one Hit roll and one Wound roll.,This unit’s ranged attacks can re-roll one hit roll and re-roll one wound roll.,[SHOOT] [WEAPONS],
 LAND_RAIDER_CRUSADER_FURY_MACHINE_SPIRIT,Fury of the Machine Spirit,,"RANGE vs unit within 12"" — [LETHAL HITS].","This unit’s ranged attacks that target a unit within 12"" of this unit have [LETHAL HITS].",[SHOOT] [WEAPONS] [ACTIVE] [LETHAL HITS] [DEFAULT OFF],
 LAND_RAIDER_REDEEMER_WRATH_MACHINE_SPIRIT,Wrath of the Machine Spirit,,"RANGE vs unit within 12"" — [DEVASTATING WOUNDS — non-MONSTER/VEHICLE].","This unit’s ranged attacks that target a unit within 12"" of this unit have [DEVASTATING WOUNDS — non-MONSTER/VEHICLE].",[SHOOT] [WEAPONS] [ACTIVE] [DEFAULT OFF],
-TRANSPORT_LAND_RAIDER,Transport 14,,Transport 14 ADEPTUS ASTARTES INFANTRY; no JUMP PACK; GRAVIS/TERMINATOR count as 2.,This model has a transport capacity of 14 ADEPTUS ASTARTES INFANTRY models. It cannot transport JUMP PACK models. Each GRAVIS or TERMINATOR model takes up the space of 2 models.,,
-TRANSPORT_LAND_RAIDER_CRUSADER,Transport 16,,Transport 16 ADEPTUS ASTARTES INFANTRY; no JUMP PACK; GRAVIS/TERMINATOR count as 2.,This model has a transport capacity of 16 ADEPTUS ASTARTES INFANTRY models. It cannot transport JUMP PACK models. Each GRAVIS or TERMINATOR model takes up the space of 2 models.,,
+TRANSPORT_LAND_RAIDER,Transport 14,,"[TRANSPORT 14] No Jump, Gravis/Terminator = 2",This model has a transport capacity of 14 ADEPTUS ASTARTES INFANTRY models. It cannot transport JUMP PACK models. Each GRAVIS or TERMINATOR model takes up the space of 2 models.,,
+TRANSPORT_LAND_RAIDER_CRUSADER,Transport 16,,"[TRANSPORT 16] No Jump, Gravis/Terminator = 2",This model has a transport capacity of 16 ADEPTUS ASTARTES INFANTRY models. It cannot transport JUMP PACK models. Each GRAVIS or TERMINATOR model takes up the space of 2 models.,,
 FORWARD_ASSAULT_WARSUIT,Forward Assault Warsuit,,"[RE-ROLL 1S TO WOUND] Mark at battle start, replace on kill","At the start of the first battle round, you can select one enemy unit to be this unit’s mark. This unit’s attacks that target this unit’s mark can re-roll wound rolls of 1. Each time this unit’s mark is destroyed, select one enemy unit to be this unit’s mark.",[SHOOT] [MELEE] [WEAPONS] [ACTIVE] [RE-ROLL 1S TO WOUND] [DEFAULT OFF],
 SHATTERED_DEFENCES,Shattered Defences,,"SHOOTING — after UNIT shoots, select MONSTER/VEHICLE hit; friendly ADEPTUS ASTARTES RANGE attacks vs it have +1 AP.","In your Shooting phase, when this unit has shot, select one enemy MONSTER or VEHICLE unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have +1 AP.",[SHOOT] [ACTIVE] [DEFAULT OFF],
 REAPING_TALLY,Reaping Tally,,Ranged vs non-MONSTER/VEHICLE — +1 AP.,"Each time this unit makes a ranged attack that targets a unit (excluding MONSTER/VEHICLE units), improve the Armour Penetration characteristic of that attack by 1.",SHOOT [DEFAULT OFF],0
