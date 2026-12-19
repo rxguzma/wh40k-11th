@@ -94,7 +94,7 @@ Every Spanner is equipped with: close combat weapon; big shoota. Every Burna Boy
 WAAAGH_BANNER,Waaagh! Banner,,[UNIT] ANYTIME: +1 Charge,This unit has +1 to charge rolls.,[MELEE] [UNIT],0
 WAAAGH_WAZDAKKA,Waaagh! Wazdakka,,IF WARLORD: WARBIKERS are [BATTLELINE],"If this model is your WARLORD, WARBIKER units from your army have the BATTLELINE keyword.",[BATTLELINE] [DEFAULT OFF] [COMMAND],0
 AERIAL_MANOEUVRE,Aerial Manoeuvre,,End opponent’s FIGHT phase: if unengaged [STRATEGIC RESERVES],"At the end of your opponent’s Fight phase, if this unit is unengaged, you can place this unit in strategic reserves.",[MELEE] [STRATEGIC RESERVES] [DEFAULT OFF],0
-AMMO_RUNTS,Ammo Runts,,Once per battle — RANGE [+1 TO HIT],"Ammo Runts (Once per battle, per unit): In your Shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this unit’s ranged attacks have +1 to hit rolls. Place any number of Ammo Runt tokens next to the unit, removing them when this ability is used.",[UNIT] [ACTIVE] [SHOOT] [WEAPONS] [+1 TO HIT] [ONCE PER GAME],0
+AMMO_RUNTS,Ammo Runts,,Once per battle — RANGE [+1 TO HIT],"Ammo Runts (Once per battle, per unit): In your Shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this unit’s ranged attacks have +1 to hit rolls. Place any number of Ammo Runt tokens next to the unit, removing them when this ability is used.",[UNIT] [ACTIVE] [SHOOT] [WEAPONS] [+1 To Hit (Ammo Runt)] [ONCE PER GAME],0
 BEASTSCENT,"Beastscent
 (Wurrboy Psychic Lvl 1)",,"[Disembark] the [ALL ATTACKS]
  vs MONSTER / VEHICLE [+1 TO WOUND]

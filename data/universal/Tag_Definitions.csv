@@ -184,3 +184,9 @@ HEADWOPPAS_KILLCHOPPA_PLUS_1_AP,+1 AP (Headwoppa’s Killchoppa),Weapon Stats,Im
 GIT_SPOTTER_SQUIG_IGNORES_COVER,Ignores Cover (Git-Spotter Squig),Range - Weapon Rules,Ranged attacks ignore cover.,TRUE,WEAPON_RULE,RANGE,IGNORES_COVER,SET,1,800,,,,,,,,,,,
 BRUTAL_BUT_KUNNIN_PLUS_1_D,+1 D (Brutal but Kunnin’),Weapon Stats,Increases the applicable weapon's Damage characteristic by 1.,TRUE,WEAPON_STAT,MELEE,D,ADD,1,800,,,,,,,,,,,
 PROPER_KILLY_REROLL_HIT_ONES,Re-roll 1s To Hit (Proper Killy),Combat Modifiers,Re-roll Hit rolls of 1.,TRUE,REROLL,,HIT,SET,ONES,201,,,,,,,,,,,
+AMMO_RUNT_PLUS_1_TO_HIT,+1 To Hit (Ammo Runt),Combat Modifiers,Improves Hit rolls by 1 when routed by the owning Ability controls.,TRUE,ROLL_MODIFIER,RANGE,HIT,IMPROVE,1,201,,,,,,,,,,,
+GREEN_TIDE_CONDITIONAL_LETHAL_HITS,Lethal Hits: non-Monster/Vehicle (Green Tide),Melee - Weapon Rules,Lethal Hits applies against non-MONSTER and non-VEHICLE targets.,TRUE,WEAPON_RULE,MELEE,LETHAL_HITS,SET,1,800,,,,,,,,,,LETHAL_HITS,FALSE
+DREADHERDER_REROLL_HIT_ONES,Re-roll 1s To Hit (Dreadherder),Combat Modifiers,Re-roll Hit rolls of 1.,TRUE,REROLL,RANGE,HIT,SET,ONES,201,,,,,,,,,,,
+SUPA_SNAZZ_DAKKA_RAPID_FIRE_1,Rapid Fire 1 (Supa-Snazz Dakka),Range - Weapon Rules,Adds 1 attack to the Snazzgun when Rapid Fire is activated.,TRUE,WEAPON_STAT,WEAPON:SNAZZGUN,A,ADD,1,800,,,,,,,,,FALSE,,
+TARGETIN_GIZMOS_IGNORES_COVER,Ignores Cover (Targetin’ Gizmos),Range - Weapon Rules,Ranged attacks ignore cover.,TRUE,WEAPON_RULE,RANGE,IGNORES_COVER,SET,1,800,,,,,,,,,,,
+TARGETIN_GIZMOS_SUSTAINED_HITS_1,Sustained Hits 1 (Targetin’ Gizmos),Range - Weapon Rules,Ranged critical hits generate 1 additional hit.,TRUE,WEAPON_RULE,RANGE,SUSTAINED_HITS,SET,1,800,,,,,,,,,,,
