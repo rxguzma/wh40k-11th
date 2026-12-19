@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Unit_Profiles.csv","id_column":"Unit_ID","row_id":"*","mode":"remove_column","column":"Nickname"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"SOMETHIN_TO_PROVE","column":"Ability Name","value":"Big Boss"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"SUPER_RUNTS","column":"Ability Name","value":"Zod"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"DA_GRAND_WARLORDS_LADZ","column":"Tags","mode":"replace_regex_in_row","pattern":"(?i)\\A(?=[\\s\\S]*\\+1\\s+(?:TO\\s+)?HIT\\b)[\\s\\S]*\\Z","to":"\\g<0>"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"DA_GRAND_WARLORDS_LADZ","column":"Ability Name","value":"Ghaz"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
