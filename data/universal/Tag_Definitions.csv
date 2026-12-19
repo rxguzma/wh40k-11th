@@ -193,3 +193,5 @@ TARGETIN_GIZMOS_SUSTAINED_HITS_1,Sustained Hits 1 (Targetin’ Gizmos),Range - W
 UNBRIDLED_CARNAGE_1CP_PLUS_1_A,+1 A (Unbridled Carnage),Weapon Stats,Increases the applicable melee weapon's Attacks characteristic by 1.,TRUE,WEAPON_STAT,MELEE,A,ADD,1,800,,,,,,,,,,,,
 RILED_UP_ASSAULT,Assault (Riled Up),Range - Weapon Rules,The affected ranged weapon has the Assault ability while this rule is active.,TRUE,WEAPON_RULE,RANGE,ASSAULT,SET,1,821,,,,,,,,,,,,
 RILED_UP_ADVANCE_AND_CHARGE,Advance & Charge (Riled Up),Movement Rules,The affected unit can declare a charge in a turn in which it Advanced while this rule is active.,TRUE,,,,,,822,,,,,,,,,,,,
+DISPLAY_SPELLING_BATTLE_SHOCK,Battleshock,Display Spelling,,FALSE,,,,,,9900,,,,,,,,,,,,Battle-shock
+DISPLAY_DAMAGED_HIT,-1 To Hit while at,Ability Prefix,,FALSE,,,,,,9901,,,,,,,,,,,,-1 To Hit (Damaged)
