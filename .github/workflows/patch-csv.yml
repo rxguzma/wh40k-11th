@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/universal/Tag_Definitions.csv","id_column":"Tag_ID","row_id":"GHAZ_HIT_AND_WOUND","mode":"insert","sets":{"Display_Tag":"+1 To Hit & Wound (Ghaz)","Category":"Melee - Combat Modifiers","Description":"Add 1 to melee hit rolls and wound rolls.","Editable":"TRUE","Effect_Type":"ROLL_MODIFIER","Target":"MELEE","Stat":"HIT","Operation":"ADD","Value":"1","Sort_Order":"965"}},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"PROPHET_OF_DA_GREAT_WAAAGH","column":"Tags","mode":"replace_regex_in_row","pattern":"\\[\\+1 TO HIT\\]\\s*\\[\\+1 TO WOUND\\]","to":"[+1 To Hit & Wound (Ghaz)]"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"SOMETHIN_TO_PROVE","column":"Ability_Name","value":"Somethin’ to Prove"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"SUPER_RUNTS","column":"Ability_Name","value":"Super Runts"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"PROPHET_OF_DA_GREAT_WAAAGH","column":"Ability_Name","value":"Prophet of da Great Waaagh!"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
