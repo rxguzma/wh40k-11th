@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Army_Rules.csv","id_column":"Army_Rule_ID","row_id":"orks_army_rule_da_boss","column":"Tags","value":"[COMMAND] [+1 CP] [GRANT\u003a WARLORD] [TARGET\u003a WARLORD] [NO DESCRIPTION]"},{"file":"data/orks/Army_Rules.csv","id_column":"Army_Rule_ID","row_id":"orks_army_rule_da_boss","column":"Short_Description","value":"[+1 CP (Warlord)]"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"TRANSPORT_BATTLEWAGON","column":"Tags","value":"[NO DESCRIPTION]"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"DEADLY_DEMISE_D6","column":"Tags","value":"[MOVE] [SHOOT] [MELEE] [NO DESCRIPTION]"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Stratagems.csv","id_column":"Stratagem_Name","row_id":"MOB MENTALITY","column":"Short_Description","value":"[PASS BATTLE-SHOCK] 13+ INFANTRY picks another unit within 12\""},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"FIRING_DECK_11","column":"Tags","mode":"replace_regex_in_row","pattern":"(?is)\\A(.*?)(?:\\s*\\[NO DESCRIPTION\\])?\\s*\\Z","to":"\\1 [NO DESCRIPTION]"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"DEADLY_DEMISE_1","column":"Tags","mode":"replace_regex_in_row","pattern":"(?is)\\A(.*?)(?:\\s*\\[NO DESCRIPTION\\])?\\s*\\Z","to":"\\1 [NO DESCRIPTION]"},{"file":"data/universal/Universal_Abilities.csv","id_column":"Ability_ID","row_id":"DAMAGED_1_6","column":"Short_Description","mode":"replace_text","from":"-1 to Hit while at","to":"-1 To Hit while at"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
