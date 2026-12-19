@@ -55,7 +55,7 @@ PROPHET_OF_DA_GREAT_WAAAGH_AURA,Prophet of da Great Waaagh! (Aura),,"[+1 TO HIT 
 [WEAPONS]
 [MELEE]
 [+1 To Hit & Wound (Ghaz)]
-[DEFAULT OFF]",0
+[DEFAULT OFF] [PROPAGATE ONLY]",0
 PSYCHIC,PSYCHIC,,[PSYCHIC] Wounds from this weapon count as Psychic attacks,"If this weapon causes a unit to suffer one or more wounds, those wounds are considered to have been inflicted by a Psychic Attack.",[SHOOT] [MELEE],
 PULSA_ROKKIT,Pulsa Rokkit,,"[+1 AP] [LETHAL HITS] Ranged vs MONSTER / VEHICLE within 24"", once/battle","Pulsa Rokkit (Once per battle, per unit): In your Shooting phase, when this unit is selected to shoot, you can select one enemy MONSTER / VEHICLE unit within 24"" of this unit. If you do, this unit’s attacks that target that unit have:
 - +1 AP
