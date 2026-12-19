@@ -320,7 +320,7 @@ WARGEAR OPTIONS: This model can be equipped with one of the following: 1 Tellepo
 SUPPORT_SHOKKA,Support Shokka,,"Within 3"" of friendly ORKS INFANTRY (excluding other SAG) [LONE OP]","While this model is within 3"" of a friendly ORKS INFANTRY unit (excluding BIG MEK WITH SHOKK ATTACK GUN units), this model has Lone Operative.",[LONE OP] [HIDDEN] [PERSISTENT],0
 EVEN_MORE_DAKKA,Even More Dakka,,RILED UP: RANGE [SUSTAINED HITS 1],"If this unit is RILED UP, this unit's ranged attacks have [SUSTAINED HITS 1].",[ACTIVE] [SHOOT] [WEAPONS] [SUSTAINED HITS 1] [RILED UP],0
 BLITZ_DEM_GITS,Blitz Dem Gits!,,Blitzkannon vs non-MONSTER / VEHICLE [+6 A],"In your Shooting phase, if this unit's Blitzkannon weapon targets a unit (excluding MONSTER / VEHICLE units), that weapon has +6 A.",[SHOOT] [WEAPONS] [ACTIVE] [+6 A (Blitzkannon)] [DEFAULT OFF],0
-KUSTOM_DAKKA,Kustom Dakka,,ANYTIME — RANGE [IGNORES COVER],This unit's ranged attacks have [IGNORES COVER].,"[SHOOT] [WEAPONS] [IGNORES COVER]
+KUSTOM_DAKKA,Kustom Dakka,,ANYTIME — RANGE [IGNORES COVER],This unit's ranged attacks have [IGNORES COVER].,"[SHOOT] [WEAPONS] [Ignores Cover (Mek)]
 [UNIT]",1
 CLEVER_KNOW_WOTZ,Clever Know-wotz,,Buff a Vehicle within 3”: heal D3 and [+1 TO HIT] until next Movement.,"In your Movement phase, at the start or end of this unit's move, you can select one friendly ORKS VEHICLE model (excluding AIRCRAFT / TITANIC models) within 3"" of this model: - That VEHICLE model heals D3 wounds. - That VEHICLE model's attacks have +1 to hit rolls until the start of your next Movement phase.","[MOVE] [SHOOT] [MELEE] [WEAPONS] [+1 To Hit (Mek)]
 [DEFAULT OFF]

@@ -1,5 +1,5 @@
 Detachment_ID,Army_Name,Detachment_Name,Rule_ID,Rule_Name,Effect_IDs,DP_Cost,Detachment_Disposition,Detachment_Disposition_2,Short_Description,Long_Description,Tags,Default_Active
-orks_war_horde,Orks,WAR HORDE,orks_war_horde_detachment_rule_get_stuck_in,GET STUCK IN,,3,Take and Hold,Purge the Foe,ORKS melee [SUSTAINED HITS 1].,Friendly ORKS units' melee attacks have [SUSTAINED HITS 1].,[SUSTAINED HITS 1] [MELEE],1
+orks_war_horde,Orks,WAR HORDE,orks_war_horde_detachment_rule_get_stuck_in,GET STUCK IN,,3,Take and Hold,Purge the Foe,ORKS melee [SUSTAINED HITS 1].,Friendly ORKS units' melee attacks have [SUSTAINED HITS 1].,[Sustained Hits 1 (War Horde)] [MELEE],1
 orks_more_dakka,Orks,MORE DAKKA!,orks_more_dakka_detachment_rule_dakka_dakka_dakka,DAKKA! DAKKA! DAKKA!,"orks_more_dakka_detachment_rule_dakka_dakka_dakka_normal, orks_more_dakka_detachment_rule_dakka_dakka_dakka_riled_up",1,Purge the Foe,,"INFANTRY ranged have [ASSAULT].
 In addition whe RILED UP ranged get  [SUSTAINED HITS 1]","Friendly ORKS INFANTRY units’ ranged attacks have [ASSAULT].
 
@@ -29,7 +29,7 @@ orks_green_tide,Orks,GREEN TIDE,orks_green_tide_detachment_rule_mob_handed_bruta
 orks_green_tide,Orks,GREEN TIDE,orks_green_tide_detachment_rule_mob_handed_brutality_infantry_charge_lethal,"MOB-HANDED BRUTALITY
 (All Infantry)",,,,,Other INFANTRY CHARGE and gain [LETHAL HITS: non-MONSTER / VEHICLE],"After this INFANTRY unit makes a Charge move, its melee attacks have [LETHAL HITS: non-MONSTER / VEHICLE].","MELEE, WEAPONS, ACTIVE, [LETHAL HITS: non-MONSTER / VEHICLE] [TARGET: INFANTRY] [UNIT] [DEFAULT OFF] [EXCLUDE GROUP: BOYZ]",0
 orks_bully_boyz,Orks,BULLY BOYZ,orks_bully_boyz_detachment_rule_displays_of_savagery,DISPLAYS OF SAVAGERY,,1,Purge the Foe,,"MEGANOBZ / NOBZ 
-MELEE: [SUSTAINED HITS 1]",Friendly MEGANOBZ / NOBZ units' melee attacks have [SUSTAINED HITS 1].,"MELEE, [SUSTAINED HITS 1] [TARGET: MEGANOBZ] [TARGET: NOBZ] [UNIT]",0
+MELEE: [SUSTAINED HITS 1]",Friendly MEGANOBZ / NOBZ units' melee attacks have [SUSTAINED HITS 1].,"MELEE, [Sustained Hits 1 (Bully Boyz)] [TARGET: MEGANOBZ] [TARGET: NOBZ] [UNIT]",0
 orks_taktikal_brigade,Orks,TAKTIKAL BRIGADE,orks_taktikal_brigade_detachment_rule_suspiciously_well_organised,SUSPICIOUSLY WELL ORGANISED,,1,Take and Hold,,STORMBOYZ have BATTLELINE. BOYZ / KOMMANDOS / STORMBOYZ can Fall Back and still charge. [FALL BACK AND CHARGE],"Friendly STORMBOYZ units have BATTLELINE.
 
 When a friendly BOYZ / KOMMANDOS / STORMBOYZ unit is selected to make a fall-back move, that fall-back move does not prevent that unit from being eligible to declare a charge.","MOVE, [FALL BACK AND CHARGE] [TARGET: BOYZ] [TARGET: KOMMANDOS] [TARGET: STORMBOYZ] [UNIT]",0
@@ -37,7 +37,7 @@ orks_wreckas,Orks,WRECKAS,orks_wreckas_detachment_rule_wreckin_and_lootin,WRECKI
 RANGE of Objective [Re-roll 1s To Hit]","In your Shooting phase, when a friendly BREAKA BOYZ / FLASH GITZ / TANKBUSTAS unit is selected to shoot, if any of the following apply, that unit's attacks can re-roll hit rolls of 1:
 - That unit is within range of an objective.
 - The target of that attack is within range of an objective.","SHOOT, WEAPONS, RE-ROLL 1S TO HIT [TARGET: BREAKA BOYZ] [TARGET: FLASH GITZ] [TARGET: TANKBUSTAS] [UNIT] [DEFAULT OFF]",0
-orks_da_big_hunt,Orks,DA BIG HUNT,orks_da_big_hunt_detachment_rule_da_hunt_is_on,DA HUNT IS ON,,1,Purge the Foe,,BEAST SNAGGAs attacks vs MONSTER / VEHICLE: [+1 AP],Friendly BEAST SNAGGA units' attacks that target a MONSTER / VEHICLE unit have +1 AP.,[ACTIVE] [MELEE] [WEAPONS] [+1 AP] [TARGET: BEAST SNAGGA] [UNIT] [DEFAULT OFF],0
+orks_da_big_hunt,Orks,DA BIG HUNT,orks_da_big_hunt_detachment_rule_da_hunt_is_on,DA HUNT IS ON,,1,Purge the Foe,,BEAST SNAGGAs attacks vs MONSTER / VEHICLE: [+1 AP],Friendly BEAST SNAGGA units' attacks that target a MONSTER / VEHICLE unit have +1 AP.,[ACTIVE] [MELEE] [WEAPONS] [+1 AP (Da Big Hunt)] [TARGET: BEAST SNAGGA] [UNIT] [DEFAULT OFF],0
 orks_madcap_meks,Orks,MADCAP MEKS,orks_madcap_meks_detachment_rule_unpredictable_genius,UNPREDICTABLE GENIUS,,1,Disruption,,"When BIG MEK / MEK GUNZ / MORKANAUT / WAZBOM BLASTAJET puts all ranged attacks into one enemy, roll D6 table. [+1 TO HIT] [+1 TO HIT] [ENEMY -1 T]","In your Shooting phase, when all of a friendly BIG MEK / MEK GUNZ / MORKANAUT / WAZBOM BLASTAJET unit's ranged attacks target a single enemy unit, roll one D6:
 
 UNPREDICTABLE GENIUS
