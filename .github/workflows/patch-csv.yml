@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Unit_Profiles.csv","id_column":"Unit_ID","row_id":"*","mode":"add_column","column":"Nickname"},{"file":"data/orks/Unit_Profiles.csv","id_column":"Unit_ID","row_id":"BIGBOSS","column":"Nickname","value":"Big Boss"},{"file":"data/orks/Unit_Profiles.csv","id_column":"Unit_ID","row_id":"GHAZGHKULL_THRAKA","column":"Nickname","value":"Ghaz"},{"file":"data/orks/Unit_Profiles.csv","id_column":"Unit_ID","row_id":"ZODGROD_WORTSNAGGA","column":"Nickname","value":"Zod"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Unit_Profiles.csv","id_column":"Unit_ID","row_id":"*","mode":"remove_column","column":"Nickname"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"SOMETHIN_TO_PROVE","column":"Ability Name","value":"Big Boss"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"SUPER_RUNTS","column":"Ability Name","value":"Zod"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
