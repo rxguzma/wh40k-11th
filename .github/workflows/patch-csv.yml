@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Detachment_Definitions.csv","id_column":"Rule_Name","row_id":"Mob-Handed Brutality (All Infantry)","column":"Tags","mode":"replace_regex_in_row","pattern":"\\Z","to":" [EXCLUDE GROUP:\u0020BOYZ]"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Detachment_Definitions.csv","id_column":"Rule_ID","row_id":"orks_green_tide_detachment_rule_mob_handed_brutality_infantry_charge_lethal","column":"Tags","mode":"replace_regex_in_row","pattern":"\\Z","to":" [EXCLUDE GROUP:\u0020BOYZ]"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
