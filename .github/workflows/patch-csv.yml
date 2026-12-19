@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Detachment_Definitions.csv","id_column":"Rule_ID","row_id":"MOB_HANDED_BRUTALITY","column":"Tags","mode":"replace_text","from":"[EXCLUDE GROUP\u003a BOYZ]","to":"[EXCLUDE:GROUP:BOYZ]"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/universal/Tag_Definitions.csv","id_column":"Tag_ID","row_id":"MECHANIC_DEVASTATING_WOUNDS","column":"Short_Tag","value":"Dev Wounds"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
