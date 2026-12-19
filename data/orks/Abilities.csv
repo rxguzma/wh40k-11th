@@ -246,7 +246,7 @@ PILIN_OUT,Pilin’ Out,,"[RAPID DISEMBARK] Enemy ends move within 8"", no Heroic
 SPITEFUL_POWER_TRIP,Spiteful Power Trip,,[+1 TO HIT] Vs targets with no T7+ models,This unit’s attacks that target a unit that has no models with a T of 7+ have +1 to hit rolls.,[ACTIVE] [SHOOT] [MELEE] [WEAPONS] [+1 TO HIT] [DEFAULT OFF],0
 SUPREME_KUNNIN,Supreme Kunnin’,"SUPREME_KUNNIN_normal, SUPREME_KUNNIN_riled_up","[REACTIVE MOVE D6""] Unengaged, enemy ends move within 8"", 5"" if RILED UP, once/phase","Supreme Kunnin’ (Once per phase, per army): In your opponent’s Movement phase, when an enemy unit ends a move within 8"" of this unit, if this unit is unengaged, this unit can:
 - Make a normal move of up to D6"".
-- Or: If this unit is RILED UP, make a normal move of up to 5"".",[MOVE],
+- Or: If this unit is RILED UP, make a normal move of up to 5"".",[MOVE] [NO DESCRIPTION],
 SUPREME_KUNNIN_normal,Supreme Kunnin’,,"[REACTIVE MOVE D6""] Unengaged, enemy ends move within 8"", once/phase","Supreme Kunnin’ (Once per phase, per army): In your opponent’s Movement phase, when an enemy unit ends a move within 8"" of this unit, if this unit is unengaged, this unit can:
 - Make a normal move of up to D6"".
 - Or: If this unit is RILED UP, make a normal move of up to 5"".",[MOVE] [NO RILED UP] [DEFAULT OFF],0
