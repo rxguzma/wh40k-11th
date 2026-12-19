@@ -50,37 +50,25 @@ space_marines_gravis_linebreaker_force_enhancement_relentless_advance,space_mari
 space_marines_gravis_siege_force_enhancement_immovable_conquerors_upgrade,space_marines_gravis_siege_force,IMMOVABLE CONQUERORS UPGRADE,,15,FALSE,[+1 OC] Gravis,GRAVIS unit only. This unit has +1 OC.,[COMMAND] [MOVE] [SHOOT] [MELEE],0
 space_marines_gravis_siege_force_enhancement_narthecius_gauntlet,space_marines_gravis_siege_force,NARTHECIUS GAUNTLET,,20,FALSE,[HEAL D3+1] Apothecary Biologis in Command,"APOTHECARY BIOLOGIS model only. In your Command phase, this unit heals D3+1 wounds.",[COMMAND],0
 space_marines_stormlance_task_force_enhancement_supercharged_engines_upgrade,space_marines_stormlance_task_force,SUPERCHARGED ENGINES UPGRADE,,10,FALSE,[RE-ROLL ADVANCE] Mounted,ADEPTUS ASTARTES MOUNTED unit only. This unit can re-roll advance rolls.,[MOVE],0
-space_marines_stormlance_task_force_enhancement_auspex_triangulation_shrines_upgrade,space_marines_stormlance_task_force,AUSPEX TRIANGULATION SHRINES UPGRADE,,10,FALSE,"SPEEDER only
-SHOOTING: Enemy within 12"" is SPOTTED
-SPOTTED: +3"" Detection Range","ADEPTUS ASTARTES SPEEDER unit only. At the start of your Shooting phase, select one visible enemy unit within 12"" of this unit. That enemy unit is spotted:
+space_marines_stormlance_task_force_enhancement_auspex_triangulation_shrines_upgrade,space_marines_stormlance_task_force,AUSPEX TRIANGULATION SHRINES UPGRADE,,10,FALSE,"[+3"" DETECTION] Enemy spotted within 12"" of Speeder","ADEPTUS ASTARTES SPEEDER unit only. At the start of your Shooting phase, select one visible enemy unit within 12"" of this unit. That enemy unit is spotted:
 • While a unit is spotted, that unit has +3"" detection range.",[DEFAULT OFF] [SHOOT],0
-space_marines_ironclad_champions_enhancement_artificer_sarcophagus_upgrade,space_marines_ironclad_champions,ARTIFICER SARCOPHAGUS UPGRADE,,40,FALSE,"DREADNOUGHT only
-Attacks against unit: [INCOMING -1 D]",DREADNOUGHT unit only. Attacks that target this unit have -1 D.,[INCOMING -1 D] [SHOOT] [MELEE],0
+space_marines_ironclad_champions_enhancement_artificer_sarcophagus_upgrade,space_marines_ironclad_champions,ARTIFICER SARCOPHAGUS UPGRADE,,40,FALSE,[INCOMING -1 D] Dreadnought,DREADNOUGHT unit only. Attacks that target this unit have -1 D.,[INCOMING -1 D] [SHOOT] [MELEE],0
 space_marines_ironclad_champions_enhancement_venerable_champion_aura_upgrade,space_marines_ironclad_champions,"VENERABLE CHAMPION
-(AURA) UPGRADE",,30,FALSE,"DREADNOUGHT only
-ASTARTES INFANTRY / MOUNTED within 6"": Re-roll Hit rolls of 1","DREADNOUGHT unit only. While a friendly ADEPTUS ASTARTES INFANTRY/MOUNTED unit is within 6"" of this unit, that unit’s attacks can re-roll hit rolls of 1.",[DEFAULT OFF] [SHOOT] [MELEE],0
-space_marines_medusas_wrath_enhancement_adept_of_the_omnissiah,space_marines_medusas_wrath,ADEPT OF THE OMNISSIAH,,25,0,"Enemy attacks — VEHICLE within 6"" gets [FNP 5+] until those attacks end.",,[DEFAULT OFF] [ACTIVE] [FNP 5+] [SHOOT] [MELEE],0
-space_marines_medusas_wrath_enhancement_master_of_the_machine_war,space_marines_medusas_wrath,MASTER OF THE MACHINE WAR,,25,0,"COMMAND — VEHICLE within 6"" gains DEVASTATOR or TACTICAL DOCTRINE until next COMMAND.",,[DEFAULT OFF] [ACTIVE] [COMMAND] [SHOOT] [MELEE],0
-space_marines_medusas_wrath_enhancement_target_augury_web,space_marines_medusas_wrath,TARGET AUGURY WEB,,30,0,"COMMAND — VEHICLE within 3"" attacks gain [LETHAL HITS] until next COMMAND.",,[DEFAULT OFF] [ACTIVE] [WEAPONS] [LETHAL HITS] [COMMAND] [SHOOT] [MELEE],0
+(AURA) UPGRADE",,30,FALSE,"[RE-ROLL HIT 1S] Infantry/Mounted within 6""","DREADNOUGHT unit only. While a friendly ADEPTUS ASTARTES INFANTRY/MOUNTED unit is within 6"" of this unit, that unit’s attacks can re-roll hit rolls of 1.",[DEFAULT OFF] [SHOOT] [MELEE],0
+space_marines_medusas_wrath_enhancement_adept_of_the_omnissiah,space_marines_medusas_wrath,ADEPT OF THE OMNISSIAH,,25,0,"[FNP 5+] Vehicle within 6"" for incoming attacks",,[DEFAULT OFF] [ACTIVE] [FNP 5+] [SHOOT] [MELEE],0
+space_marines_medusas_wrath_enhancement_master_of_the_machine_war,space_marines_medusas_wrath,MASTER OF THE MACHINE WAR,,25,0,"[COMBAT DOCTRINE] Vehicle ≤6"", Devastator or Tactical",,[DEFAULT OFF] [ACTIVE] [COMMAND] [SHOOT] [MELEE],0
+space_marines_medusas_wrath_enhancement_target_augury_web,space_marines_medusas_wrath,TARGET AUGURY WEB,,30,0,"[LETHAL HITS] Vehicle within 3"" until next Command",,[DEFAULT OFF] [ACTIVE] [WEAPONS] [LETHAL HITS] [COMMAND] [SHOOT] [MELEE],0
 space_marines_medusas_wrath_enhancement_the_flesh_is_weak,space_marines_medusas_wrath,THE FLESH IS WEAK,,15,0,[+1 T] [FNP 5+].,,[STATS] [+1 T] [FNP 5+] [COMMAND] [MOVE] [SHOOT] [MELEE],1
-space_marines_ironstorm_spearhead_enhancement_redoubtable_machine_spirit_upgrade,space_marines_ironstorm_spearhead,REDOUBTABLE MACHINE SPIRIT UPGRADE,,25,FALSE,"VEHICLE, excluding DEDICATED TRANSPORT / FLY / WALKER
-[INVULNERABLE SAVE 5+]
-End COMMAND: Heal 1 wound","ADEPTUS ASTARTES VEHICLE unit only (excluding DEDICATED TRANSPORT/FLY/WALKER units). This unit:
+space_marines_ironstorm_spearhead_enhancement_redoubtable_machine_spirit_upgrade,space_marines_ironstorm_spearhead,REDOUBTABLE MACHINE SPIRIT UPGRADE,,25,FALSE,"[5++] Heal 1 at Command end, no Fly/Walker/DT","ADEPTUS ASTARTES VEHICLE unit only (excluding DEDICATED TRANSPORT/FLY/WALKER units). This unit:
 • Has 5+ InvSv.
 • At the end of your Command phase, heals 1 wound.",[STATS] [INVULNERABLE SAVE 5+] [HEAL 1 WOUND] [COMMAND] [MOVE] [SHOOT] [MELEE],0
-space_marines_ironstorm_spearhead_enhancement_gunnery_honours_upgrade,space_marines_ironstorm_spearhead,GUNNERY HONOURS UPGRADE,,15,FALSE,"VEHICLE, excluding DEDICATED TRANSPORT / FLY / WALKER
-RANGED: [HEAVY]",ADEPTUS ASTARTES VEHICLE unit only (excluding DEDICATED TRANSPORT/FLY/WALKER units). This unit’s ranged attacks have [HEAVY].,"SHOOT, WEAPONS, HEAVY",0
-space_marines_gauntlet_task_force_enhancement_linebreaker_onslaught,space_marines_gauntlet_task_force,LINEBREAKER ONSLAUGHT,,20,FALSE,"INFANTRY only
-If disembarked this turn:
-[RE-ROLL CHARGE]
-Cannot be targeted by SNAP SHOOTING","ADEPTUS ASTARTES INFANTRY model only. If this unit disembarked this turn:
+space_marines_ironstorm_spearhead_enhancement_gunnery_honours_upgrade,space_marines_ironstorm_spearhead,GUNNERY HONOURS UPGRADE,,15,FALSE,[HEAVY] Vehicle except Fly/Walker/Dedicated Transport,ADEPTUS ASTARTES VEHICLE unit only (excluding DEDICATED TRANSPORT/FLY/WALKER units). This unit’s ranged attacks have [HEAVY].,"SHOOT, WEAPONS, HEAVY",0
+space_marines_gauntlet_task_force_enhancement_linebreaker_onslaught,space_marines_gauntlet_task_force,LINEBREAKER ONSLAUGHT,,20,FALSE,"[RE-ROLL CHARGE] Disembarked, block Snap Shots","ADEPTUS ASTARTES INFANTRY model only. If this unit disembarked this turn:
 • This unit can re-roll charge rolls.
 • Enemy units cannot target this unit with snap shooting attacks.",[DEFAULT OFF] [ACTIVE] [RE-ROLL CHARGE] [MOVE] [MELEE],0
-space_marines_gauntlet_task_force_enhancement_damocles_class_uplink,space_marines_gauntlet_task_force,DAMOCLES-CLASS UPLINK,,15,FALSE,"CAPTAIN only
-MOVEMENT while embarked:
-INFANTRY within 6"" gets chosen COMBAT DOCTRINE","CAPTAIN model only. In your Movement phase, if this unit is embarked within a TRANSPORT unit, you can select one friendly ADEPTUS ASTARTES INFANTRY unit within 6"" of that TRANSPORT and select one combat doctrine. That combat doctrine is active for that INFANTRY unit.",[DEFAULT OFF] [ACTIVE] [MOVE],0
-space_marines_wrath_of_the_rock_ancient_weapons,space_marines_wrath_of_the_rock,ANCIENT WEAPONS,,20,FALSE,Bearer MELEE [+2 S] [+1 AP],,"+2 S, +1 AP, MELEE",0
-space_marines_wrath_of_the_rock_deathwing_assault,space_marines_wrath_of_the_rock,DEATHWING ASSAULT,,15,FALSE,DEATHWING: Turn 1 Ingress,,[MOVE],0
-space_marines_wrath_of_the_rock_lord_of_the_ravenwing,space_marines_wrath_of_the_rock,LORD OF THE RAVENWING,,15,FALSE,RAVENWING [RE-ROLL CHARGE],,[RE-ROLL CHARGE] [MOVE],0
+space_marines_gauntlet_task_force_enhancement_damocles_class_uplink,space_marines_gauntlet_task_force,DAMOCLES-CLASS UPLINK,,15,FALSE,"[COMBAT DOCTRINE] Infantry within 6"" of embarked Captain","CAPTAIN model only. In your Movement phase, if this unit is embarked within a TRANSPORT unit, you can select one friendly ADEPTUS ASTARTES INFANTRY unit within 6"" of that TRANSPORT and select one combat doctrine. That combat doctrine is active for that INFANTRY unit.",[DEFAULT OFF] [ACTIVE] [MOVE],0
+space_marines_wrath_of_the_rock_ancient_weapons,space_marines_wrath_of_the_rock,ANCIENT WEAPONS,,20,FALSE,[+2 S] Bearer melee also +1 AP,,"+2 S, +1 AP, MELEE",0
+space_marines_wrath_of_the_rock_deathwing_assault,space_marines_wrath_of_the_rock,DEATHWING ASSAULT,,15,FALSE,[INGRESS] Deathwing turn 1,,[MOVE],0
+space_marines_wrath_of_the_rock_lord_of_the_ravenwing,space_marines_wrath_of_the_rock,LORD OF THE RAVENWING,,15,FALSE,[RE-ROLL CHARGE] Ravenwing,,[RE-ROLL CHARGE] [MOVE],0
 space_marines_wrath_of_the_rock_tempered_in_battle,space_marines_wrath_of_the_rock,"TEMPERED IN BATTLE
-(AURA)",,10,FALSE,"AURA 6"": ANY UNIT [RE-ROLL LEADERSHIP]",,[DEFAULT OFF] [COMMAND] [MOVE] [SHOOT] [MELEE],0
+(AURA)",,10,FALSE,"[RE-ROLL LEADERSHIP] Within 6""",,[DEFAULT OFF] [COMMAND] [MOVE] [SHOOT] [MELEE],0
