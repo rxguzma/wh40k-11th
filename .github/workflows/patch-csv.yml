@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Unit_Profiles.csv","id_column":"Unit_ID","row_id":"*","mode":"add_column","column":"Nickname"},{"file":"data/orks/Unit_Profiles.csv","id_column":"Unit Name","row_id":"Big Boss","column":"Nickname","value":"Big Boss"},{"file":"data/orks/Unit_Profiles.csv","id_column":"Unit Name","row_id":"Ghazghkull Thraka","column":"Nickname","value":"Ghaz"},{"file":"data/orks/Unit_Profiles.csv","id_column":"Unit Name","row_id":"Zodgrod Wortsnagga","column":"Nickname","value":"Zod"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Unit_Profiles.csv","id_column":"Unit_ID","row_id":"*","mode":"add_column","column":"Nickname"},{"file":"data/orks/Unit_Profiles.csv","id_column":"Unit_ID","row_id":"BIGBOSS","column":"Nickname","value":"Big Boss"},{"file":"data/orks/Unit_Profiles.csv","id_column":"Unit_ID","row_id":"GHAZGHKULL_THRAKA","column":"Nickname","value":"Ghaz"},{"file":"data/orks/Unit_Profiles.csv","id_column":"Unit_ID","row_id":"ZODGROD_WORTSNAGGA","column":"Nickname","value":"Zod"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
