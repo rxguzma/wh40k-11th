@@ -36,11 +36,11 @@ If RILED UP: [SUSTAINED HITS 1]","This unit's ranged attacks have:
 - If this unit is RILED UP, [SUSTAINED HITS 1]",[UNIT] [SHOOT],0
 MORE_DAKKA_normal,More Dakka,,[UNIT] RANGE [IGNORES COVER],"This unit's ranged attacks have:
 - [IGNORES COVER]
-- If this unit is RILED UP, [SUSTAINED HITS 1]",[UNIT] [ACTIVE] [SHOOT] [WEAPONS] [IGNORES COVER],0
+- If this unit is RILED UP, [SUSTAINED HITS 1]",[UNIT] [ACTIVE] [SHOOT] [WEAPONS] [Ignores Cover (Big Mek)],0
 MORE_DAKKA_riled_up,"More Dakka
 (Riled Up)",,[UNIT] RANGE [SUSTAINED HITS 1],"This unit's ranged attacks have:
 - [IGNORES COVER]
-- If this unit is RILED UP, [SUSTAINED HITS 1]",[UNIT] [ACTIVE] [SHOOT] [WEAPONS] [SUSTAINED HITS 1] [RILED UP],0
+- If this unit is RILED UP, [SUSTAINED HITS 1]",[UNIT] [ACTIVE] [SHOOT] [WEAPONS] [Sustained Hits 1 (Big Mek)] [RILED UP],0
 ONE_LAST_KILL,One Last Kill,,[FIGHT ON DEATH 2+].,"In the Fight phase, when this model is destroyed, if this unit has not been selected to fight this phase, roll one D6:
 - On a 2+, do not remove this model from the battlefield. When this unit has fought, or at the end of the phase (whichever comes first), this model is removed from the battlefield.","MELEE, [FIGHT ON DEATH 2+] [DEFAULT OFF]",
 PROPHET_OF_DA_GREAT_WAAAGH,Prophet of da Great Waaagh!,,"AURA: ORKS within 6"" — MELEE [+1 TO HIT] [+1 TO WOUND]","While a friendly ORKS unit is within 6"" of this unit, that unit’s melee attacks have:
@@ -291,7 +291,7 @@ WARGEAR OPTIONS: This model's Kustom Choppa can be replaced with 1 Power Klaw. T
 KEEP_HUNTIN,Keep Huntin',,"Once per Battle Round: BEAST SNAGGAS 6"" are un-shock and [KEEP HUNTIN'].","Keep Huntin' (Once per battle round, per army): In your Movement phase, at the start or end of this unit's move, you can select one friendly BEAST SNAGGA unit within 6"" of this unit. That unit:
 - Is no longer battle-shocked.
 - Is RILED UP until the start of your next turn.",[KEEP HUNTIN'] [DEFAULT OFF] [MOVE],
-DODGE_DIS,Dodge Dis!,,[UNIT] MELEE and SHOOTING: [+1 TO HIT],This unit's attacks have +1 to hit rolls.,[UNIT] [SHOOT] [MELEE] [WEAPONS] [+1 TO HIT] [PERSISTENT],1
+DODGE_DIS,Dodge Dis!,,[UNIT] MELEE and SHOOTING: [+1 TO HIT],This unit's attacks have +1 to hit rolls.,[UNIT] [SHOOT] [MELEE] [WEAPONS] [+1 To Hit (Beastboss)] [PERSISTENT],1
 BEAST_SNAGGA_FOLLOWING,Beast Snagga Following,,"Within 3"" of friendly BEAST SNAGGA (excluding MONSTER CHARACTER) [LONE OP 3""]","While this unit is within 3"" of a friendly BEAST SNAGGA unit (excluding MONSTER CHARACTER units), this unit has Lone Operative.","[LONE OP 3""] [DEFAULT OFF] [SHOOT]",0
 BOSS_OF_DA_HUNT,Boss of da Hunt,,"Within 3"" of friendly BEAST SNAGGA (excluding MONSTER CHARACTER) [LONE OP 3""]","While this unit is within 3"" of a friendly BEAST SNAGGA unit (excluding MONSTER CHARACTER units), this unit has Lone Operative.","[LONE OP 3""] [DEFAULT OFF] [SHOOT]",0
 COMPOSITION_BEASTBOSS_SQUIGOSAUR,"Unit Composition
@@ -322,7 +322,7 @@ EVEN_MORE_DAKKA,Even More Dakka,,RILED UP: RANGE [SUSTAINED HITS 1],"If this uni
 BLITZ_DEM_GITS,Blitz Dem Gits!,,Blitzkannon vs non-MONSTER / VEHICLE [+6 A],"In your Shooting phase, if this unit's Blitzkannon weapon targets a unit (excluding MONSTER / VEHICLE units), that weapon has +6 A.",[SHOOT] [WEAPONS] [ACTIVE] [+6 A (Blitzkannon)] [DEFAULT OFF],0
 KUSTOM_DAKKA,Kustom Dakka,,ANYTIME — RANGE [IGNORES COVER],This unit's ranged attacks have [IGNORES COVER].,"[SHOOT] [WEAPONS] [IGNORES COVER]
 [UNIT]",1
-CLEVER_KNOW_WOTZ,Clever Know-wotz,,Buff a Vehicle within 3”: heal D3 and [+1 TO HIT] until next Movement.,"In your Movement phase, at the start or end of this unit's move, you can select one friendly ORKS VEHICLE model (excluding AIRCRAFT / TITANIC models) within 3"" of this model: - That VEHICLE model heals D3 wounds. - That VEHICLE model's attacks have +1 to hit rolls until the start of your next Movement phase.","[MOVE] [SHOOT] [MELEE] [WEAPONS] [+1 TO HIT]
+CLEVER_KNOW_WOTZ,Clever Know-wotz,,Buff a Vehicle within 3”: heal D3 and [+1 TO HIT] until next Movement.,"In your Movement phase, at the start or end of this unit's move, you can select one friendly ORKS VEHICLE model (excluding AIRCRAFT / TITANIC models) within 3"" of this model: - That VEHICLE model heals D3 wounds. - That VEHICLE model's attacks have +1 to hit rolls until the start of your next Movement phase.","[MOVE] [SHOOT] [MELEE] [WEAPONS] [+1 To Hit (Mek)]
 [DEFAULT OFF]
 [UNIT]",
 GET_BACK_IN_DA_RACE,Get Back in da Race,,"Once per BR: Speed Freeks within 6"" un-shock and RILED UP.","Get Back in da Race (Once per battle round, per army): In your Movement phase, at the start or end of this unit's move, you can select one friendly SPEED FREEKS unit within 6"" of this unit. That unit (and any units embarked within that unit):
