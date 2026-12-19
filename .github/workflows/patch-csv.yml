@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/universal/Tag_Definitions.csv","id_column":"Tag_ID","row_id":"MECHANIC_LETHAL_HITS","mode":"add_column","column":"Rule_Group"},{"file":"data/universal/Tag_Definitions.csv","id_column":"Tag_ID","row_id":"MECHANIC_LETHAL_HITS","mode":"add_column","column":"Suppress_Others"},{"file":"data/universal/Tag_Definitions.csv","id_column":"Tag_ID","row_id":"MECHANIC_LETHAL_HITS","mode":"update","sets":{"Rule_Group":"LETHAL_HITS","Suppress_Others":"TRUE"}},{"file":"data/universal/Tag_Definitions.csv","id_column":"Tag_ID","row_id":"MECHANIC_LETHAL_HITS_NON_MONSTER_VEHICLE","mode":"update","sets":{"Rule_Group":"LETHAL_HITS","Suppress_Others":"FALSE"}},{"file":"data/universal/Tag_Definitions.csv","id_column":"Tag_ID","row_id":"INFO_LETHAL_HITS_MONSTER_VEHICLE","mode":"update","sets":{"Rule_Group":"LETHAL_HITS","Suppress_Others":"FALSE"}}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"SOMETHIN_TO_PROVE","column":"Tags","mode":"replace_regex_in_row","pattern":"\\Z","to":" [PERSISTENT]"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"SOMETHIN_TO_PROVE","column":"Default_Active","value":"1"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
