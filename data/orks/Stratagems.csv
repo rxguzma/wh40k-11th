@@ -114,7 +114,7 @@ orks_green_tide_stratagem_unbridled_carnage_1cp,orks_green_tide,UNBRIDLED CARNAG
 TARGET: That BOYZ unit.
 
 EFFECT: Unit's melee attacks have +1 A.","MELEE, [+1 A (Unbridled Carnage)] [TARGET: BOYZ] [UNIT]"
-orks_green_tide_stratagem_mob_mentality_1cp,orks_green_tide,MOB MENTALITY,,1,"[AUTO-PASS BATTLE-SHOCK] 13+ INFANTRY pick one visible friendly ORKS unit within 12""","WHEN: Start of the Battle-shock step of your Command phase.
+orks_green_tide_stratagem_mob_mentality_1cp,orks_green_tide,MOB MENTALITY,,1,"[PASS BATTLE-SHOCK] 13+ INFANTRY picks another unit within 12""","WHEN: Start of the Battle-shock step of your Command phase.
 
 TARGET: One friendly ORKS INFANTRY unit of 13+ models.
 

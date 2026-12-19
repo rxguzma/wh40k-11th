@@ -180,7 +180,7 @@ DOWNTRODDEN,Downtrodden,,[TRANSPORT] 2 Gretchin count as 1 space,"For the purpos
 FINDER_KEEPERZ,Finder Keeperz,,[+1 AP] Ranged if shooter or target on objective,"In your Shooting phase, if any of the following apply, this unit’s ranged attacks have +1 AP.
 - This unit is within range of an objective
 - The target of that attack is within range of an objective",[ACTIVE] [SHOOT] [WEAPONS] [+1 AP] [DEFAULT OFF],0
-FIRING_DECK_11,Firing Deck 11,,[FIRING DECK 11],CORE: Firing Deck 11,[SHOOT],
+FIRING_DECK_11,Firing Deck 11,,[FIRING DECK 11],CORE: Firing Deck 11,[SHOOT] [NO DESCRIPTION],
 FOUND_EM,Found ’Em!,,"[+3"" DETECTION RANGE] One enemy within 12"" until end of turn","In your Movement phase, you can select one enemy unit within 12"" of this unit. That unit has +3"" detection range until the end of the turn.
 Place one Accusatory Grot token next to that enemy unit to remind you.",[DEFAULT OFF] [MOVE],
 GET_OUT_DA_WAY,Get Out da Way!,,"[MOVE THROUGH MODELS] Charge, excluding MONSTER / VEHICLE","While making a charge move, this unit can move through models (excluding MONSTER / VEHICLE models).",[MELEE] [MOVE THROUGH MODELS],0
@@ -230,7 +230,7 @@ Every model is equipped with: 1 Kustom Shoota; 1 Power Klaw.
 
 WARGEAR OPTIONS: Any number of models can each have their Power Klaw replaced with 1 Killsaw. Any number of models can each have their Kustom Shoota replaced with 1 Kombi-weapon. Any number of models can each have their Power Klaw and Kustom Shoota replaced with Twin Killsaws.",[HIDDEN],
 DAMAGED_7,Damaged 7,,[-1 TO HIT] At 1–7 wounds,CORE: Damaged 7,[ACTIVE] [SHOOT] [MELEE] [WEAPONS] [-1 TO HIT] [DEFAULT OFF],0
-DEADLY_DEMISE_1,Deadly Demise 1,,[DEADLY DEMISE 1],CORE: Deadly Demise 1,[COMMAND] [MOVE] [SHOOT] [MELEE],
+DEADLY_DEMISE_1,Deadly Demise 1,,[DEADLY DEMISE 1],CORE: Deadly Demise 1,[COMMAND] [MOVE] [SHOOT] [MELEE] [NO DESCRIPTION],
 DEADLY_DEMISE_D3,Deadly Demise D3,,[DEADLY DEMISE D3],CORE: Deadly Demise D3,[COMMAND] [MOVE] [SHOOT] [MELEE],
 DREAD_ARD,Dread ’Ard,,[INCOMING -1 D],Attacks targeting this model have -1 damage,"SHOOT, MELEE, [INCOMING -1 D]",1
 FIRING_DECK_12,Firing Deck 12,,[FIRING DECK 12],CORE: Firing Deck 12,[SHOOT],
