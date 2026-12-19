@@ -132,9 +132,9 @@ MARTIAL EXEMPLAR
 While a friendly ADEPTUS ASTARTES unit is within 6"" of this unit, the melee attacks of that unit can re-roll hit rolls of 1 and re-roll wound rolls of 1.
 
 NO HIDING FROM THE WATCHERS
-While a friendly ADEPTUS ASTARTES unit is within 6"" of this unit, that unit has Feel No Pain 5+ against psychic attacks and mortal wounds.",[OTHER] [COMMAND] [MOVE] [SHOOT] [MELEE],
+While a friendly ADEPTUS ASTARTES unit is within 6"" of this unit, that unit has Feel No Pain 5+ against psychic attacks and mortal wounds.",[OTHER] [COMMAND] [MOVE] [SHOOT] [MELEE] [FNP 5+],
 PRIORITY_OBJECTIVE_IDENTIFIED,Priority Target Identified,,"COMMAND — Select visible terrain; enemies within it have +3"" detection range until end of turn.","Once per battle, per unit — In your Command phase, you can use this ability. If you do, select one visible terrain feature. That terrain feature is Identified until the end of the turn. While an enemy unit is within an identified terrain feature, that enemy unit has +3"" detection range.",[DEFAULT OFF] [COMMAND],
-PSYCHIC_HOOD,Psychic Hood,,FNP 4+ against psychic attacks.,This unit has Feel No Pain 4+ against psychic attacks.,"SHOOT, MELEE",
+PSYCHIC_HOOD,Psychic Hood,,FNP 4+ against psychic attacks.,This unit has Feel No Pain 4+ against psychic attacks.,"SHOOT, MELEE [FNP 4+]",
 PURGATION_RUN,Purgation Run,,"After shooting: move up to D6""; cannot charge","In your Shooting phase, after this unit has shot, it can make a Normal move of up to D6"". If it does, until the end of the turn, this unit is not eligible to declare a charge.",[DEFAULT OFF] [SHOOT],
 RAVENWING_COMMAND_SQUAD_WARGEAR,Ravenwing Command Squad - Wargear,,"Champion, Apothecary & Ancient x3 Plasma Talons. 
 Enhancements, if any, added to Champion.","UNIT COMPOSITION
@@ -363,7 +363,7 @@ Every Victrix Honour Guard is equipped with: 1 Master-crafted Bolt Carbine; 1 Ma
 
 Keywords — All Models: INFANTRY; IMPERIUM; TACTICUS. Chapter Ancient: ANCIENT; EPIC HERO. Chapter Champion: CHAMPION; EPIC HERO. Faction Keywords: ADEPTUS ASTARTES; ULTRAMARINES.",[HIDDEN],0
 KAIUS_KONORIUS_SUPPORT,Support,,Support,,[COMMAND] [MOVE] [SHOOT] [MELEE],1
-KAIUS_KONORIUS_VETERAN_BODYGUARD,Veteran Bodyguard,,ATTACHED: Other CHARACTER models gain FNP 4+,"While this model is attached to a unit, other CHARACTER models in this unit have FNP 4+.","SHOOT, MELEE [DEFAULT OFF]",1
+KAIUS_KONORIUS_VETERAN_BODYGUARD,Veteran Bodyguard,,ATTACHED: Other CHARACTER models gain FNP 4+,"While this model is attached to a unit, other CHARACTER models in this unit have FNP 4+.","SHOOT, MELEE [DEFAULT OFF] [FNP 4+]",1
 KAIUS_KONORIUS_CALGARS_CHAMPION,Calgar’s Champion,,Vs CHARACTER: RE-ROLL HIT 1S / WOUND 1S [RE-ROLL 1S TO HIT] [RE-ROLL 1S TO WOUND] [RE-ROLL 1S TO HIT] [RE-ROLL 1S TO WOUND],"This model’s attacks that target a CHARACTER unit can:
 • Re-roll hit rolls of 1.
 • Re-roll wound rolls of 1.",[ACTIVE] [SHOOT] [MELEE] [WEAPONS] [RE-ROLL 1S TO HIT] [RE-ROLL 1S TO WOUND] [DEFAULT OFF],0
@@ -434,7 +434,7 @@ Equipped: 1 Heavy Bolt Pistol; 1 Master-crafted Power Weapon; 1 Twin Bolt Rifle"
 This model is equipped with: 1 Heavy Bolt Pistol; 1 Master-crafted Power Weapon; 1 Twin Bolt Rifle.",[HIDDEN],0
 DEMI_COMPANY_COMMANDER,Demi-company Commander,,CAPTAIN uses Strategic Acumen — selected combat doctrine active for this unit until next COMMAND.,"Once per turn, per unit — When a friendly CAPTAIN unit uses its Strategic Acumen ability, you can use this ability. If you do, the selected combat doctrine is active for this unit until the start of your next Command phase.",[DEFAULT OFF] [COMMAND],
 SPIRITUAL_LEADER,Spiritual Leader,,"Once per battle round — any phase start, friendly battle-shocked ADEPTUS ASTARTES within 6"" is no longer battle-shocked.","Once per battle round, per unit — At the start of any phase, you can select one friendly battle-shocked ADEPTUS ASTARTES unit within 6"" of this model. That unit is no longer battle-shocked.",[DEFAULT OFF] [COMMAND] [MOVE] [SHOOT] [MELEE],
-ZEALOUS_FORTITUDE,Zealous Fortitude,,FNP 4+ against mortal wounds.,This unit has Feel No Pain 4+ against mortal wounds.,"SHOOT, MELEE",
+ZEALOUS_FORTITUDE,Zealous Fortitude,,FNP 4+ against mortal wounds.,This unit has Feel No Pain 4+ against mortal wounds.,"SHOOT, MELEE [FNP 4+]",
 LIBRARIAN_PSYKER_LEVEL_1,Librarian,,Psyker level 1 — use this unit’s Psychic Abilities.,This model has the psychic abilities listed in the Psychic Abilities section.,[COMMAND] [MOVE] [SHOOT] [MELEE],
 FORCE_DOME_PSYCHIC,Force Dome,,MOVEMENT psychic roll — on 1 battle-shocked; otherwise 4+ InvS until start of next turn.,"Psychic level 1 — In your Movement phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. On a 1, this unit is battle-shocked. Otherwise, this unit has 4+ InvS until the start of your next turn.",[STATS] [ACTIVE] [INVULNERABLE SAVE 4+] [DEFAULT OFF] [MOVE] [SHOOT] [MELEE],
 SOUL_SIGHT_PSYCHIC,Soul Sight,,SHOOTING psychic roll — on 1 battle-shocked; otherwise select visible enemy; RANGE attacks vs it [IGNORES COVER].,"Psychic level 1 — In your Shooting phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. On a 1, this unit is battle-shocked. Otherwise, select one visible enemy unit. Ranged attacks that target that enemy unit have Ignores Cover.",[SHOOT] [WEAPONS] [ACTIVE] [IGNORES COVER] [DEFAULT OFF],
