@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/universal/Tag_Definitions.csv","id_column":"Tag_ID","row_id":"MECHANIC_DEVASTATING_WOUNDS","column":"Short_Tag","value":"DEV WOUNDS"},{"file":"data/orks/Weapon_Abilities.csv","id_column":"Weapon_ID","row_id":"ALL","column":"Ability_Type","mode":"replace_text","from":"Dev Wounds","to":"DEV WOUNDS"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Unit_Profiles.csv","id_column":"Unit_ID","row_id":"GHAZGHKULL_THRAKA","column":"Keywords","mode":"replace_regex_in_row","pattern":"(?is)\\A(?!.*\\bGHAZGHKULL THRAKA\\b)(.+?)\\s*\\Z","to":"\\1, GHAZGHKULL THRAKA"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
