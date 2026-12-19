@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/universal/Tag_Definitions.csv","id_column":"Tag_ID","row_id":"DISPLAY_SPELLING_BATTLE_SHOCK","mode":"insert","sets":{"Category":"Display Spelling","Display_Tag":"Battleshock","Short_Tag":"Battle-shock","Editable":"FALSE","Sort_Order":9900}},{"file":"data/universal/Tag_Definitions.csv","id_column":"Tag_ID","row_id":"DISPLAY_DAMAGED_HIT","mode":"insert","sets":{"Category":"Ability Prefix","Display_Tag":"-1 To Hit while at","Short_Tag":"-1 To Hit (Damaged)","Editable":"FALSE","Sort_Order":9901}}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/nids/Stratagems.csv","id_column":"Short_Description","row_id":"[SUSTAINED HITS 1] Ignore cover on arrival","column":"Short_Description","value":"[SUSTAINED HITS 1] & [IGNORES COVER] on arrival"},{"file":"data/nids/Abilities.csv","id_column":"Short_Description","row_id":"[6++] Friendly units within 6\"","column":"Short_Description","value":"[6++ AURA] within 6\""}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
