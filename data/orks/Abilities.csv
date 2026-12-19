@@ -81,7 +81,7 @@ Shokk Attack Engine: In your Command phase, if this unit is unengaged, you can u
 
 Pulse Jet: Each time this unit Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6"" to the Move characteristic of models in this unit and models in this unit can move through models and terrain features.",[+6 M”] [DEFAULT OFF] [COMMAND] [MOVE] [MELEE],
 THUNDERING_STAMPEDE,Thundering Stampede,,"[+1 CHARGE] BEAST SNAGGA within 6""","Thundering Stampede (Aura): Friendly BEAST SNAGGA units within 6"" of this unit have +1 to charge rolls.",MELEE,
-TRANSPORT_BATTLEWAGON,Transport 22,,"[TRANSPORT 22] ORKS INFANTRY, Mega/Jump = 2, Ghaz = 4",Transport: This model has a transport capacity of 22 ORKS INFANTRY models. Each MEGA ARMOUR / JUMP PACK model takes up the space of 2 models. Each GHAZGHKULL THRAKA model takes up the space of 4 models.,,
+TRANSPORT_BATTLEWAGON,Transport 22,,"[TRANSPORT 22] ORKS INFANTRY, Mega/Jump = 2, Ghaz = 4",Transport: This model has a transport capacity of 22 ORKS INFANTRY models. Each MEGA ARMOUR / JUMP PACK model takes up the space of 2 models. Each GHAZGHKULL THRAKA model takes up the space of 4 models.,[NO DESCRIPTION],
 TRANSPORT_GUNWAGON,Transport 12,,"[TRANSPORT 12] ORKS INFANTRY, Mega/Jump = 2, Ghaz = 4",Transport: This model has a transport capacity of 12 ORKS INFANTRY models. Each MEGA ARMOUR / JUMP PACK model takes up the space of 2 models. Each GHAZGHKULL THRAKA model takes up the space of 4 models.,,
 TRANSPORT_KILL_RIG,Transport 12,,[TRANSPORT 12] BEAST SNAGGA INFANTRY,Transport: This model has a transport capacity of 12 BEAST SNAGGA INFANTRY models.,,
 TRANSPORT_STOMPA,Transport 22,,"[TRANSPORT 22] ORKS INFANTRY, Mega/Jump = 2, Ghaz = 4",This model has a transport capacity of 22 ORKS INFANTRY models. Each MEGA ARMOUR / JUMP PACK model takes up the space of 2 models. Each GHAZGHKULL THRAKA model takes up the space of 4 models.,,
@@ -174,7 +174,7 @@ The Biker Nob is equipped with: 1 Kustom Choppa; 1 Dual Kombi-rokkit. Every Warb
 DAMAGED_1_6,Damaged 1-6,,[-1 TO HIT] At 1–6 wounds,CORE: Damaged 1-6,[ACTIVE] [SHOOT] [MELEE] [WEAPONS] [-1 TO HIT] [DEFAULT OFF],0
 DA_GRAND_WARLORDS_LADZ,Da Grand Warlord’s Ladz,,"[LONE OP] Within 3"" of other friendly ORKS INFANTRY","While this unit is within 3"" of another friendly ORKS INFANTRY unit, this unit has Lone Operative.","[SHOOT] [LONE OP 3""] [DEFAULT OFF]",
 DEADLY_DEMISE_2D6,Deadly Demise 2D6,,"[DEADLY DEMISE 2D6] On a 6, deal 2D6 MW within 6""",CORE: Deadly Demise 2D6,[COMMAND] [MOVE] [SHOOT] [MELEE],
-DEADLY_DEMISE_D6,Deadly Demise D6,,"[DEADLY DEMISE D6] On a 6, deal D6 MW within 6""",CORE: Deadly Demise D6,[COMMAND] [MOVE] [SHOOT] [MELEE],
+DEADLY_DEMISE_D6,Deadly Demise D6,,"[DEADLY DEMISE D6] On a 6, deal D6 MW within 6""",CORE: Deadly Demise D6,[MOVE] [SHOOT] [MELEE] [NO DESCRIPTION],
 DEEP_STRIKE,Deep Strike,,[DEEP STRIKE],CORE: Deep Strike,[DEEP STRIKE] [COMMAND] [MOVE],1
 DOWNTRODDEN,Downtrodden,,[TRANSPORT] 2 Gretchin count as 1 space,"For the purposes of transport capacity, each 2 Gretchin models (rounding up) take up the space of 1 model.",[MOVE],
 FINDER_KEEPERZ,Finder Keeperz,,[+1 AP] Ranged if shooter or target on objective,"In your Shooting phase, if any of the following apply, this unit’s ranged attacks have +1 AP.
