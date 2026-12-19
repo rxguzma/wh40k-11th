@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Army_Rules.csv","id_column":"Rule_Name","row_id":"DA BOSS","column":"Tags","mode":"replace_regex_in_row","pattern":"(?is)\\A(.*?)(?:\\s*\\[NO DESCRIPTION\\])?\\s*\\Z","to":"\\1 [NO DESCRIPTION]"},{"file":"data/orks/Abilities.csv","id_column":"Ability Name","row_id":"Transport 22","column":"Tags","mode":"replace_regex_in_row","pattern":"(?is)\\A(.*?)(?:\\s*\\[NO DESCRIPTION\\])?\\s*\\Z","to":"\\1 [NO DESCRIPTION]"},{"file":"data/universal/Universal_Abilities.csv","id_column":"Ability Name","row_id":"Deadly Demise D6","column":"Tags","mode":"replace_regex_in_row","pattern":"(?is)\\A((?:(?!\\[COMMAND\\]).)*?)(?:\\[COMMAND\\])?(.*?)\\Z","to":"\\1\\2 [MOVE] [SHOOT] [FIGHT] [NO DESCRIPTION]"},{"file":"data/orks/Army_Rules.csv","id_column":"Rule_Name","row_id":"DA BOSS","column":"Short_Description","value":"[+1 CP (Warlord)]"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Army_Rules.csv","id_column":"Army_Rule_ID","row_id":"orks_army_rule_da_boss","column":"Tags","value":"[COMMAND] [+1 CP] [GRANT\u003a WARLORD] [TARGET\u003a WARLORD] [NO DESCRIPTION]"},{"file":"data/orks/Army_Rules.csv","id_column":"Army_Rule_ID","row_id":"orks_army_rule_da_boss","column":"Short_Description","value":"[+1 CP (Warlord)]"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"TRANSPORT_BATTLEWAGON","column":"Tags","value":"[NO DESCRIPTION]"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"DEADLY_DEMISE_D6","column":"Tags","value":"[MOVE] [SHOOT] [MELEE] [NO DESCRIPTION]"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
