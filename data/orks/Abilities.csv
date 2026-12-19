@@ -43,7 +43,7 @@ MORE_DAKKA_riled_up,"More Dakka
 - If this unit is RILED UP, [SUSTAINED HITS 1]",[UNIT] [ACTIVE] [SHOOT] [WEAPONS] [SUSTAINED HITS 1] [RILED UP],0
 ONE_LAST_KILL,One Last Kill,,[FIGHT ON DEATH 2+].,"In the Fight phase, when this model is destroyed, if this unit has not been selected to fight this phase, roll one D6:
 - On a 2+, do not remove this model from the battlefield. When this unit has fought, or at the end of the phase (whichever comes first), this model is removed from the battlefield.","MELEE, [FIGHT ON DEATH 2+] [DEFAULT OFF]",
-PROPHET_OF_DA_GREAT_WAAAGH,Ghaz,,"AURA: ORKS within 6"" — MELEE [+1 TO HIT] [+1 TO WOUND]","While a friendly ORKS unit is within 6"" of this unit, that unit’s melee attacks have:
+PROPHET_OF_DA_GREAT_WAAAGH,Prophet of da Great Waaagh!,,"AURA: ORKS within 6"" — MELEE [+1 TO HIT] [+1 TO WOUND]","While a friendly ORKS unit is within 6"" of this unit, that unit’s melee attacks have:
 - +1 to hit rolls
 - +1 to wound rolls","[ROSTER_ALL]
 [ACTIVE]
@@ -61,9 +61,9 @@ SHOKK_BOOSTA,Shokk-boosta,,[UNIT] ADVANCE: [ADVANCE 6]; move through models; Haz
 - This unit can change that advance roll to a 6.
 - This unit can move through all types of model.
 - When this unit ends that advance move, make a hazard roll for each model in this unit.",[ADVANCE 6] [UNIT] [DEFAULT OFF] [MOVE],0
-SOMETHIN_TO_PROVE,Big Boss,,[UNIT] MELEE [+1 TO HIT],This unit's melee attacks have +1 to hit rolls.,[UNIT] [ACTIVE] [MELEE] [WEAPONS] [+1 TO HIT] [PERSISTENT],1
-SUPER_RUNTS,Zod,,[UNIT] [RILED UP]. Scavenged Shivs [+1 A] [+1 WS] [+1 S],"- This unit is RILED UP.
-- This unit's Scavenged Shivs weapons have +1 A, WS and S.",[UNIT] [WEAPONS] [GRANT STATUS: RILED_UP] [+1 A (Scavenged Shivs)] [+1 WS (Scavenged Shivs)] [+1 S (Scavenged Shivs)] [MELEE],1
+SOMETHIN_TO_PROVE,Somethin’ to Prove,,[UNIT] MELEE [+1 TO HIT],This unit's melee attacks have +1 to hit rolls.,[UNIT] [ACTIVE] [MELEE] [WEAPONS] [+1 To Hit (Big Boss)] [PERSISTENT],1
+SUPER_RUNTS,Super Runts,,[UNIT] [RILED UP]. Scavenged Shivs [+1 A] [+1 WS] [+1 S],"- This unit is RILED UP.
+- This unit's Scavenged Shivs weapons have +1 A, WS and S.",[UNIT] [WEAPONS] [GRANT STATUS: RILED_UP] [+1 A (Zod)] [+1 WS (Zod)] [+1 S (Zod)] [MELEE],1
 SUPPORT_BANNERNOB,Support: Bannernob,,"Can Support: BOYZ, NOBZ",Support: This model can be attached to the following units: Boyz; Breaka Boyz; Burna Boyz; Flash Gitz; Lootas; Nobz; Tankbustas.,[HIDDEN],
 SUPPORT_PAINBOY,Support: Painboy,,"Can attach to Boyz, Breaka Boyz, Flash Gitz, Nobz, or Tankbustas",Support: This model can be attached to the following units: Boyz; Breaka Boyz; Flash Gitz; Nobz; Tankbustas.,[HIDDEN],
 THIEVIN_SCAVENGERS,Thievin’ Scavengers,,"End of MOVE

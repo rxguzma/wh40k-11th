@@ -160,3 +160,7 @@ BLAST_3_RANGE,BLAST 3,Range - Weapon Rules,Adds 3 Ranged attacks per 5 target mo
 BLAST_4_RANGE,BLAST 4,Range - Weapon Rules,Adds 4 Ranged attacks per 5 target models.,TRUE,WEAPON_STAT,RANGE,A,ADD_PER_COUNT,4/4,6304,,,,,,,,,,,
 CLEAVE_4_MELEE,CLEAVE 4,Melee - Weapon Rules,Adds 4 Melee attacks per 5 target models.,TRUE,WEAPON_STAT,MELEE,A,ADD_PER_COUNT,4/4,6404,,,,,,,,,,,
 GHAZ_HIT_AND_WOUND,+1 To Hit & Wound (Ghaz),Melee - Combat Modifiers,Add 1 to melee hit rolls and wound rolls.,TRUE,ROLL_MODIFIER,MELEE,HIT,ADD,1,965,,,,,,,,,,,
+BIG_BOSS_PLUS_1_TO_HIT,+1 To Hit (Big Boss),Combat Modifiers,Improves Hit rolls by 1 when routed by the owning Ability controls.,TRUE,ROLL_MODIFIER,,HIT,IMPROVE,1,201,,,,,,,,,,,
+ZOD_SHIVS_PLUS_1_A,+1 A (Zod),Weapon Stats,Applies to the explicitly identified canonical weapon only.,TRUE,WEAPON_STAT,WEAPON:SCAVENGED_SHIVS,A,ADD,1,800,,,,,,,,,,,
+ZOD_SHIVS_PLUS_1_WS,+1 WS (Zod),Weapon Stats,Applies to the explicitly identified canonical weapon only.,TRUE,WEAPON_STAT,WEAPON:SCAVENGED_SHIVS,WS,IMPROVE,1,800,,,,,,,,,,,
+ZOD_SHIVS_PLUS_1_S,+1 S (Zod),Weapon Stats,Applies to the explicitly identified canonical weapon only.,TRUE,WEAPON_STAT,WEAPON:SCAVENGED_SHIVS,S,ADD,1,800,,,,,,,,,,,
