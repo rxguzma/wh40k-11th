@@ -195,3 +195,4 @@ RILED_UP_ASSAULT,Assault (Riled Up),Range - Weapon Rules,The affected ranged wea
 RILED_UP_ADVANCE_AND_CHARGE,Advance & Charge (Riled Up),Movement Rules,The affected unit can declare a charge in a turn in which it Advanced while this rule is active.,TRUE,,,,,,822,,,,,,,,,,,,
 DISPLAY_SPELLING_BATTLE_SHOCK,Battleshock,Display Spelling,,FALSE,,,,,,9900,,,,,,,,,,,,Battle-shock
 DISPLAY_DAMAGED_HIT,-1 To Hit while at,Ability Prefix,,FALSE,,,,,,9901,,,,,,,,,,,,-1 To Hit (Damaged)
+DAMAGED_MINUS_1_TO_HIT,-1 To Hit (Damaged),Combat Modifiers,Worsens Hit rolls by 1 when routed by the owning Ability controls.,TRUE,ROLL_MODIFIER,,HIT,WORSEN,1,207,,,,,,,,,,,,
