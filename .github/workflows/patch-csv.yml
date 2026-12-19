@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Stratagems.csv","id_column":"Stratagem_Name","row_id":"MOB MENTALITY","column":"Short_Description","value":"[PASS BATTLE-SHOCK] 13+ INFANTRY picks another unit within 12\""},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"FIRING_DECK_11","column":"Tags","mode":"replace_regex_in_row","pattern":"(?is)\\A(.*?)(?:\\s*\\[NO DESCRIPTION\\])?\\s*\\Z","to":"\\1 [NO DESCRIPTION]"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"DEADLY_DEMISE_1","column":"Tags","mode":"replace_regex_in_row","pattern":"(?is)\\A(.*?)(?:\\s*\\[NO DESCRIPTION\\])?\\s*\\Z","to":"\\1 [NO DESCRIPTION]"},{"file":"data/universal/Universal_Abilities.csv","id_column":"Ability_ID","row_id":"DAMAGED_1_6","column":"Short_Description","mode":"replace_text","from":"-1 to Hit while at","to":"-1 To Hit while at"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/universal/Tag_Definitions.csv","id_column":"Tag_ID","row_id":"DISPLAY_SPELLING_BATTLE_SHOCK","mode":"insert","sets":{"Category":"Display Spelling","Display_Tag":"Battleshock","Short_Tag":"Battle-shock","Editable":"FALSE","Sort_Order":9900}},{"file":"data/universal/Tag_Definitions.csv","id_column":"Tag_ID","row_id":"DISPLAY_DAMAGED_HIT","mode":"insert","sets":{"Category":"Ability Prefix","Display_Tag":"-1 To Hit while at","Short_Tag":"-1 To Hit (Damaged)","Editable":"FALSE","Sort_Order":9901}}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
