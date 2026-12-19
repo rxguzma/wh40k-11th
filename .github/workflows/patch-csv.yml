@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"SOMETHIN_TO_PROVE","column":"Tags","mode":"replace_regex_in_row","pattern":"\\Z","to":" [PERSISTENT]"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"SOMETHIN_TO_PROVE","column":"Default_Active","value":"1"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Detachment_Definitions.csv","id_column":"Rule_Name","row_id":"Mob-Handed Brutality (All Infantry)","column":"Tags","mode":"replace_regex_in_row","pattern":"\\Z","to":" [EXCLUDE GROUP:\u0020BOYZ]"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
