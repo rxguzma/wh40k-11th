@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/nids/Detachment_Definitions.csv","id_column":"Rule_ID","row_id":"subterranean_surprise_assault_reroll","mode":"delete"},{"file":"data/nids/Detachment_Definitions.csv","id_column":"Rule_ID","row_id":"subterranean_surprise_assault_place","mode":"delete"},{"file":"data/nids/Detachment_Definitions.csv","id_column":"Rule_ID","row_id":"subterranean_surprise_assault_arrival","mode":"delete"},{"file":"data/nids/Detachment_Definitions.csv","id_column":"Rule_ID","row_id":"subterranean_surprise_assault_remove","mode":"delete"},{"file":"data/nids/Detachment_Definitions.csv","id_column":"Detachment_ID","row_id":"tyranids_subterranean_assault","sets":{"Effect_IDs":"","Tags":"[RE-ROLL 1S TO HIT] [RE-ROLL 1S TO HIT] [MOVE] [SHOOT] [MELEE]","Short_Description":"[RE-ROLL 1S TO HIT] Burrowers create tunnels for closer arrivals"}}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/nids/Detachment_Definitions.csv","id_column":"Detachment_ID","row_id":"tyranids_subterranean_assault","column":"Short_Description","value":"[RE-ROLL 1S TO HIT] Tunnel arrivals wholly within 9\", beyond 6\" from enemies"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
