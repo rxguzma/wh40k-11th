@@ -26,7 +26,7 @@ LEADER_DEFFKILLA_WARTRIKE,Leader: Deffkilla Wartrike,,[CAN LEAD] WARBIKERS,LEADE
 LEADER_WARBOSS,Leader: Warboss,,"[CAN LEAD] BOYZ, BREAKA BOYZ, NOBZ","LEADER: BOYZ, BREAKA BOYZ, NOBZ",[HIDDEN],
 LEADER_WARBOSS_IN_MEGA_ARMOUR,Leader: Warboss in Mega Armour,,[CAN LEAD] MEGANOBZ,LEADER: MEGANOBZ,[HIDDEN],
 LEADER_ZODGROD_WORTSNAGGA,Leader: Zodgrod Wortsnagga,,[CAN LEAD] GRETCHIN,LEADER: GRETCHIN,[HIDDEN],
-MIGHT_IS_RIGHT,Might is Right,,[+3 A] [+2 S] Melee after charging,"If this model made a charge move this turn, this model's melee attacks have:
+MIGHT_IS_RIGHT,Might is Right,,"[+3 A, +2 S] Melee after charging","If this model made a charge move this turn, this model's melee attacks have:
 - +3 A
 - +2 S",[MELEE] [WEAPONS] [ACTIVE] [+3 A] [+2 S] [DEFAULT OFF],0
 MORE_DAKKA,More Dakka,"MORE_DAKKA_normal, MORE_DAKKA_riled_up","[IGNORES COVER] Ranged, [SUSTAINED HITS 1] while RILED UP","This unit's ranged attacks have:
@@ -41,7 +41,7 @@ MORE_DAKKA_riled_up,"More Dakka
 - If this unit is RILED UP, [SUSTAINED HITS 1]",[UNIT] [ACTIVE] [SHOOT] [WEAPONS] [Sustained Hits 1 (Big Mek)] [RILED UP],0
 ONE_LAST_KILL,One Last Kill,,[FIGHT ON DEATH 2+],"In the Fight phase, when this model is destroyed, if this unit has not been selected to fight this phase, roll one D6:
 - On a 2+, do not remove this model from the battlefield. When this unit has fought, or at the end of the phase (whichever comes first), this model is removed from the battlefield.","MELEE, [FIGHT ON DEATH 2+] [DEFAULT OFF]",
-PROPHET_OF_DA_GREAT_WAAAGH,Prophet of da Great Waaagh!,,"[+1 TO HIT] [+1 TO WOUND] Melee, ORKS within 6""","While a friendly ORKS unit is within 6"" of this unit, that unit’s melee attacks have:
+PROPHET_OF_DA_GREAT_WAAAGH,Prophet of da Great Waaagh!,,"[+1 TO HIT & WOUND] ORKS melee within 6""","While a friendly ORKS unit is within 6"" of this unit, that unit’s melee attacks have:
 - +1 to hit rolls
 - +1 to wound rolls","[ACTIVE]
 [WEAPONS]
@@ -58,7 +58,7 @@ SHOKK_BOOSTA,Shokk-boosta,,[ADVANCE 6] [MOVE THROUGH MODELS] Hazard per model,"I
 - This unit can move through all types of model.
 - When this unit ends that advance move, make a hazard roll for each model in this unit.",[ADVANCE 6] [UNIT] [DEFAULT OFF] [MOVE],0
 SOMETHIN_TO_PROVE,Somethin’ to Prove,,[+1 TO HIT] Melee,This unit's melee attacks have +1 to hit rolls.,[UNIT] [ACTIVE] [MELEE] [WEAPONS] [+1 To Hit (Big Boss)] [PERSISTENT],1
-SUPER_RUNTS,Super Runts,,"[+1 A] [+1 WS] [+1 S] Scavenged Shivs, [RILED UP]","- This unit is RILED UP.
+SUPER_RUNTS,Super Runts,,"[+1 A/WS/S] Scavenged Shivs, Riled Up","- This unit is RILED UP.
 - This unit's Scavenged Shivs weapons have +1 A, WS and S.",[UNIT] [WEAPONS] [GRANT STATUS: RILED_UP] [+1 A (Zod)] [+1 WS (Zod)] [+1 S (Zod)] [MELEE],1
 SUPPORT_BANNERNOB,Support: Bannernob,,"[CAN SUPPORT] BOYZ, NOBZ",Support: This model can be attached to the following units: Boyz; Breaka Boyz; Burna Boyz; Flash Gitz; Lootas; Nobz; Tankbustas.,[HIDDEN],
 SUPPORT_PAINBOY,Support: Painboy,,"[CAN SUPPORT] BOYZ, BREAKA BOYZ, FLASH GITZ, NOBZ, TANKBUSTAS",Support: This model can be attached to the following units: Boyz; Breaka Boyz; Flash Gitz; Nobz; Tankbustas.,[HIDDEN],
@@ -176,17 +176,17 @@ FIRING_DECK_11,Firing Deck 11,,[FIRING DECK 11],CORE: Firing Deck 11,[SHOOT],
 FOUND_EM,Found ’Em!,,"[+3"" DETECTION RANGE] One enemy within 12"" until end of turn","In your Movement phase, you can select one enemy unit within 12"" of this unit. That unit has +3"" detection range until the end of the turn.
 Place one Accusatory Grot token next to that enemy unit to remind you.",[DEFAULT OFF] [MOVE],
 GET_OUT_DA_WAY,Get Out da Way!,,"[MOVE THROUGH MODELS] Charge, excluding MONSTER / VEHICLE","While making a charge move, this unit can move through models (excluding MONSTER / VEHICLE models).",[MELEE] [MOVE THROUGH MODELS],0
-HIGH_SPEED_CARNAGE,High-speed Carnage,,[+1 S] [+1 D] Melee after charging,"If this unit made a charge move this turn, this unit’s melee attacks have +1S and +1D.",[ACTIVE] [MELEE] [WEAPONS] [+1 S] [+1 D] [DEFAULT OFF],0
+HIGH_SPEED_CARNAGE,High-speed Carnage,,[+1 S/D] Melee after charging,"If this unit made a charge move this turn, this unit’s melee attacks have +1S and +1D.",[ACTIVE] [MELEE] [WEAPONS] [+1 S] [+1 D] [DEFAULT OFF],0
 IDOL_OF_BELLIGERENCE,Idol of Belligerence,,[RILED UP] Disembarking units,"In your Movement phase, when a unit embarked within this unit is selected to make a disembark move, that unit is RILED UP until the start of your next turn.",[DEFAULT OFF] [MOVE],
 INFILTRATORS,Infiltrators,,[INFILTRATORS],CORE: Infiltrators,[INFILTRATORS] [COMMAND] [MOVE],1
 MAKARI_HOIST_DAT_BANNER,"Makari, Hoist Dat Banner!",,"[RILED UP] Pick units equal to round number, once/battle","Makari, Hoist Dat Banner! (Once per battle, per army): In your Movement phase, you can select a number of friendly ORKS units equal to or less than the current battle round number. Those units are RILED UP until the start of your next turn. Place one Makari token next to the unit, removing it after this ability is used.",[ONCE PER GAME] [MOVE],
 MOBBED,Mobbed,,"[ENEMY -1 BATTLE-SHOCK] Engaged MONSTER / VEHICLE after charge, -2 if 13+ models","When this unit ends a charge move, each enemy MONSTER / VEHICLE unit engaged with this unit makes a battle-shock roll:
 - With -1 to that battle-shock roll
 - Or with -2 to that battle-shock roll if this unit has 13+ models.",[MELEE] [ENEMY -1 BATTLE-SHOCK] [ENEMY -2 BATTLE-SHOCK] [DEFAULT OFF],
-MOBILE_FORTRESS,Mobile Fortress,,[INCOMING -1 D] Ranged,Ranged attacks that target this unit have -1 D.,[INCOMING RANGE -1 D] [SHOOT],1
+MOBILE_FORTRESS,Mobile Fortress,,[INCOMING -1 D] Ranged attacks,Ranged attacks that target this unit have -1 D.,[INCOMING RANGE -1 D] [SHOOT],1
 NOWHERE_TO_HIDE,Nowhere to Hide,,[+1 TO HIT] Vs HIDDEN targets,This unit’s attacks that target a hidden unit have +1 to hit rolls.,[ACTIVE] [SHOOT] [MELEE] [WEAPONS] [+1 TO HIT] [DEFAULT OFF],0
 ROKKIT_BARRAGE,Rokkit Barrage,,[ENEMY -1 BATTLE-SHOCK] One enemy hit must test after shooting,"In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. That unit makes a battle-shock roll, with -1 to that battle-shock roll.",SHOOT [DEFAULT OFF],
-ROKKIT_CHARGE,Rokkit Charge,,[+1 A] [+1 S] [HAZARDOUS] Optional melee boost after charging,"When this unit is selected to fight, if this unit made a charge move this turn, you can use this ability. If you do, this unit’s melee attacks have:
+ROKKIT_CHARGE,Rokkit Charge,,[+1 A/S] Optional Hazardous melee after charging,"When this unit is selected to fight, if this unit made a charge move this turn, you can use this ability. If you do, this unit’s melee attacks have:
 - +1 A and S
 - [HAZARDOUS]",[ACTIVE] [MELEE] [WEAPONS] [+1 A] [+1 S] [HAZARDOUS] [DEFAULT OFF],0
 SPEEDNOB_SUPPORT,Speednob Support,,"[LONE OP] Within 3"" of friendly SPEED FREEKS except WARTRAKK","While each model in this unit is within 3"" of a friendly SPEED FREEKS unit (excluding WARTRAKK models), this unit has Lone Operative.","[SHOOT] [LONE OP 3""] [DEFAULT OFF]",
@@ -228,7 +228,7 @@ DREAD_ARD,Dread ’Ard,,[INCOMING -1 D],Attacks targeting this model have -1 dam
 FIRING_DECK_12,Firing Deck 12,,[FIRING DECK 12],CORE: Firing Deck 12,[SHOOT],
 FULLY_LOADED_BUTCHERY,Fully Loaded Butchery,,"[+2 A] Butcha Boyz per embarked model, max +22 A",This unit’s Butcha Boyz weapon has +2 A for each model embarked within this unit (to a maximum of +22 A),[MELEE] [WEAPONS] [ACTIVE] [+2 A PER EMBARKED MODEL (Butcha Boyz)] [DEFAULT OFF],
 GUT_HATCH,Gut Hatch,,[ASSAULT DISEMBARK] After transport’s Normal Move,"In your Movement phase, when this unit ends a normal move, units embarked within this unit can make an assault disembark move (pg 12).",[DEFAULT OFF] [MOVE],
-INTIMIDATING_MOTIVATION,Intimidating Motivation,,"[REMOVE BATTLE-SHOCK] [RILED UP] ORKS within 6"" at start/end of move, once/round","Intimidating Motivation (Once per battle round, per army): In your Movement phase, at the start or end of this unit's move, you can select one friendly ORKS unit within 6"" of this unit. That unit:
+INTIMIDATING_MOTIVATION,Intimidating Motivation,,"[REMOVE BATTLE-SHOCK] Riled Up, ORKS within 6"", once/round","Intimidating Motivation (Once per battle round, per army): In your Movement phase, at the start or end of this unit's move, you can select one friendly ORKS unit within 6"" of this unit. That unit:
 - Is no longer battle-shocked.
 - Is RILED UP until the start of your next turn.",[INTIMIDATING MOTIVATION] [DEFAULT OFF] [MOVE],
 MOBILE_ARSENAL,Mobile Arsenal,,[RE-ROLL 1S TO HIT] Ranged,"In your shooting phase, this units ranged attacks can re-roll hit rolls of 1",[SHOOT] [WEAPONS] [RE-ROLL 1S TO HIT],1
@@ -249,7 +249,7 @@ SUPREME_KUNNIN_riled_up,"Supreme Kunnin’
 TRAMPLASAQUIG_CHARGE,Tramplasaquig Charge,,[-1 CP] Crushing Impact on this unit,"When you target this unit with the Crushing Impact stratagem, that use is -1 CP.",MELEE,
 TRANSPORT_GORK_MORK,Transport 12,,"[TRANSPORT 12] ORKS INFANTRY, Mega/Jump = 2, no Ghaz",Transport: This model has a transport capacity of 12 ORKS INFANTRY models. It cannot transport GHAZGHKULL THRAKA models. Each MEGA ARMOUR / JUMP PACK model takes up the space of 2 models.,,
 TRANSPORT_HUNTA_RIG,Transport 22,,[TRANSPORT 22] BEAST SNAGGA INFANTRY,Transport: This model has a transport capacity of 22 BEAST SNAGGAS INFANTRY models.,,
-DA_JUMP,Da Jump,,"[STRATEGIC RESERVES] [DEEP STRIKE] Psychic 2+, once/round","Da Jump (psychic level 1, once per army, per battle round): In your Movement phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:
+DA_JUMP,Da Jump,,"[DEEP STRIKE] From Strategic Reserves, Psychic 2+, once/round","Da Jump (psychic level 1, once per army, per battle round): In your Movement phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:
 - On a 1, this unit is battle-shocked.
 - Place this unit in strategic reserves.
 - This unit has Deep Strike.",[DEEP STRIKE] [UNIT] [DEFAULT OFF] [MOVE],
@@ -261,7 +261,7 @@ COMPOSITION_WARBOSS,"Unit Composition
 This model is equipped with: 1 Kustom Choppa; 1 Kustom Shoota.
 
 WARGEAR OPTIONS: This model's Kustom Choppa can be replaced with 1 Power Klaw. This model's Kustom Shoota can be replaced with one of the following: 1 Kombi-rokkit; 1 Kombi-skorcha.",[HIDDEN],
-KEEP_HUNTIN,Keep Huntin',,"[REMOVE BATTLE-SHOCK] [RILED UP] BEAST SNAGGA within 6"" at start/end of move, once/round","Keep Huntin' (Once per battle round, per army): In your Movement phase, at the start or end of this unit's move, you can select one friendly BEAST SNAGGA unit within 6"" of this unit. That unit:
+KEEP_HUNTIN,Keep Huntin',,"[REMOVE BATTLE-SHOCK] Riled Up, Beast Snagga within 6"", once/round","Keep Huntin' (Once per battle round, per army): In your Movement phase, at the start or end of this unit's move, you can select one friendly BEAST SNAGGA unit within 6"" of this unit. That unit:
 - Is no longer battle-shocked.
 - Is RILED UP until the start of your next turn.",[KEEP HUNTIN'] [DEFAULT OFF] [MOVE],
 DODGE_DIS,Dodge Dis!,,[+1 TO HIT] Melee and ranged,This unit's attacks have +1 to hit rolls.,[UNIT] [SHOOT] [MELEE] [WEAPONS] [+1 To Hit (Beastboss)] [PERSISTENT],1
@@ -295,10 +295,10 @@ EVEN_MORE_DAKKA,Even More Dakka,,[SUSTAINED HITS 1] Ranged while RILED UP,"If th
 BLITZ_DEM_GITS,Blitz Dem Gits!,,[+6 A] Blitzkannon vs non-MONSTER / VEHICLE,"In your Shooting phase, if this unit's Blitzkannon weapon targets a unit (excluding MONSTER / VEHICLE units), that weapon has +6 A.",[SHOOT] [WEAPONS] [ACTIVE] [+6 A (Blitzkannon)] [DEFAULT OFF],0
 KUSTOM_DAKKA,Kustom Dakka,,[IGNORES COVER] Ranged,This unit's ranged attacks have [IGNORES COVER].,"[SHOOT] [WEAPONS] [Ignores Cover (Mek)]
 [UNIT]",1
-CLEVER_KNOW_WOTZ,Clever Know-wotz,,"[HEAL D3] [+1 TO HIT] VEHICLE within 3"", hit bonus until next Movement","In your Movement phase, at the start or end of this unit's move, you can select one friendly ORKS VEHICLE model (excluding AIRCRAFT / TITANIC models) within 3"" of this model: - That VEHICLE model heals D3 wounds. - That VEHICLE model's attacks have +1 to hit rolls until the start of your next Movement phase.","[MOVE] [SHOOT] [MELEE] [WEAPONS] [+1 To Hit (Mek)]
+CLEVER_KNOW_WOTZ,Clever Know-wotz,,"[+1 TO HIT] Vehicle within 3"" until next Move, heal D3","In your Movement phase, at the start or end of this unit's move, you can select one friendly ORKS VEHICLE model (excluding AIRCRAFT / TITANIC models) within 3"" of this model: - That VEHICLE model heals D3 wounds. - That VEHICLE model's attacks have +1 to hit rolls until the start of your next Movement phase.","[MOVE] [SHOOT] [MELEE] [WEAPONS] [+1 To Hit (Mek)]
 [DEFAULT OFF]
 [UNIT]",
-GET_BACK_IN_DA_RACE,Get Back in da Race,,"[REMOVE BATTLE-SHOCK] [RILED UP] SPEED FREEKS within 6"", once/round","Get Back in da Race (Once per battle round, per army): In your Movement phase, at the start or end of this unit's move, you can select one friendly SPEED FREEKS unit within 6"" of this unit. That unit (and any units embarked within that unit):
+GET_BACK_IN_DA_RACE,Get Back in da Race,,"[REMOVE BATTLE-SHOCK] Riled Up, Speed Freeks within 6"" and passengers, once/round","Get Back in da Race (Once per battle round, per army): In your Movement phase, at the start or end of this unit's move, you can select one friendly SPEED FREEKS unit within 6"" of this unit. That unit (and any units embarked within that unit):
 - Is no longer battle-shocked.
 - Is RILED UP until the start of your next turn.",[DEFAULT OFF] [MOVE],
 FUEL_MIXA_GROB,Fuel-mixa Grob,,[+1 ADVANCE],This unit has +1 to advance rolls.,[UNIT] [ACTIVE] [STATS] [+1 M”] [MOVE],0
@@ -365,8 +365,8 @@ COMPOSITION_BURNA_BOMMER,"Unit Composition
 This model is equipped with: 1 Armoured Impact; 1 Dual Big Shoota; 1 Dual Supa-shoota.
 
 WARGEAR OPTIONS: This model can be equipped with 1 Skorcha Missile Rack.",[HIDDEN],
-DAMAGED_4,Damaged 4,,[DAMAGED 4],CORE: Damaged 4,[ACTIVE] [SHOOT] [MELEE] [WEAPONS] [-1 TO HIT] [DEFAULT OFF],
-MADCAP_ARTILLERY,Madcap Artillery,,"[TARGET GETS COVER] or [ENEMY -1 LD] or [ENEMY -2"" M] or [GROUNDED] by matching Mek Gun type","In your Shooting phase, when this unit has shot, if all ranged weapons equipped by each Mek Gunz model in this unit are the same, select one enemy unit hit by those attacks. That enemy unit has the ability below that matches that weapon's name until the start of your next turn.
+DAMAGED_4,Damaged 4,,[-1 TO HIT] Damaged 4,CORE: Damaged 4,[ACTIVE] [SHOOT] [MELEE] [WEAPONS] [-1 TO HIT] [DEFAULT OFF],
+MADCAP_ARTILLERY,Madcap Artillery,,"[ENEMY DEBUFF] Matching Mek Gunz grant targets cover, -1 LD, -2"" M or Grounded","In your Shooting phase, when this unit has shot, if all ranged weapons equipped by each Mek Gunz model in this unit are the same, select one enemy unit hit by those attacks. That enemy unit has the ability below that matches that weapon's name until the start of your next turn.
 - Bubblechukka: This unit is wobbled. While a unit is wobbled, if it is attacking, its targets have the benefit of cover against those attacks.
 - Kustom Mega-kannon: This unit is zapped. While a unit is zapped, that unit has -1 Ld.
 - Smasha Gun: This unit is smashed. While a unit is smashed, that unit has -2"" M.

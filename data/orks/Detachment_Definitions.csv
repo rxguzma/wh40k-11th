@@ -31,7 +31,7 @@ orks_wreckas,Orks,WRECKAS,orks_wreckas_detachment_rule_wreckin_and_lootin,WRECKI
 - That unit is within range of an objective.
 - The target of that attack is within range of an objective.","SHOOT, WEAPONS, Re-roll 1s To Hit (Wreckas) [TARGET: BREAKA BOYZ] [TARGET: FLASH GITZ] [TARGET: TANKBUSTAS] [UNIT] [DEFAULT OFF]",0
 orks_da_big_hunt,Orks,DA BIG HUNT,orks_da_big_hunt_detachment_rule_da_hunt_is_on,DA HUNT IS ON,,1,Purge the Foe,,[+1 AP] BEAST SNAGGA vs MONSTER / VEHICLE,Friendly BEAST SNAGGA units' attacks that target a MONSTER / VEHICLE unit have +1 AP.,[ACTIVE] [MELEE] [WEAPONS] [+1 AP (Da Big Hunt)] [TARGET: BEAST SNAGGA] [UNIT] [DEFAULT OFF],0
-orks_madcap_meks,Orks,MADCAP MEKS,orks_madcap_meks_detachment_rule_unpredictable_genius,UNPREDICTABLE GENIUS,,1,Disruption,,[UNPREDICTABLE GENIUS] Roll D6 if all shots target one enemy,"In your Shooting phase, when all of a friendly BIG MEK / MEK GUNZ / MORKANAUT / WAZBOM BLASTAJET unit's ranged attacks target a single enemy unit, roll one D6:
+orks_madcap_meks,Orks,MADCAP MEKS,orks_madcap_meks_detachment_rule_unpredictable_genius,UNPREDICTABLE GENIUS,,1,Disruption,,[ROLL D6 FOR EFFECT] All shots target one enemy,"In your Shooting phase, when all of a friendly BIG MEK / MEK GUNZ / MORKANAUT / WAZBOM BLASTAJET unit's ranged attacks target a single enemy unit, roll one D6:
 
 UNPREDICTABLE GENIUS
 D6  RESULT
@@ -87,7 +87,7 @@ Roar of Mork (psychic level 1): In your Movement phase, if this unit is not batt
 Visions of Violence (psychic level 1): At the start of the Fight phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:
 - On a 1, this unit is battle-shocked.
 - This unit has Fights First.",[FIGHTS FIRST] [TARGET: PSYKER] [COMMAND] [MOVE] [SHOOT] [MELEE],0
-orks_runt_swarm,Orks,RUNT SWARM,orks_runt_swarm_detachment_rule_sneaky_little_gitz,SNEAKY LITTLE GITZ,,1,Priority Assets,,[BATTLELINE] [ACTION AFTER ADVANCE OR FALL BACK] GRETCHIN,"Friendly GRETCHIN units have BATTLELINE.
+orks_runt_swarm,Orks,RUNT SWARM,orks_runt_swarm_detachment_rule_sneaky_little_gitz,SNEAKY LITTLE GITZ,,1,Priority Assets,,[ACTION AFTER ADVANCE OR FALL BACK] GRETCHIN gain Battleline,"Friendly GRETCHIN units have BATTLELINE.
 When a friendly GRETCHIN unit is selected to make an advance/fall-back move, that move does not prevent this unit from being eligible to start an action.",MOVE [TARGET: GRETCHIN] [UNIT],
 orks_shoota_boyz,Orks,SHOOTA BOYZ,orks_shoota_boyz_detachment_rule_dakka_dakka_dakka,DAKKA! DAKKA! DAKKA!,"orks_shoota_boyz_detachment_rule_dakka_dakka_dakka_normal, orks_shoota_boyz_detachment_rule_dakka_dakka_dakka_riled_up",1,Purge the Foe,,"[ASSAULT] INFANTRY ranged, [+3"" RANGE] while RILED UP","Friendly ORKS INFANTRY units' ranged attacks have:
 - [ASSAULT].
