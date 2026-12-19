@@ -70,7 +70,7 @@ SUPER_RUNTS,Super Runts,,"[+1 A/WS/S] Scavenged Shivs, Riled Up","- This unit is
 - This unit's Scavenged Shivs weapons have +1 A, WS and S.",[UNIT] [WEAPONS] [GRANT STATUS: RILED_UP] [+1 A (Zod)] [+1 WS (Zod)] [+1 S (Zod)] [MELEE],1
 SUPPORT_BANNERNOB,Support: Bannernob,,"[CAN SUPPORT] BOYZ, NOBZ",Support: This model can be attached to the following units: Boyz; Breaka Boyz; Burna Boyz; Flash Gitz; Lootas; Nobz; Tankbustas.,[HIDDEN],
 SUPPORT_PAINBOY,Support: Painboy,,"[CAN SUPPORT] BOYZ, BREAKA BOYZ, FLASH GITZ, NOBZ, TANKBUSTAS",Support: This model can be attached to the following units: Boyz; Breaka Boyz; Flash Gitz; Nobz; Tankbustas.,[HIDDEN],
-THIEVIN_SCAVENGERS,Thievin’ Scavengers,,[SECURE OBJECTIVE] Control it at end of Movement,"At the end of your Movement phase, if this unit is controlling an objective, that objective is secured.",[DEFAULT OFF] [MOVE],
+THIEVIN_SCAVENGERS,Thievin’ Scavengers,,[SECURE OBJECTIVE] Control it at end of Movement,"At the end of your Movement phase, if this unit is controlling an objective, that objective is secured.",[MOVE],
 THROTTLEROCKKIT_SHOKKA_ENGINE,Throttlerokkit Shokka Engine,,[CHARGE AFTER ADVANCE OR FALL BACK] or [RESERVES] or [ADVANCE 6] through models and terrain,"In your Command phase, select one of the abilities in the Throttlerokkit Shokka Engine section. Until the start of your next Command phase, this model has that ability.
 
 Turbo Engine: This unit is eligible to declare a charge in a turn in which it Advanced or Fell Back.
