@@ -1,23 +1,17 @@
 Enhancement_ID,Detachment_ID,Enhancement_Name,Effect_IDs,Points,Repeatable,Short_Description,Long_Description,Tags,Default_Active
-space_marines_gladius_task_force_enhancement_standard_of_the_emperor_ascendant,space_marines_gladius_task_force,STANDARD OF THE EMPEROR ASCENDANT,,25,FALSE,"ANCIENT only
-+1 OC and +1 Ld & FNP 5+
-Once per battle: MELEE +1 A","ANCIENT model only. This model has:
+space_marines_gladius_task_force_enhancement_standard_of_the_emperor_ascendant,space_marines_gladius_task_force,STANDARD OF THE EMPEROR ASCENDANT,,25,FALSE,"[+1 OC/LD] Ancient, FNP 5+, melee +1 A once/battle","ANCIENT model only. This model has:
 • +1 OC and Ld.
 • FNP 5+.
 • The following ability:
 Ancient Exhortation (Once per battle, per army): When this unit is selected to fight, you can use this ability. If you do, this unit's melee attacks have +1 A until the end of the phase.",[COMMAND] [MOVE] [SHOOT] [MELEE] [FNP 5+],0
-space_marines_gladius_task_force_enhancement_laurels_of_triumph,space_marines_gladius_task_force,LAURELS OF TRIUMPH,,20,FALSE,"ADEPTUS ASTARTES only
-MELEE: +1 S and +1 AP
-In ASSAULT: +2 S and +2 AP","ADEPTUS ASTARTES model only. This model's melee attacks have:
+space_marines_gladius_task_force_enhancement_laurels_of_triumph,space_marines_gladius_task_force,LAURELS OF TRIUMPH,,20,FALSE,"[+1 S/AP] Melee, +2 instead in Assault Doctrine","ADEPTUS ASTARTES model only. This model's melee attacks have:
 • +1 S and AP.
 • Or: If the assault doctrine is active for this unit, +2 S and AP.",[MELEE],0
-space_marines_gladius_task_force_enhancement_adept_of_the_codex,space_marines_gladius_task_force,ADEPT OF THE CODEX,,20,FALSE,"CAPTAIN only
-TACTICAL DOCTRINE is active in addition to any other doctrine.",CAPTAIN model only. The tactical doctrine is active for this unit in addition to any other combat doctrine.,[COMMAND] [MOVE] [SHOOT] [MELEE],0
-space_marines_gladius_task_force_enhancement_artificer_armour,space_marines_gladius_task_force,ARTIFICER ARMOUR,,15,FALSE,"ADEPTUS ASTARTES only
-2+ Sv & FNP 5+","ADEPTUS ASTARTES model only. This model has:
+space_marines_gladius_task_force_enhancement_adept_of_the_codex,space_marines_gladius_task_force,ADEPT OF THE CODEX,,20,FALSE,"[TACTICAL DOCTRINE] Captain, stacks with other doctrines",CAPTAIN model only. The tactical doctrine is active for this unit in addition to any other combat doctrine.,[COMMAND] [MOVE] [SHOOT] [MELEE],0
+space_marines_gladius_task_force_enhancement_artificer_armour,space_marines_gladius_task_force,ARTIFICER ARMOUR,,15,FALSE,[2+ SAVE] FNP 5+,"ADEPTUS ASTARTES model only. This model has:
 • 2+ Sv.
 • FNP 5+.",[COMMAND] [MOVE] [SHOOT] [MELEE] [FNP 5+],0
-space_marines_assault_brethren_enhancement_imperiums_sword,space_marines_assault_brethren,IMPERIUM’S SWORD,,30,FALSE,MELEE: A 6 | WS 2+ | S 7 | AP -3 | D 3,"ADEPTUS ASTARTES model only. This model has the following weapon:
+space_marines_assault_brethren_enhancement_imperiums_sword,space_marines_assault_brethren,IMPERIUM’S SWORD,,30,FALSE,"[MELEE WEAPON] 6 A, WS 2+, S7, AP -3, D 3","ADEPTUS ASTARTES model only. This model has the following weapon:
 
 Imperium's Sword
 Range: Melee
@@ -26,61 +20,36 @@ WS: 2+
 S: 7
 AP: -3
 D: 3",[MELEE] [PERSISTENT] [GRANT_IMPERIUM_SWORD],0
-space_marines_assault_brethren_enhancement_furious_assault_upgrade,space_marines_assault_brethren,FURIOUS ASSAULT UPGRADE,,15,FALSE,"INFANTRY only
-MELEE: [SUSTAINED HITS 1] vs non-MONSTER / VEHICLE",ADEPTUS ASTARTES INFANTRY unit only. This unit's melee attacks have [SUSTAINED HITS 1: non-MONSTER/VEHICLE].,[SUSTAINED HITS 1] [DEFAULT OFF] [MELEE],0
-space_marines_tactical_brethren_enhancement_laurels_of_vigilance,space_marines_tactical_brethren,LAURELS OF VIGILANCE,,10,FALSE,"ADEPTUS ASTARTES only
-Once per battle round: BATTLELINE within 12""
-OVERWATCH / HEROIC INTERVENTION: -1CP","ADEPTUS ASTARTES model only.
+space_marines_assault_brethren_enhancement_furious_assault_upgrade,space_marines_assault_brethren,FURIOUS ASSAULT UPGRADE,,15,FALSE,[SUSTAINED HITS 1] Infantry melee except vs M/V,ADEPTUS ASTARTES INFANTRY unit only. This unit's melee attacks have [SUSTAINED HITS 1: non-MONSTER/VEHICLE].,[SUSTAINED HITS 1] [DEFAULT OFF] [MELEE],0
+space_marines_tactical_brethren_enhancement_laurels_of_vigilance,space_marines_tactical_brethren,LAURELS OF VIGILANCE,,10,FALSE,"[-1 CP] Battleline ≤12"", Overwatch or Heroic, 1/round","ADEPTUS ASTARTES model only.
 (Once per battle round, per army) When you use the Fire Overwatch/Heroic Intervention stratagem, if you target a friendly ADEPTUS ASTARTES BATTLELINE unit within 12"" of this model with that stratagem, that use is -1 CP.",[DEFAULT OFF] [MOVE] [SHOOT] [MELEE],0
-space_marines_tactical_brethren_enhancement_tactical_insight,space_marines_tactical_brethren,TACTICAL INSIGHT,,15,FALSE,"CAPTAIN only
-TACTICAL DOCTRINE is active in addition to any other doctrine.",CAPTAIN model only. The tactical doctrine is active for this unit in addition to any other combat doctrine.,[COMMAND] [MOVE] [SHOOT] [MELEE],0
-space_marines_devastator_brethren_enhancement_master_forged_firearms,space_marines_devastator_brethren,MASTER-FORGED FIREARMS,,15,FALSE,"INFANTRY / MOUNTED only
-Non-PSYCHIC RANGED: [+1 A] [+1 S] [+1 AP] [+1 D]","ADEPTUS ASTARTES INFANTRY/MOUNTED model only. This model's ranged attacks (excluding [PSYCHIC] attacks) have +1 A, S, AP and D.",[+1 A] [+1 S] [+1 AP] [+1 D] [SHOOT],0
-space_marines_devastator_brethren_enhancement_honour_of_vigilance,space_marines_devastator_brethren,HONOUR OF VIGILANCE,,20,FALSE,"RANGED: [LETHAL HITS]
-In DEVASTATOR: Re-roll ADVANCE","ADEPTUS ASTARTES model only.
+space_marines_tactical_brethren_enhancement_tactical_insight,space_marines_tactical_brethren,TACTICAL INSIGHT,,15,FALSE,"[TACTICAL DOCTRINE] Captain, stacks with other doctrines",CAPTAIN model only. The tactical doctrine is active for this unit in addition to any other combat doctrine.,[COMMAND] [MOVE] [SHOOT] [MELEE],0
+space_marines_devastator_brethren_enhancement_master_forged_firearms,space_marines_devastator_brethren,MASTER-FORGED FIREARMS,,15,FALSE,[+1 A/S/AP/D] Infantry/Mounted non-psychic ranged,"ADEPTUS ASTARTES INFANTRY/MOUNTED model only. This model's ranged attacks (excluding [PSYCHIC] attacks) have +1 A, S, AP and D.",[+1 A] [+1 S] [+1 AP] [+1 D] [SHOOT],0
+space_marines_devastator_brethren_enhancement_honour_of_vigilance,space_marines_devastator_brethren,HONOUR OF VIGILANCE,,20,FALSE,"[LETHAL HITS] Ranged, re-roll Advance in Devastator","ADEPTUS ASTARTES model only.
 • This unit's ranged attacks have [LETHAL HITS].
 • If the devastator doctrine is active for this unit, this unit can re-roll advance rolls.",[LETHAL HITS] [MOVE] [SHOOT],0
-space_marines_terminator_stormforce_enhancement_champion_of_the_first_company,space_marines_terminator_stormforce,CHAMPION OF THE FIRST COMPANY,,20,FALSE,"TERMINATOR only
-MELEE: [LETHAL HITS]",ADEPTUS ASTARTES TERMINATOR model only. This unit's melee attacks have [LETHAL HITS].,[LETHAL HITS] [MELEE],0
-space_marines_terminator_stormforce_enhancement_corporeum_reliquary,space_marines_terminator_stormforce,CORPOREUM RELIQUARY,,25,FALSE,"TERMINATOR only
-First MOVEMENT: INGRESS MOVE","ADEPTUS ASTARTES TERMINATOR model only. In your first Movement phase, this unit can make an ingress move.",[MOVE],0
-space_marines_tacticus_attack_force_enhancement_martial_paragon,space_marines_tacticus_attack_force,MARTIAL PARAGON,,10,FALSE,"TACTICUS only
-Attacks: Re-roll one Hit & one Wound","TACTICUS model only. This unit’s attacks can:
+space_marines_terminator_stormforce_enhancement_champion_of_the_first_company,space_marines_terminator_stormforce,CHAMPION OF THE FIRST COMPANY,,20,FALSE,[LETHAL HITS] Terminator melee,ADEPTUS ASTARTES TERMINATOR model only. This unit's melee attacks have [LETHAL HITS].,[LETHAL HITS] [MELEE],0
+space_marines_terminator_stormforce_enhancement_corporeum_reliquary,space_marines_terminator_stormforce,CORPOREUM RELIQUARY,,25,FALSE,"[INGRESS] Terminator, first Movement","ADEPTUS ASTARTES TERMINATOR model only. In your first Movement phase, this unit can make an ingress move.",[MOVE],0
+space_marines_tacticus_attack_force_enhancement_martial_paragon,space_marines_tacticus_attack_force,MARTIAL PARAGON,,10,FALSE,[RE-ROLL 1 HIT & 1 WOUND] Tacticus,"TACTICUS model only. This unit’s attacks can:
 • Re-roll one hit roll.
 • Re-roll one wound roll.",[SHOOT] [MELEE],0
-space_marines_tacticus_attack_force_enhancement_spearpoint_war_leader,space_marines_tacticus_attack_force,SPEARPOINT WAR LEADER,,15,FALSE,"TACTICUS only
-SCOUTS 6\""","TACTICUS model only. This unit has Scouts 6"".",[COMMAND] [MOVE],0
-space_marines_tacticus_firestorm_force_enhancement_cyber_familiar,space_marines_tacticus_firestorm_force,CYBER-FAMILIAR,,15,FALSE,"TACTICUS only
-After deployment: Redeploy up to 3 ASTARTES INFANTRY
-Can place in STRATEGIC RESERVES","TACTICUS model only. When both players have deployed their armies, you can redeploy up to three friendly ADEPTUS ASTARTES INFANTRY units. When doing so, you can set those units up in strategic reserves, regardless of how many units are already in strategic reserves.",[COMMAND],0
+space_marines_tacticus_attack_force_enhancement_spearpoint_war_leader,space_marines_tacticus_attack_force,SPEARPOINT WAR LEADER,,15,FALSE,"[SCOUTS 6""] Tacticus","TACTICUS model only. This unit has Scouts 6"".",[COMMAND] [MOVE],0
+space_marines_tacticus_firestorm_force_enhancement_cyber_familiar,space_marines_tacticus_firestorm_force,CYBER-FAMILIAR,,15,FALSE,"[REDEPLOY 3] Astartes Infantry, may enter Strategic Reserves","TACTICUS model only. When both players have deployed their armies, you can redeploy up to three friendly ADEPTUS ASTARTES INFANTRY units. When doing so, you can set those units up in strategic reserves, regardless of how many units are already in strategic reserves.",[COMMAND],0
 space_marines_tacticus_firestorm_force_enhancement_tempered_in_battle_aura,space_marines_tacticus_firestorm_force,"TEMPERED IN BATTLE
-(AURA)",,10,FALSE,"TACTICUS only
-ASTARTES within 6"": Re-roll LEADERSHIP","TACTICUS model only. Friendly ADEPTUS ASTARTES units within 6"" of this model can re-roll leadership rolls.",[DEFAULT OFF] [COMMAND] [MOVE] [SHOOT] [MELEE],0
-space_marines_phobos_shadow_force_enhancement_venator_omni_auspex,space_marines_phobos_shadow_force,VENATOR OMNI-AUSPEX,,15,FALSE,"PHOBOS only
-vs HIDDEN: Re-roll WOUND 1s
-In ASSAULT: Re-roll WOUND 1-2","PHOBOS model only. This unit’s attacks that target a hidden unit can:
+(AURA)",,10,FALSE,"[RE-ROLL LEADERSHIP] Astartes within 6""","TACTICUS model only. Friendly ADEPTUS ASTARTES units within 6"" of this model can re-roll leadership rolls.",[DEFAULT OFF] [COMMAND] [MOVE] [SHOOT] [MELEE],0
+space_marines_phobos_shadow_force_enhancement_venator_omni_auspex,space_marines_phobos_shadow_force,VENATOR OMNI-AUSPEX,,15,FALSE,"[RE-ROLL WOUND 1S] Vs Hidden, 1–2 in Assault","PHOBOS model only. This unit’s attacks that target a hidden unit can:
 • Re-roll wound rolls of 1.
 • Or: If the assault doctrine is active for this unit, re-roll wound rolls of 1 and 2.",[DEFAULT OFF] [SHOOT] [MELEE],0
-space_marines_phobos_shadow_force_enhancement_execute_and_redeploy,space_marines_phobos_shadow_force,EXECUTE AND REDEPLOY,,25,FALSE,"PHOBOS only
-After SHOOTING & unengaged: Move 6""
-Cannot CHARGE","PHOBOS model only. In your Shooting phase, after this unit has shot, if this unit is unengaged, this unit can make a normal move up to 6"". If it does, this unit is not eligible to declare a charge until the end of the turn.",[DEFAULT OFF] [SHOOT],0
-space_marines_phobos_shock_force_enhancement_seal_of_shrouding,space_marines_phobos_shock_force,SEAL OF SHROUDING,,15,FALSE,"PHOBOS only
-Cannot be targeted by SNAP SHOOTING",PHOBOS model only. Enemy units cannot target this unit with snap shooting attacks.,[SHOOT],0
-space_marines_phobos_shock_force_enhancement_venator_omni_auspex,space_marines_phobos_shock_force,VENATOR OMNI-AUSPEX,,15,FALSE,"PHOBOS only
-vs HIDDEN: Re-roll WOUND 1s
-In ASSAULT: Re-roll WOUND 1-2","PHOBOS model only. This unit’s attacks that target a hidden unit can:
+space_marines_phobos_shadow_force_enhancement_execute_and_redeploy,space_marines_phobos_shadow_force,EXECUTE AND REDEPLOY,,25,FALSE,"[MOVE 6""] Unengaged Phobos after shooting, no charge","PHOBOS model only. In your Shooting phase, after this unit has shot, if this unit is unengaged, this unit can make a normal move up to 6"". If it does, this unit is not eligible to declare a charge until the end of the turn.",[DEFAULT OFF] [SHOOT],0
+space_marines_phobos_shock_force_enhancement_seal_of_shrouding,space_marines_phobos_shock_force,SEAL OF SHROUDING,,15,FALSE,[NO SNAP SHOOTING] Cannot target Phobos,PHOBOS model only. Enemy units cannot target this unit with snap shooting attacks.,[SHOOT],0
+space_marines_phobos_shock_force_enhancement_venator_omni_auspex,space_marines_phobos_shock_force,VENATOR OMNI-AUSPEX,,15,FALSE,"[RE-ROLL WOUND 1S] Vs Hidden, 1–2 in Assault","PHOBOS model only. This unit’s attacks that target a hidden unit can:
 • Re-roll wound rolls of 1.
 • Or: If the assault doctrine is active for this unit, re-roll wound rolls of 1 and 2.",[DEFAULT OFF] [SHOOT] [MELEE],0
-space_marines_gravis_linebreaker_force_enhancement_indefatigable_fortitude,space_marines_gravis_linebreaker_force,INDEFATIGABLE FORTITUDE,,20,FALSE,"GRAVIS only
-vs S > T: -1 to Wound",GRAVIS model only. Attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls.,[DEFAULT OFF] [SHOOT] [MELEE],0
-space_marines_gravis_linebreaker_force_enhancement_relentless_advance,space_marines_gravis_linebreaker_force,RELENTLESS ADVANCE,,20,FALSE,"GRAVIS only
-SCOUTS 5""","GRAVIS model only. This unit has Scouts 5"".",[COMMAND] [MOVE],0
-space_marines_gravis_siege_force_enhancement_immovable_conquerors_upgrade,space_marines_gravis_siege_force,IMMOVABLE CONQUERORS UPGRADE,,15,FALSE,"GRAVIS only
-+1 OC",GRAVIS unit only. This unit has +1 OC.,[COMMAND] [MOVE] [SHOOT] [MELEE],0
-space_marines_gravis_siege_force_enhancement_narthecius_gauntlet,space_marines_gravis_siege_force,NARTHECIUS GAUNTLET,,20,FALSE,"APOTHECARY BIOLOGIS only
-COMMAND: Heal D3+1 wounds","APOTHECARY BIOLOGIS model only. In your Command phase, this unit heals D3+1 wounds.",[COMMAND],0
-space_marines_stormlance_task_force_enhancement_supercharged_engines_upgrade,space_marines_stormlance_task_force,SUPERCHARGED ENGINES UPGRADE,,10,FALSE,"MOUNTED only
-Re-roll ADVANCE",ADEPTUS ASTARTES MOUNTED unit only. This unit can re-roll advance rolls.,[MOVE],0
+space_marines_gravis_linebreaker_force_enhancement_indefatigable_fortitude,space_marines_gravis_linebreaker_force,INDEFATIGABLE FORTITUDE,,20,FALSE,[INCOMING -1 TO WOUND] Gravis if S > T,GRAVIS model only. Attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls.,[DEFAULT OFF] [SHOOT] [MELEE],0
+space_marines_gravis_linebreaker_force_enhancement_relentless_advance,space_marines_gravis_linebreaker_force,RELENTLESS ADVANCE,,20,FALSE,"[SCOUTS 5""] Gravis","GRAVIS model only. This unit has Scouts 5"".",[COMMAND] [MOVE],0
+space_marines_gravis_siege_force_enhancement_immovable_conquerors_upgrade,space_marines_gravis_siege_force,IMMOVABLE CONQUERORS UPGRADE,,15,FALSE,[+1 OC] Gravis,GRAVIS unit only. This unit has +1 OC.,[COMMAND] [MOVE] [SHOOT] [MELEE],0
+space_marines_gravis_siege_force_enhancement_narthecius_gauntlet,space_marines_gravis_siege_force,NARTHECIUS GAUNTLET,,20,FALSE,[HEAL D3+1] Apothecary Biologis in Command,"APOTHECARY BIOLOGIS model only. In your Command phase, this unit heals D3+1 wounds.",[COMMAND],0
+space_marines_stormlance_task_force_enhancement_supercharged_engines_upgrade,space_marines_stormlance_task_force,SUPERCHARGED ENGINES UPGRADE,,10,FALSE,[RE-ROLL ADVANCE] Mounted,ADEPTUS ASTARTES MOUNTED unit only. This unit can re-roll advance rolls.,[MOVE],0
 space_marines_stormlance_task_force_enhancement_auspex_triangulation_shrines_upgrade,space_marines_stormlance_task_force,AUSPEX TRIANGULATION SHRINES UPGRADE,,10,FALSE,"SPEEDER only
 SHOOTING: Enemy within 12"" is SPOTTED
 SPOTTED: +3"" Detection Range","ADEPTUS ASTARTES SPEEDER unit only. At the start of your Shooting phase, select one visible enemy unit within 12"" of this unit. That enemy unit is spotted:
