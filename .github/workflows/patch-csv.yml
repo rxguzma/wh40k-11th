@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/universal/Tag_Definitions.csv","id_column":"Tag_ID","row_id":"DEVASTATING_WOUNDS","column":"Short_Tag","mode":"add_column"},{"file":"data/universal/Tag_Definitions.csv","id_column":"Tag_ID","row_id":"DEVASTATING_WOUNDS","column":"Short_Tag","mode":"fill_blank_where","match_column":"Display_Tag","match_value":"Devastating Wounds","value":"Dev Wounds"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/universal/Tag_Definitions.csv","id_column":"Tag_ID","row_id":"MECHANIC_DEVASTATING_WOUNDS","column":"Short_Tag","mode":"add_column"},{"file":"data/universal/Tag_Definitions.csv","id_column":"Tag_ID","row_id":"MECHANIC_DEVASTATING_WOUNDS","column":"Short_Tag","mode":"fill_blank_where","match_column":"Display_Tag","match_value":"DEVASTATING WOUNDS","value":"Dev Wounds"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
