@@ -6,7 +6,7 @@ In addition whe RILED UP ranged get  [SUSTAINED HITS 1]","Friendly ORKS INFANTRY
 In your Shooting phase, if the Waaagh! is active for your army, friendly ORKS INFANTRY units’ ranged attacks have [SUSTAINED HITS 1].",[SHOOT] [TARGET: INFANTRY] [UNIT],0
 orks_more_dakka,Orks,MORE DAKKA!,orks_more_dakka_detachment_rule_dakka_dakka_dakka_normal,DAKKA! DAKKA! DAKKA!,,,,,INFANTRY ranged have [ASSAULT].,"Friendly ORKS INFANTRY units’ ranged attacks have [ASSAULT].
 
-In your Shooting phase, if the Waaagh! is active for your army, friendly ORKS INFANTRY units’ ranged attacks have [SUSTAINED HITS 1].",[SHOOT] [WEAPONS] [ASSAULT] [TARGET: INFANTRY] [UNIT],0
+In your Shooting phase, if the Waaagh! is active for your army, friendly ORKS INFANTRY units’ ranged attacks have [SUSTAINED HITS 1].",[SHOOT] [WEAPONS] [Assault (More Dakka!)] [TARGET: INFANTRY] [UNIT],0
 orks_more_dakka,Orks,MORE DAKKA!,orks_more_dakka_detachment_rule_dakka_dakka_dakka_riled_up,"DAKKA! DAKKA! DAKKA!
 (Riled Up)",,,,,INFANTRY ranged get [SUSTAINED HITS 1].,"Friendly ORKS INFANTRY units’ ranged attacks have [ASSAULT].
 
@@ -36,7 +36,7 @@ When a friendly BOYZ / KOMMANDOS / STORMBOYZ unit is selected to make a fall-bac
 orks_wreckas,Orks,WRECKAS,orks_wreckas_detachment_rule_wreckin_and_lootin,WRECKIN' AND LOOTIN',,1,Priority Assets,,"BREAKA BOYZ / FLASH GITZ / TANKBUSTAS
 RANGE of Objective [Re-roll 1s To Hit]","In your Shooting phase, when a friendly BREAKA BOYZ / FLASH GITZ / TANKBUSTAS unit is selected to shoot, if any of the following apply, that unit's attacks can re-roll hit rolls of 1:
 - That unit is within range of an objective.
-- The target of that attack is within range of an objective.","SHOOT, WEAPONS, RE-ROLL 1S TO HIT [TARGET: BREAKA BOYZ] [TARGET: FLASH GITZ] [TARGET: TANKBUSTAS] [UNIT] [DEFAULT OFF]",0
+- The target of that attack is within range of an objective.","SHOOT, WEAPONS, Re-roll 1s To Hit (Wreckas) [TARGET: BREAKA BOYZ] [TARGET: FLASH GITZ] [TARGET: TANKBUSTAS] [UNIT] [DEFAULT OFF]",0
 orks_da_big_hunt,Orks,DA BIG HUNT,orks_da_big_hunt_detachment_rule_da_hunt_is_on,DA HUNT IS ON,,1,Purge the Foe,,BEAST SNAGGAs attacks vs MONSTER / VEHICLE: [+1 AP],Friendly BEAST SNAGGA units' attacks that target a MONSTER / VEHICLE unit have +1 AP.,[ACTIVE] [MELEE] [WEAPONS] [+1 AP (Da Big Hunt)] [TARGET: BEAST SNAGGA] [UNIT] [DEFAULT OFF],0
 orks_madcap_meks,Orks,MADCAP MEKS,orks_madcap_meks_detachment_rule_unpredictable_genius,UNPREDICTABLE GENIUS,,1,Disruption,,"When BIG MEK / MEK GUNZ / MORKANAUT / WAZBOM BLASTAJET puts all ranged attacks into one enemy, roll D6 table. [+1 TO HIT] [+1 TO HIT] [ENEMY -1 T]","In your Shooting phase, when all of a friendly BIG MEK / MEK GUNZ / MORKANAUT / WAZBOM BLASTAJET unit's ranged attacks target a single enemy unit, roll one D6:
 
@@ -70,7 +70,7 @@ orks_kult_of_speed,Orks,KULT OF SPEED,orks_kult_of_speed_detachment_rule_adrenal
 
 When a friendly SPEED FREEKS unit is selected to make an advance/fall-back move:
 That unit's ranged attacks have [ASSAULT] until the end of the turn.
-That move does not prevent that unit from being eligible to declare a charge.","MOVE, SHOOT, [ASSAULT] [ADVANCE AND CHARGE] [FALL BACK AND CHARGE] [TARGET: SPEED FREEKS] [UNIT]",0
+That move does not prevent that unit from being eligible to declare a charge.","MOVE, SHOOT, [Assault (Kult of Speed)] [ADVANCE AND CHARGE] [FALL BACK AND CHARGE] [TARGET: SPEED FREEKS] [UNIT]",0
 orks_flyboyz,Orks,FLYBOYZ,orks_flyboyz_detachment_rule_skyborne_loons,SKYBORNE LOONS,"orks_flyboyz_detachment_rule_skyborne_loons_normal, orks_flyboyz_detachment_rule_skyborne_loons_riled_up",1,Recon,,ORKS AIRCRAFT ignore Strategic Reserves points cap. RILED UP ORKS AIRCRAFT / DEFFKOPTAS ranged [+1 TO HIT],"Friendly ORKS AIRCRAFT units do not count towards the combined points value of your strategic reserves units.
 
 While a friendly ORKS AIRCRAFT / DEFFKOPTAS unit is RILED UP, this unit's ranged attacks have +1 to hit rolls.",[TARGET: AIRCRAFT] [TARGET: DEFFKOPTAS] [UNIT] [COMMAND] [MOVE] [SHOOT],0
@@ -111,7 +111,7 @@ orks_shoota_boyz,Orks,SHOOTA BOYZ,orks_shoota_boyz_detachment_rule_dakka_dakka_d
 - While this unit is RILED UP, +3"" R.",[TARGET: INFANTRY] [UNIT] [SHOOT],1
 orks_shoota_boyz,Orks,SHOOTA BOYZ,orks_shoota_boyz_detachment_rule_dakka_dakka_dakka_normal,DAKKA! DAKKA! DAKKA!,,,,,INFANTRY ranged attacks have [ASSAULT].,"Friendly ORKS INFANTRY units' ranged attacks have:
 - [ASSAULT].
-- While this unit is RILED UP, +3"" R.",[SHOOT] [WEAPONS] [ASSAULT] [TARGET: INFANTRY] [UNIT],0
+- While this unit is RILED UP, +3"" R.",[SHOOT] [WEAPONS] [Assault (Shoota Boyz)] [TARGET: INFANTRY] [UNIT],0
 orks_shoota_boyz,Orks,SHOOTA BOYZ,orks_shoota_boyz_detachment_rule_dakka_dakka_dakka_riled_up,"DAKKA! DAKKA! DAKKA!
 (Riled Up)",,,,,"INFANTRY ranged attacks +3"" R. [+3 R”]","Friendly ORKS INFANTRY units' ranged attacks have:
 - [ASSAULT].
