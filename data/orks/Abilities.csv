@@ -171,7 +171,7 @@ COMPOSITION_WARBIKERS,"Unit Composition
 (Warbikers)",,[COMPOSITION] 1 Biker Nob + 2–5 Warbikers,"UNIT COMPOSITION: 1 Biker Nob model, 2-5 Warbiker models.
 
 The Biker Nob is equipped with: 1 Kustom Choppa; 1 Dual Kombi-rokkit. Every Warbiker is equipped with: 1 Choppa; 1 Dual Dakkagun.",[HIDDEN],
-DAMAGED_1_6,Damaged 1-6,,-1 To Hit while at 1-6 wounds remaining,CORE: Damaged 1-6,[ACTIVE] [SHOOT] [MELEE] [WEAPONS] [-1 To Hit (Damaged)] [DEFAULT OFF],0
+DAMAGED_1_6,Damaged 1-6,,-1 To Hit while at 1-6 wounds remaining,CORE: Damaged 1-6,[ACTIVE] [SHOOT] [MELEE] [WEAPONS] [-1 To Hit (Damaged 1-6)] [NO DESCRIPTION] [DEFAULT OFF],0
 DA_GRAND_WARLORDS_LADZ,Da Grand Warlord’s Ladz,,"[LONE OP] Within 3"" of other friendly ORKS INFANTRY","While this unit is within 3"" of another friendly ORKS INFANTRY unit, this unit has Lone Operative.","[SHOOT] [LONE OP 3""] [DEFAULT OFF]",
 DEADLY_DEMISE_2D6,Deadly Demise 2D6,,"[DEADLY DEMISE 2D6] On a 6, deal 2D6 MW within 6""",CORE: Deadly Demise 2D6,[COMMAND] [MOVE] [SHOOT] [MELEE],
 DEADLY_DEMISE_D6,Deadly Demise D6,,"[DEADLY DEMISE D6] On a 6, deal D6 MW within 6""",CORE: Deadly Demise D6,[MOVE] [SHOOT] [MELEE] [NO DESCRIPTION],
@@ -229,7 +229,7 @@ COMPOSITION_MEGANOBZ,"Unit Composition
 Every model is equipped with: 1 Kustom Shoota; 1 Power Klaw.
 
 WARGEAR OPTIONS: Any number of models can each have their Power Klaw replaced with 1 Killsaw. Any number of models can each have their Kustom Shoota replaced with 1 Kombi-weapon. Any number of models can each have their Power Klaw and Kustom Shoota replaced with Twin Killsaws.",[HIDDEN],
-DAMAGED_7,Damaged 7,,-1 To Hit while at 1-7 wounds remaining,CORE: Damaged 7,[ACTIVE] [SHOOT] [MELEE] [WEAPONS] [-1 To Hit (Damaged)] [DEFAULT OFF],0
+DAMAGED_7,Damaged 7,,-1 To Hit while at 1-7 wounds remaining,CORE: Damaged 7,[ACTIVE] [SHOOT] [MELEE] [WEAPONS] [-1 To Hit (Damaged 7)] [NO DESCRIPTION] [DEFAULT OFF],0
 DEADLY_DEMISE_1,Deadly Demise 1,,[DEADLY DEMISE 1],CORE: Deadly Demise 1,[COMMAND] [MOVE] [SHOOT] [MELEE] [NO DESCRIPTION],
 DEADLY_DEMISE_D3,Deadly Demise D3,,[DEADLY DEMISE D3],CORE: Deadly Demise D3,[COMMAND] [MOVE] [SHOOT] [MELEE],
 DREAD_ARD,Dread ’Ard,,[INCOMING -1 D],Attacks targeting this model have -1 damage,"SHOOT, MELEE, [INCOMING -1 D]",1
@@ -373,7 +373,7 @@ COMPOSITION_BURNA_BOMMER,"Unit Composition
 This model is equipped with: 1 Armoured Impact; 1 Dual Big Shoota; 1 Dual Supa-shoota.
 
 WARGEAR OPTIONS: This model can be equipped with 1 Skorcha Missile Rack.",[HIDDEN],
-DAMAGED_4,Damaged 4,,-1 To Hit while at 1-4 wounds remaining,CORE: Damaged 4,[ACTIVE] [SHOOT] [MELEE] [WEAPONS] [-1 To Hit (Damaged)] [DEFAULT OFF],
+DAMAGED_4,Damaged 4,,-1 To Hit while at 1-4 wounds remaining,CORE: Damaged 4,[ACTIVE] [SHOOT] [MELEE] [WEAPONS] [-1 To Hit (Damaged 4)] [NO DESCRIPTION] [DEFAULT OFF],
 MADCAP_ARTILLERY,Madcap Artillery,,"[ENEMY DEBUFF] Matching Mek Gunz grant targets cover, -1 LD, -2"" M or Grounded","In your Shooting phase, when this unit has shot, if all ranged weapons equipped by each Mek Gunz model in this unit are the same, select one enemy unit hit by those attacks. That enemy unit has the ability below that matches that weapon's name until the start of your next turn.
 - Bubblechukka: This unit is wobbled. While a unit is wobbled, if it is attacking, its targets have the benefit of cover against those attacks.
 - Kustom Mega-kannon: This unit is zapped. While a unit is zapped, that unit has -1 Ld.
