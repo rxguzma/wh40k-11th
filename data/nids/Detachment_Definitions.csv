@@ -2,7 +2,7 @@ Detachment_ID,Army_Name,Detachment_Name,Rule_ID,Rule_Name,Effect_IDs,DP_Cost,Det
 tyranids_ambush_predators,Tyranids,AMBUSH PREDATORS,tyranids_ambush_predators_detachment_rule_mindhunger,MINDHUNGER,,1,Disruption,,[DEEP STRIKE] Lictors also re-roll hit 1s vs Characters,"Friendly DEATHLEAPER/LICTOR/NEUROLICTOR units have Deep Strike.
 
 Friendly LICTOR/NEUROLICTOR units’ attacks that target a CHARACTER unit can re-roll hit rolls of 1.",[DEEP STRIKE] [RE-ROLL 1S TO HIT] [RE-ROLL 1S TO HIT] [TARGET: DEATHLEAPER] [TARGET: LICTOR] [TARGET: NEUROLICTOR] [UNIT] [COMMAND] [MOVE] [SHOOT] [MELEE],
-tyranids_subterranean_assault,Tyranids,SUBTERRANEAN ASSAULT,tyranids_subterranean_assault_detachment_rule_detachment_rule,SURPRISE ASSAULT,,3,Disruption,,[RE-ROLL 1S TO HIT] Burrowers create tunnels for closer arrivals,"Each time a Tyranids model from your army makes an attack, re-roll a Hit roll of 1.
+tyranids_subterranean_assault,Tyranids,SUBTERRANEAN ASSAULT,tyranids_subterranean_assault_detachment_rule_detachment_rule,SURPRISE ASSAULT,,3,Disruption,,"[RE-ROLL 1S TO HIT] Tunnel arrivals wholly within 9"", beyond 6"" from enemies","Each time a Tyranids model from your army makes an attack, re-roll a Hit roll of 1.
 
 Each time a Burrower unit from your army is set up on the battlefield from Reserves, place a circular 40mm Tunnel Marker anywhere on the battlefield within 1"" of that unit and more than 3"" horizontally away from all enemy units.
 
