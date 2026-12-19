@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"SUPREME_KUNNIN","column":"Tags","value":"[MOVE] [NO DESCRIPTION]"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/universal/Universal_Abilities.csv","id_column":"Ability_ID","row_id":"DEEP_STRIKE","column":"Tags","mode":"replace_regex_in_row","pattern":"(?s)\\A(.*?)(?:\\s*\\[NO DESCRIPTION\\])?\\s*\\Z","to":"\\1 [NO DESCRIPTION]"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
