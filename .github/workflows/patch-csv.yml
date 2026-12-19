@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","column":"Tags","mode":"replace_regex_in_row","row_id":"DODGE_DIS","pattern":"\\Z","to":" [PERSISTENT]"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","column":"Tags","mode":"replace_regex_in_row","row_id":"SUPER_RUNTS","pattern":"\\[INVULNERABLE SAVE 5\\+\\]","to":"[GRANT STATUS:\u0020RILED_UP]"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"SOMETHING_TO_PROVE","column":"Tags","mode":"replace_regex_in_row","pattern":"\\Z","to":" [GRANT STATUS:\u0020RILED_UP]"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
