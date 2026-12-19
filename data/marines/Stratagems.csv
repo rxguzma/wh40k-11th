@@ -15,7 +15,7 @@ EFFECT: Your unit’s ranged attacks have [IGNORES COVER].","SHOOT, [IGNORES COV
 space_marines_gladius_task_force_stratagem_might_of_angels_1cp,space_marines_gladius_task_force,MIGHT OF ANGELS,1,[LANCE] Melee,"WHEN: Fight phase, when a friendly ADEPTUS ASTARTES unit is selected to fight.
 TARGET: That ADEPTUS ASTARTES unit.
 EFFECT: Your unit’s melee attacks have [LANCE].","MELEE, [LANCE]"
-space_marines_gladius_task_force_stratagem_responsive_tactics_1cp,space_marines_gladius_task_force,RESPONSIVE TACTICS,1,"[REACTIVE MOVE D6""] Inf/Mounted, foe ends move ≤8""","WHEN: Your opponent’s Movement phase, when an enemy unit ends a move within 8"" of a friendly unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit.
+space_marines_gladius_task_force_stratagem_responsive_tactics_1cp,space_marines_gladius_task_force,RESPONSIVE TACTICS,1,"[REACTIVE MOVE D6""] Inf/Mounted, foe ends move within 8""","WHEN: Your opponent’s Movement phase, when an enemy unit ends a move within 8"" of a friendly unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit.
 TARGET: That ADEPTUS ASTARTES INFANTRY/MOUNTED unit.
 EFFECT: Your unit can make a normal move of up to D6"".",MOVE [TARGET: INFANTRY] [TARGET: MOUNTED] [UNIT]
 space_marines_assault_brethren_stratagem_armour_of_contempt_1cp,space_marines_assault_brethren,ARMOUR OF CONTEMPT,1,[INCOMING -1 AP] Against attacking unit in Shoot or Fight,"WHEN: Your opponent's Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.
@@ -47,7 +47,7 @@ TARGET: That ADEPTUS ASTARTES unit.
 
 EFFECT: Select one enemy unit hit by those attacks. That enemy unit is suppressed until the start of your next turn:
 • While a unit is suppressed, that unit's attacks have -1 to hit rolls.",SHOOT
-space_marines_tactical_brethren_stratagem_masterful_tactics_1cp,space_marines_tactical_brethren,MASTERFUL TACTICS,1,"[REACTIVE MOVE D6""] Foe ends move ≤8"", 6"" in Tactical","WHEN: Your opponent's Movement phase, when an enemy unit ends a move within 8"" of a friendly unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit.
+space_marines_tactical_brethren_stratagem_masterful_tactics_1cp,space_marines_tactical_brethren,MASTERFUL TACTICS,1,"[REACTIVE MOVE D6""] Foe ends move within 8"", 6"" in Tactical","WHEN: Your opponent's Movement phase, when an enemy unit ends a move within 8"" of a friendly unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit.
 
 TARGET: That ADEPTUS ASTARTES INFANTRY/MOUNTED unit.
 
@@ -150,7 +150,7 @@ TARGET: That PHOBOS unit.
 EFFECT: Your unit’s attacks have:
 • +1 S.
 • [LETHAL HITS].","SHOOT, MELEE, [LETHAL HITS] [TARGET: PHOBOS] [UNIT]"
-space_marines_phobos_shock_force_stratagem_transhuman_reactions_1cp,space_marines_phobos_shock_force,TRANSHUMAN REACTIONS,1,"[REACTIVE MOVE D6""] Unengaged, foe ≤8"", Tac 6""","WHEN: Your opponent’s Movement phase, when an enemy unit ends a move within 8"" of a friendly unengaged PHOBOS unit.
+space_marines_phobos_shock_force_stratagem_transhuman_reactions_1cp,space_marines_phobos_shock_force,TRANSHUMAN REACTIONS,1,"[REACTIVE MOVE D6""] Unengaged, foe within 8"", Tac 6""","WHEN: Your opponent’s Movement phase, when an enemy unit ends a move within 8"" of a friendly unengaged PHOBOS unit.
 
 TARGET: That PHOBOS unit.
 
@@ -260,7 +260,7 @@ TARGET: That ADEPTUS ASTARTES unit.
 EFFECT: While making that move, each model in your unit can be set up within the set-up distance of that TRANSPORT.
 
 This allows you to set up your unit within the set-up distance of your TRANSPORT, instead of wholly within that distance.",[ACTIVE] [COMMAND] [MOVE] [SHOOT] [MELEE]
-space_marines_gauntlet_task_force_stratagem_duty_is_never_done_1cp,space_marines_gauntlet_task_force,DUTY IS NEVER DONE,1,"[EMBARK] Unengaged Infantry ≤6"" at Fight end","WHEN: End of the Fight phase.
+space_marines_gauntlet_task_force_stratagem_duty_is_never_done_1cp,space_marines_gauntlet_task_force,DUTY IS NEVER DONE,1,"[EMBARK] Unengaged Infantry within 6"" at Fight end","WHEN: End of the Fight phase.
 
 TARGET: One friendly unengaged ADEPTUS ASTARTES INFANTRY unit that was eligible to fight this phase, is wholly within 6"" of a friendly TRANSPORT unit, and is eligible to embark within that TRANSPORT unit.
 
