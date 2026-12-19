@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"PROPHET_OF_DA_GREAT_WAAAGH_AURA","column":"Tags","mode":"replace_regex_in_row","pattern":"(?s)\\A(?=.*\\[ROSTER(?:_ALL)?\\])(.*?)(?:\\s*\\[PROPAGATE ONLY\\])?\\s*\\Z","to":"\\1 [PROPAGATE ONLY]"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"PROPHET_OF_DA_GREAT_WAAAGH_AURA","column":"Tags","mode":"replace_regex_in_row","pattern":"\\[PROPAGATE ONLY\\]","to":"[EXCLUDE: GHAZGHKULL THRAKA]"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
