@@ -159,3 +159,4 @@ BLAST_2_RANGE,BLAST 2,Range - Weapon Rules,Adds 2 Ranged attacks per 5 target mo
 BLAST_3_RANGE,BLAST 3,Range - Weapon Rules,Adds 3 Ranged attacks per 5 target models.,TRUE,WEAPON_STAT,RANGE,A,ADD_PER_COUNT,3/4,6303,,,,,,,,,,,
 BLAST_4_RANGE,BLAST 4,Range - Weapon Rules,Adds 4 Ranged attacks per 5 target models.,TRUE,WEAPON_STAT,RANGE,A,ADD_PER_COUNT,4/4,6304,,,,,,,,,,,
 CLEAVE_4_MELEE,CLEAVE 4,Melee - Weapon Rules,Adds 4 Melee attacks per 5 target models.,TRUE,WEAPON_STAT,MELEE,A,ADD_PER_COUNT,4/4,6404,,,,,,,,,,,
+GHAZ_HIT_AND_WOUND,+1 To Hit & Wound (Ghaz),Melee - Combat Modifiers,Add 1 to melee hit rolls and wound rolls.,TRUE,ROLL_MODIFIER,MELEE,HIT,ADD,1,965,,,,,,,,,,,
