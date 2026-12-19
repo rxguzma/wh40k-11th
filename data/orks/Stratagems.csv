@@ -227,18 +227,18 @@ MONSTERS / VEHICLES take an extra hazard rolls.","WHEN: Your opponent's Movement
 TARGET: That BEAST SNAGGA unit.
 
 EFFECT: When an enemy unit engaged with your unit is selected to make a fall-back move, that enemy unit must use the desperate escape mode. If that enemy unit is a MONSTER / VEHICLE unit, that enemy unit makes three additional hazard rolls for each BEAST SNAGGA unit it is engaged with, with -1 from those hazard rolls if that enemy unit is battle-shocked.",MOVE [TARGET: BEAST SNAGGA] [UNIT]
-orks_da_big_hunt_stratagem_goaded_into_action_1cp,orks_da_big_hunt,GOADED INTO ACTION,"orks_da_big_hunt_stratagem_goaded_into_action_1cp_normal, orks_da_big_hunt_stratagem_goaded_into_action_1cp_riled_up",1,"Opp Shooting: unengaged BEAST SNAGGA that lost a wound surge D6"" (re-roll if RILED UP).","WHEN: Your opponent's Shooting phase, when an enemy unit has shot.
+orks_da_big_hunt_stratagem_goaded_into_action_1cp,orks_da_big_hunt,GOADED INTO ACTION,"orks_da_big_hunt_stratagem_goaded_into_action_1cp_normal, orks_da_big_hunt_stratagem_goaded_into_action_1cp_riled_up",1,"Enemy shooting, unengaged & lost a wound: surge D6"" (re-roll if RILED UP).","WHEN: Your opponent's Shooting phase, when an enemy unit has shot.
 
 TARGET: One friendly unengaged BEAST SNAGGA unit that lost a wound as a result of those attacks.
 
 EFFECT: Your unit can make a surge move of up to D6"". If your unit is RILED UP, it can re-roll that D6.",[TARGET: BEAST SNAGGA] [UNIT] [SHOOT]
-orks_da_big_hunt_stratagem_goaded_into_action_1cp_normal,orks_da_big_hunt,GOADED INTO ACTION,,1,"Opp Shooting: unengaged BEAST SNAGGA that lost a wound surge D6"".","WHEN: Your opponent's Shooting phase, when an enemy unit has shot.
+orks_da_big_hunt_stratagem_goaded_into_action_1cp_normal,orks_da_big_hunt,GOADED INTO ACTION,,1,"Enemy shooting, unengaged & lost a wound: surge D6"".","WHEN: Your opponent's Shooting phase, when an enemy unit has shot.
 
 TARGET: One friendly unengaged BEAST SNAGGA unit that lost a wound as a result of those attacks.
 
 EFFECT: Your unit can make a surge move of up to D6"". If your unit is RILED UP, it can re-roll that D6.",[SHOOT] [NO RILED UP] [TARGET: BEAST SNAGGA] [UNIT]
 orks_da_big_hunt_stratagem_goaded_into_action_1cp_riled_up,orks_da_big_hunt,"GOADED INTO ACTION
-(Riled Up)",,1,"Opp Shooting: RILED UP unengaged BEAST SNAGGA that lost a wound surge D6""; re-roll that D6.","WHEN: Your opponent's Shooting phase, when an enemy unit has shot.
+(Riled Up)",,1,"Enemy shooting, unengaged & lost a wound: surge D6"", re-roll.","WHEN: Your opponent's Shooting phase, when an enemy unit has shot.
 
 TARGET: One friendly unengaged BEAST SNAGGA unit that lost a wound as a result of those attacks.
 
