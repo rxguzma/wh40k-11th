@@ -10,7 +10,7 @@ orks_war_horde_stratagem_hit_em_harder_1cp,orks_war_horde,HIT 'EM HARDER,,1,Figh
 
 TARGET: That ORKS unit.
 
-EFFECT: Your unit's melee attacks have [LETHAL HITS].","MELEE, [Lethal Hits (War Horde)]"
+EFFECT: Your unit's melee attacks have [LETHAL HITS].","MELEE, [LETHAL HITS]"
 orks_war_horde_stratagem_orks_is_never_beaten_1cp,orks_war_horde,ORKS IS NEVER BEATEN,"orks_war_horde_stratagem_orks_is_never_beaten_1cp_normal, orks_war_horde_stratagem_orks_is_never_beaten_1cp_riled_up",1,"Fight: non-TITANIC fight-on-death 
 on 4+ (3+ if RILED UP).","WHEN: Fight phase, when an enemy unit targets a friendly ORKS unit (excluding TITANIC units).
 
@@ -112,12 +112,12 @@ RANGE vs target within 9″ [+1 AP]","WHEN: Your Shooting phase, when a friendly
 
 TARGET: That ORKS INFANTRY unit.
 
-EFFECT: Your unit’s ranged attacks that target a unit within 9″ have +1 AP.","SHOOT, [+1 AP (More Dakka!)] [TARGET: INFANTRY] [UNIT]"
+EFFECT: Your unit’s ranged attacks that target a unit within 9″ have +1 AP.","SHOOT, [+1 AP] [TARGET: INFANTRY] [UNIT]"
 orks_green_tide_stratagem_unbridled_carnage_1cp,orks_green_tide,UNBRIDLED CARNAGE,,1,CHARGE: BOYZ melee [+1 A],"WHEN: Fight phase, when a friendly BOYZ unit that made a charge move this turn is selected to fight.
 
 TARGET: That BOYZ unit.
 
-EFFECT: Unit's melee attacks have +1 A.","MELEE, [+1 A (Green Tide)] [TARGET: BOYZ] [UNIT]"
+EFFECT: Unit's melee attacks have +1 A.","MELEE, [+1 A] [TARGET: BOYZ] [UNIT]"
 orks_green_tide_stratagem_mob_mentality_1cp,orks_green_tide,MOB MENTALITY,,1,"COMMAND: INFANTRY 13+ models auto-pass Battleshock for any another visible ORKS within 12"".","WHEN: Start of the Battle-shock step of your Command phase.
 
 TARGET: One friendly ORKS INFANTRY unit of 13+ models.
@@ -168,7 +168,7 @@ TARGET: That MEGANOBZ / NOBZ unit.
 
 EFFECT: Your unit's attacks can:
 - Re-roll hit rolls of 1.
-- If your unit is RILED UP, re-roll hit rolls.","SHOOT, MELEE, WEAPONS, ACTIVE, [Re-roll 1s To Hit (Bully Boyz)] [NO RILED UP] [TARGET: MEGANOBZ] [TARGET: NOBZ] [UNIT]"
+- If your unit is RILED UP, re-roll hit rolls.","SHOOT, MELEE, WEAPONS, ACTIVE, [RE-ROLL 1S TO HIT] [NO RILED UP] [TARGET: MEGANOBZ] [TARGET: NOBZ] [UNIT]"
 orks_bully_boyz_stratagem_armed_to_da_teef_1cp_riled_up,orks_bully_boyz,"ARMED TO DA TEEF
 (Riled Up)",,1,"MEGANOBZ / NOBZ RILED UP
 SHOOT or MELEE: [RE-ROLL ALL HITS]","WHEN: Your Shooting phase or the Fight phase, when a friendly MEGANOBZ / NOBZ unit is selected to attack.
@@ -177,7 +177,7 @@ TARGET: That MEGANOBZ / NOBZ unit.
 
 EFFECT: Your unit's attacks can:
 - Re-roll hit rolls of 1.
-- If your unit is RILED UP, re-roll hit rolls.","SHOOT, MELEE, WEAPONS, ACTIVE, [Re-roll All Hits (Bully Boyz)] [RILED UP] [TARGET: MEGANOBZ] [TARGET: NOBZ] [UNIT]"
+- If your unit is RILED UP, re-roll hit rolls.","SHOOT, MELEE, WEAPONS, ACTIVE, [RE-ROLL ALL HITS] [RILED UP] [TARGET: MEGANOBZ] [TARGET: NOBZ] [UNIT]"
 orks_bully_boyz_stratagem_hulking_brutes_1cp,orks_bully_boyz,HULKING BRUTES,,1,"Enemy SHOOTING
 MEGANOBZ / NOBZ
 1 CP: -1 To Wound for higher Strength
@@ -208,7 +208,7 @@ Firing Deck [+1 TO HIT]","WHEN: Your Shooting phase, when a friendly ORKS TRANSP
 
 TARGET: That ORKS TRANSPORT unit.
 
-EFFECT: Your unit's ranged attacks with weapons selected for the Firing Deck ability have +1 to hit rolls.","SHOOT, [+1 To Hit (Wreckas)] [TARGET: TRANSPORT] [UNIT]"
+EFFECT: Your unit's ranged attacks with weapons selected for the Firing Deck ability have +1 to hit rolls.","SHOOT, [+1 TO HIT] [TARGET: TRANSPORT] [UNIT]"
 orks_wreckas_stratagem_grab_it_1cp,orks_wreckas,GRAB IT,,1,"Shoot and Move BREAKA BOYZ / FLASH GITZ / TANKBUSTAS 6"" onto an objective (no charge or embark).","WHEN: Your Shooting phase, when a friendly unengaged BREAKA BOYZ / FLASH GITZ / TANKBUSTAS unit has shot.
 
 TARGET: That BREAKA BOYZ / FLASH GITZ / TANKBUSTAS unit.
@@ -300,7 +300,7 @@ orks_kult_of_speed_stratagem_dakkastorm_1cp,orks_kult_of_speed,DAKKASTORM,,1,Sho
 
 TARGET: That SPEED FREEKS unit.
 
-EFFECT: Your unit's ranged attacks have [SUSTAINED HITS 1].","SHOOT, [Sustained Hits 1 (Kult of Speed)] [TARGET: SPEED FREEKS] [UNIT]"
+EFFECT: Your unit's ranged attacks have [SUSTAINED HITS 1].","SHOOT, [SUSTAINED HITS 1] [TARGET: SPEED FREEKS] [UNIT]"
 orks_kult_of_speed_stratagem_speediest_freeks_1cp,orks_kult_of_speed,SPEEDIEST FREEKS,,1,Opp Shooting: ranged attacks vs SPEED FREEKS fail on an unmodified hit roll of 1-3. [INCOMING RANGE HIT 1-3 FAILS],"WHEN: Your opponent's Shooting phase, when an enemy unit targets a friendly SPEED FREEKS unit.
 
 TARGET: That SPEED FREEKS unit.
@@ -368,12 +368,12 @@ orks_shoota_boyz_stratagem_kustom_dakka_1cp,orks_shoota_boyz,KUSTOM DAKKA,,1,SHO
 
 TARGET: That ORKS INFANTRY unit.
 
-EFFECT: Your unit's ranged attacks that target a unit (excluding MONSTER / VEHICLE units) have +1 to wound rolls.","SHOOT, [+1 To Wound (Shoota Boyz)] [TARGET: INFANTRY] [UNIT]"
+EFFECT: Your unit's ranged attacks that target a unit (excluding MONSTER / VEHICLE units) have +1 to wound rolls.","SHOOT, [+1 TO WOUND] [TARGET: INFANTRY] [UNIT]"
 orks_shoota_boyz_stratagem_clovin_dakka_1cp,orks_shoota_boyz,CLOVIN' DAKKA,,1,"Shooting: INFANTRY ranged attacks against a unit within 9"" have [+1 AP].","WHEN: Your Shooting phase, when a friendly ORKS INFANTRY unit is selected to shoot.
 
 TARGET: That ORKS INFANTRY unit.
 
-EFFECT: Your unit's ranged attacks that target a unit within 9"" have +1 AP.","SHOOT, [+1 AP (Shoota Boyz)] [TARGET: INFANTRY] [UNIT]"
+EFFECT: Your unit's ranged attacks that target a unit within 9"" have +1 AP.","SHOOT, [+1 AP] [TARGET: INFANTRY] [UNIT]"
 orks_shoota_boyz_stratagem_never_enough_dakka_1cp,orks_shoota_boyz,NEVER ENOUGH DAKKA,,1,Shooting: INFANTRY ranged attacks have [SUSTAINED HITS 1].,"WHEN: Your Shooting phase, when a friendly ORKS INFANTRY unit is selected to shoot.
 
 TARGET: That ORKS INFANTRY unit.
