@@ -191,3 +191,5 @@ SUPA_SNAZZ_DAKKA_RAPID_FIRE_1,Rapid Fire 1 (Supa-Snazz Dakka),Range - Weapon Rul
 TARGETIN_GIZMOS_IGNORES_COVER,Ignores Cover (Targetin’ Gizmos),Range - Weapon Rules,Ranged attacks ignore cover.,TRUE,WEAPON_RULE,RANGE,IGNORES_COVER,SET,1,800,,,,,,,,,,,
 TARGETIN_GIZMOS_SUSTAINED_HITS_1,Sustained Hits 1 (Targetin’ Gizmos),Range - Weapon Rules,Ranged critical hits generate 1 additional hit.,TRUE,WEAPON_RULE,RANGE,SUSTAINED_HITS,SET,1,800,,,,,,,,,,,
 UNBRIDLED_CARNAGE_1CP_PLUS_1_A,UNBRIDLED CARNAGE (1CP),Weapon Stats,Increases the applicable melee weapon's Attacks characteristic by 1.,TRUE,WEAPON_STAT,MELEE,A,ADD,1,800,,,,,,,,,,,
+RILED_UP_ASSAULT,Assault (Riled Up),Range - Weapon Rules,The affected ranged weapon has the Assault ability while this rule is active.,TRUE,WEAPON_RULE,RANGE,ASSAULT,SET,1,821,,,,,,,,,,,
+RILED_UP_ADVANCE_AND_CHARGE,Advance & Charge (Riled Up),Movement Rules,The affected unit can declare a charge in a turn in which it Advanced while this rule is active.,TRUE,,,,,,822,,,,,,,,,,,
