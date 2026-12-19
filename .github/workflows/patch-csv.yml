@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/nids/Stratagems.csv","id_column":"Short_Description","row_id":"[SUSTAINED HITS 1] Ignore cover on arrival","column":"Short_Description","value":"[SUSTAINED HITS 1] & [IGNORES COVER] on arrival"},{"file":"data/nids/Abilities.csv","id_column":"Short_Description","row_id":"[6++] Friendly units within 6\"","column":"Short_Description","value":"[6++ AURA] within 6\""}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Abilities.csv","mode":"plain_thresholds","row_id":"*","id_column":"Short_Description"},{"file":"data/orks/Stratagems.csv","mode":"plain_thresholds","row_id":"*","id_column":"Short_Description"},{"file":"data/orks/Enhancements.csv","mode":"plain_thresholds","row_id":"*","id_column":"Short_Description"},{"file":"data/orks/Detachment_Definitions.csv","mode":"plain_thresholds","row_id":"*","id_column":"Short_Description"},{"file":"data/orks/Army_Rules.csv","mode":"plain_thresholds","row_id":"*","id_column":"Short_Description"},{"file":"data/marines/Abilities.csv","mode":"plain_thresholds","row_id":"*","id_column":"Short_Description"},{"file":"data/marines/Stratagems.csv","mode":"plain_thresholds","row_id":"*","id_column":"Short_Description"},{"file":"data/marines/Enhancements.csv","mode":"plain_thresholds","row_id":"*","id_column":"Short_Description"},{"file":"data/marines/Detachment_Definitions.csv","mode":"plain_thresholds","row_id":"*","id_column":"Short_Description"},{"file":"data/marines/Army_Rules.csv","mode":"plain_thresholds","row_id":"*","id_column":"Short_Description"},{"file":"data/nids/Abilities.csv","mode":"plain_thresholds","row_id":"*","id_column":"Short_Description"},{"file":"data/nids/Stratagems.csv","mode":"plain_thresholds","row_id":"*","id_column":"Short_Description"},{"file":"data/nids/Enhancements.csv","mode":"plain_thresholds","row_id":"*","id_column":"Short_Description"},{"file":"data/nids/Detachment_Definitions.csv","mode":"plain_thresholds","row_id":"*","id_column":"Short_Description"},{"file":"data/nids/Army_Rules.csv","mode":"plain_thresholds","row_id":"*","id_column":"Short_Description"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
@@ -81,6 +81,35 @@ jobs:
 
               # Fold an ability's numeric Value into its displayed Ability_Type.
               # Rows without a Value already display correctly and stay unchanged.
+              if mode == 'plain_thresholds':
+                  import re
+                  if path.parent not in {Path('data/orks'), Path('data/marines'), Path('data/nids')}:
+                      sys.exit(f'op {i}: expected an army CSV')
+                  col = header.index('Short_Description')
+                  threshold = re.compile(r'(?<![<>=])(?P<op>≤|≥|<=|>=|>)\s*(?P<n>\d+(?:\.\d+)?)\s*(?P<unit>["″”]|models?\b)', re.I)
+                  def wording(m):
+                      op, n, unit = m.groups()
+                      if unit.lower().startswith('model'):
+                          if op in ('≤', '<='):
+                              return f'{n} or fewer models'
+                          if op in ('≥', '>='):
+                              return f'{n}+ models'
+                          return m.group()
+                      prefix = 'within' if op in ('≤', '<=') else 'beyond' if op == '>' else 'at least'
+                      before = m.string[:m.start()]
+                      if re.search(r'\b' + prefix + r'\s*$', before, re.I):
+                          return (' ' if before and not before[-1].isspace() else '') + n + '"'
+                      space = ' ' if before and (before[-1].isalnum() or before[-1] == ']') else ''
+                      return space + prefix + ' ' + n + '"'
+                  for row in rows[1:]:
+                      if len(row) <= col:
+                          continue
+                      updated = threshold.sub(wording, row[col])
+                      if updated != row[col]:
+                          row[col] = updated
+                          changed.add(path)
+                  continue
+
               if mode == 'merge_value_into_type':
                   if path.name != 'Weapon_Abilities.csv':
                       sys.exit(f'op {i}: only Weapon_Abilities.csv supports merge_value_into_type')
