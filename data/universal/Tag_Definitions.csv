@@ -190,3 +190,5 @@ DREADHERDER_REROLL_HIT_ONES,Re-roll 1s To Hit (Dreadherder),Combat Modifiers,Re-
 SUPA_SNAZZ_DAKKA_RAPID_FIRE_1,Rapid Fire 1 (Supa-Snazz Dakka),Range - Weapon Rules,Adds 1 attack to the Snazzgun when Rapid Fire is activated.,TRUE,WEAPON_STAT,WEAPON:SNAZZGUN,A,ADD,1,800,,,,,,,,,FALSE,,
 TARGETIN_GIZMOS_IGNORES_COVER,Ignores Cover (Targetin’ Gizmos),Range - Weapon Rules,Ranged attacks ignore cover.,TRUE,WEAPON_RULE,RANGE,IGNORES_COVER,SET,1,800,,,,,,,,,,,
 TARGETIN_GIZMOS_SUSTAINED_HITS_1,Sustained Hits 1 (Targetin’ Gizmos),Range - Weapon Rules,Ranged critical hits generate 1 additional hit.,TRUE,WEAPON_RULE,RANGE,SUSTAINED_HITS,SET,1,800,,,,,,,,,,,
+BOYZ_LETHAL_HITS,Lethal Hits (Boyz),Melee - Weapon Rules,Critical hits automatically wound.,TRUE,WEAPON_RULE,MELEE,LETHAL_HITS,SET,1,800,,,,,,,,,,LETHAL_HITS,TRUE
+UNBRIDLED_CARNAGE_1CP_PLUS_1_A,UNBRIDLED CARNAGE (1CP),Weapon Stats,Increases the applicable melee weapon's Attacks characteristic by 1.,TRUE,WEAPON_STAT,MELEE,A,ADD,1,800,,,,,,,,,,,
