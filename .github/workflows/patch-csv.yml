@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"SUPER_RUNTS","mode":"replace_regex_in_row","to":"","column":"Short_Description","pattern":"(?i)\\s+and\\s+\\[INVULNERABLE SAVE 5\\+\\]"},{"file":"data/orks/Abilities.csv","id_column":"Ability_ID","row_id":"SUPER_RUNTS","mode":"replace_regex_in_row","to":"","column":"Tags","pattern":"(?i)\\s*\\[MOVE\\]\\s*\\[SHOOT\\]"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Stratagems.csv","id_column":"Stratagem_ID","row_id":"INFESTED_WAR_ZONE","mode":"replace_regex_in_row","column":"Tags","pattern":"(?is)^(.*?)(?:\\s*\\[COMMAND\\]\\s*|$)(.*)$","to":"\\1 \\2"},{"file":"data/orks/Stratagems.csv","id_column":"Stratagem_ID","row_id":"INFESTED_WAR_ZONE","mode":"replace_regex_in_row","column":"Tags","pattern":"(?is)^(.*?)(?:\\s*\\[MOVE\\]\\s*|$)(.*)$","to":"\\1 \\2 [MOVE]"},{"file":"data/orks/Stratagems.csv","id_column":"Stratagem_ID","row_id":"INFESTED_WAR_ZONE","mode":"replace_regex_in_row","column":"Tags","pattern":"(?is)^(.*?)(?:\\s*\\[SHOOT\\]\\s*|$)(.*)$","to":"\\1 \\2 [SHOOT]"},{"file":"data/orks/Stratagems.csv","id_column":"Stratagem_ID","row_id":"INFESTED_WAR_ZONE","mode":"replace_regex_in_row","column":"Tags","pattern":"(?is)^(.*?)(?:\\s*\\[FIGHT\\]\\s*|$)(.*)$","to":"\\1 \\2 [FIGHT]"},{"file":"data/orks/Stratagems.csv","id_column":"Stratagem_ID","row_id":"INFESTED_WAR_ZONE","mode":"replace_regex_in_row","column":"Tags","pattern":"(?s)^\\s*(.*?)\\s*$","to":"\\1"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
