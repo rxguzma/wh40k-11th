@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/nids/Detachment_Definitions.csv","id_column":"Detachment_ID","row_id":"tyranids_subterranean_assault","column":"Short_Description","value":"[RE-ROLL 1S TO HIT] Tunnel arrivals wholly within 9\", beyond 6\" from enemies"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Unit_Profiles.csv","id_column":"Unit_ID","row_id":"STORMBOYZ","column":"Point_3","value":"5x2, 130"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
