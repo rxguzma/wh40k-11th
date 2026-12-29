@@ -23,7 +23,7 @@ jobs:
 
       - name: Apply patches
         env:
-          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Unit_Profiles.csv","id_column":"Unit_ID","row_id":"STORMBOYZ","column":"Point_3","value":"5x2, 130"}]' }}
+          PATCHES: ${{ inputs.patches || '[{"file":"data/orks/Enhancements.csv","id_column":"Enhancement_ID","row_id":"orks_wreckas_enhancement_supa_snazz_dakka","column":"Tags","value":"[PERSISTENT] [SHOOT] [WEAPONS] [RAPID FIRE 1]"},{"file":"data/orks/Enhancements.csv","id_column":"Enhancement_ID","row_id":"orks_wreckas_enhancement_supa_snazz_dakka","column":"Tag Categories","value":"[Range - Weapon Rules]"}]' }}
         run: |
           python3 <<'PY'
           import csv, json, os, sys
